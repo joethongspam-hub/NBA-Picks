@@ -1,0 +1,40 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910048",
+    "game": "IND @ CHI",
+    "player": "Andrew Nembhard",
+    "player_id": "4395712",
+    "team": "IND",
+    "opp": "CHI",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -110,
+    "prob": 0.628,
+    "edge": 0.105,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -110
+     ]
+    },
+    "projection": 23.9,
+    "dist": {
+     "k": "normal",
+     "sd": 6.098
+    }
+   }
+  ],
+  "hit": 0.628,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.199,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-11-28T17:03:33.319277-05:00"
+ }
+]
