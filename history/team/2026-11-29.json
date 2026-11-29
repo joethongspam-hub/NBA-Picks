@@ -21,7 +21,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.05
+   "score": 3.05,
+   "locked": true
   },
   {
    "game_id": "401910054",
@@ -43,7 +44,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 2.22
+   "score": 2.22,
+   "locked": true
   },
   {
    "game_id": "401910051",
@@ -66,7 +68,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Boozer, Edey, Grant): -3.3 pts"
    ],
-   "score": 2.94
+   "score": 2.94,
+   "locked": true
   },
   {
    "game_id": "401910053",
@@ -88,7 +91,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 2.5
+   "score": 2.5,
+   "locked": true
   },
   {
    "game_id": "401910053",
@@ -110,30 +114,31 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.01
+   "score": 3.01,
+   "locked": true
   },
   {
    "game_id": "401910055",
    "game": "ORL @ DET",
    "market": "Spread",
-   "pick": "ORL +4.5",
+   "pick": "ORL +3.5",
    "side": "away",
-   "line": -4.5,
-   "price": -106,
-   "prob": 0.565,
-   "model_prob": 0.703,
-   "edge": 0.05,
-   "grade": "A",
-   "proj": "DET 100.0 \u2013 ORL 102.2",
+   "line": -3.5,
+   "price": -102,
+   "prob": 0.55,
+   "model_prob": 0.677,
+   "edge": 0.045,
+   "grade": "B",
+   "proj": "DET 100.0 \u2013 ORL 102.3",
    "mu_h": 100.03,
-   "mu_a": 102.19,
+   "mu_a": 102.28,
    "home": "DET",
    "away": "ORL",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "DET injuries (Cunningham): -2.6 pts"
    ],
-   "score": 5.01
+   "score": 4.52
   },
   {
    "game_id": "401910057",
@@ -142,13 +147,13 @@
    "pick": "DEN ML",
    "side": "away",
    "line": null,
-   "price": -148,
-   "prob": 0.612,
-   "model_prob": 0.685,
+   "price": -143,
+   "prob": 0.605,
+   "model_prob": 0.678,
    "edge": 0.016,
    "grade": "C",
-   "proj": "TOR 104.3 \u2013 DEN 110.4",
-   "mu_h": 104.33,
+   "proj": "TOR 104.6 \u2013 DEN 110.4",
+   "mu_h": 104.58,
    "mu_a": 110.36,
    "home": "TOR",
    "away": "DEN",
@@ -156,7 +161,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "TOR injuries (Barrett): -1.0 pts"
    ],
-   "score": 1.56
+   "score": 1.63
   },
   {
    "game_id": "401910059",
@@ -165,10 +170,10 @@
    "pick": "LAC +3.5",
    "side": "away",
    "line": -3.5,
-   "price": -119,
-   "prob": 0.595,
+   "price": -120,
+   "prob": 0.596,
    "model_prob": 0.735,
-   "edge": 0.052,
+   "edge": 0.05,
    "grade": "A",
    "proj": "GS 100.8 \u2013 LAC 105.1",
    "mu_h": 100.75,
@@ -176,9 +181,34 @@
    "home": "GS",
    "away": "LAC",
    "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAC injuries (Niederhauser): -1.1 pts"
    ],
-   "score": 5.17
+   "score": 5.02
+  },
+  {
+   "game_id": "401910060",
+   "game": "MIN @ SAC",
+   "market": "Spread",
+   "pick": "SAC +9.5",
+   "side": "home",
+   "line": 9.5,
+   "price": -112,
+   "prob": 0.554,
+   "model_prob": 0.645,
+   "edge": 0.025,
+   "grade": "C",
+   "proj": "SAC 100.5 \u2013 MIN 105.3",
+   "mu_h": 100.46,
+   "mu_a": 105.31,
+   "home": "SAC",
+   "away": "MIN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SAC injuries (LaVine): -3.9 pts",
+    "MIN injuries (Ball): -3.7 pts"
+   ],
+   "score": 2.54
   }
  ]
 }
