@@ -124,7 +124,8 @@
    "home": "PIT",
    "away": "DEN",
    "notes": [],
-   "score": 3.75
+   "score": 3.75,
+   "locked": true
   },
   {
    "game_id": "401873083",
@@ -144,7 +145,8 @@
    "home": "PIT",
    "away": "DEN",
    "notes": [],
-   "score": 1.59
+   "score": 1.59,
+   "locked": true
   },
   {
    "game_id": "401873083",
@@ -164,7 +166,8 @@
    "home": "PIT",
    "away": "DEN",
    "notes": [],
-   "score": 4.0
+   "score": 4.0,
+   "locked": true
   },
   {
    "game_id": "401873087",
@@ -173,10 +176,10 @@
    "pick": "NO ML",
    "side": "away",
    "line": null,
-   "price": 423,
-   "prob": 0.218,
+   "price": 410,
+   "prob": 0.221,
    "model_prob": 0.282,
-   "edge": 0.027,
+   "edge": 0.025,
    "grade": "C",
    "proj": "CIN 28.3 \u2013 NO 20.6",
    "mu_h": 28.34,
@@ -184,7 +187,7 @@
    "home": "CIN",
    "away": "NO",
    "notes": [],
-   "score": 2.7
+   "score": 2.52
   },
   {
    "game_id": "401873088",
@@ -193,10 +196,10 @@
    "pick": "IND ML",
    "side": "home",
    "line": null,
-   "price": 236,
-   "prob": 0.34,
+   "price": 210,
+   "prob": 0.355,
    "model_prob": 0.439,
-   "edge": 0.042,
+   "edge": 0.033,
    "grade": "B",
    "proj": "IND 21.7 \u2013 NYG 23.8",
    "mu_h": 21.74,
@@ -204,47 +207,7 @@
    "home": "IND",
    "away": "NYG",
    "notes": [],
-   "score": 4.22
-  },
-  {
-   "game_id": "401873088",
-   "game": "NYG @ IND",
-   "market": "Spread",
-   "pick": "IND +6",
-   "side": "home",
-   "line": 6.0,
-   "price": -110,
-   "prob": 0.542,
-   "model_prob": 0.618,
-   "edge": 0.018,
-   "grade": "C",
-   "proj": "IND 21.7 \u2013 NYG 23.8",
-   "mu_h": 21.74,
-   "mu_a": 23.81,
-   "home": "IND",
-   "away": "NYG",
-   "notes": [],
-   "score": 1.82
-  },
-  {
-   "game_id": "401873088",
-   "game": "NYG @ IND",
-   "market": "Total",
-   "pick": "Over 41.5",
-   "side": "over",
-   "line": 41.5,
-   "price": -111,
-   "prob": 0.543,
-   "model_prob": 0.618,
-   "edge": 0.017,
-   "grade": "C",
-   "proj": "IND 21.7 \u2013 NYG 23.8",
-   "mu_h": 21.74,
-   "mu_a": 23.81,
-   "home": "IND",
-   "away": "NYG",
-   "notes": [],
-   "score": 1.73
+   "score": 3.25
   },
   {
    "game_id": "401873089",
@@ -253,10 +216,10 @@
    "pick": "MIA ML",
    "side": "home",
    "line": null,
-   "price": 200,
-   "prob": 0.411,
+   "price": 227,
+   "prob": 0.393,
    "model_prob": 0.578,
-   "edge": 0.077,
+   "edge": 0.088,
    "grade": "A",
    "proj": "MIA 23.0 \u2013 NYJ 20.3",
    "mu_h": 23.01,
@@ -264,19 +227,19 @@
    "home": "MIA",
    "away": "NYJ",
    "notes": [],
-   "score": 7.74
+   "score": 8.75
   },
   {
    "game_id": "401873089",
    "game": "NYJ @ MIA",
    "market": "Spread",
-   "pick": "MIA +4.5",
+   "pick": "MIA +6",
    "side": "home",
-   "line": 4.5,
-   "price": -104,
-   "prob": 0.563,
-   "model_prob": 0.702,
-   "edge": 0.053,
+   "line": 6.0,
+   "price": -111,
+   "prob": 0.588,
+   "model_prob": 0.746,
+   "edge": 0.062,
    "grade": "A",
    "proj": "MIA 23.0 \u2013 NYJ 20.3",
    "mu_h": 23.01,
@@ -284,29 +247,30 @@
    "home": "MIA",
    "away": "NYJ",
    "notes": [],
-   "score": 5.32
+   "score": 6.2
   },
   {
    "game_id": "401873093",
    "game": "NE @ LAC",
    "market": "Total",
-   "pick": "Over 35.5",
+   "pick": "Over 36.5",
    "side": "over",
-   "line": 35.5,
-   "price": -109,
-   "prob": 0.577,
-   "model_prob": 0.721,
-   "edge": 0.055,
-   "grade": "A",
-   "proj": "LAC 22.2 \u2013 NE 21.3",
-   "mu_h": 22.16,
+   "line": 36.5,
+   "price": -104,
+   "prob": 0.532,
+   "model_prob": 0.614,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "LAC 19.2 \u2013 NE 21.3",
+   "mu_h": 19.16,
    "mu_a": 21.26,
    "home": "LAC",
    "away": "NE",
    "notes": [
+    "LAC: backup QB Jake Browning starting (-3 pts)",
     "NE: backup QB Tommy DeVito starting (-3 pts)"
    ],
-   "score": 5.53
+   "score": 2.18
   },
   {
    "game_id": "401873092",
@@ -315,10 +279,10 @@
    "pick": "ARI ML",
    "side": "home",
    "line": null,
-   "price": 282,
-   "prob": 0.299,
+   "price": 267,
+   "prob": 0.306,
    "model_prob": 0.387,
-   "edge": 0.037,
+   "edge": 0.033,
    "grade": "B",
    "proj": "ARI 20.5 \u2013 WSH 24.4",
    "mu_h": 20.5,
@@ -326,7 +290,7 @@
    "home": "ARI",
    "away": "WSH",
    "notes": [],
-   "score": 3.71
+   "score": 3.3
   },
   {
    "game_id": "401873086",
@@ -335,10 +299,10 @@
    "pick": "LV ML",
    "side": "away",
    "line": null,
-   "price": 201,
-   "prob": 0.348,
+   "price": 209,
+   "prob": 0.342,
    "model_prob": 0.401,
-   "edge": 0.015,
+   "edge": 0.019,
    "grade": "C",
    "proj": "CLE 24.5 \u2013 LV 21.1",
    "mu_h": 24.53,
@@ -346,27 +310,27 @@
    "home": "CLE",
    "away": "LV",
    "notes": [],
-   "score": 1.54
+   "score": 1.88
   },
   {
    "game_id": "401873086",
    "game": "LV @ CLE",
    "market": "Total",
-   "pick": "Over 40.5",
+   "pick": "Over 37.5",
    "side": "over",
-   "line": 40.5,
-   "price": -103,
-   "prob": 0.542,
-   "model_prob": 0.649,
-   "edge": 0.035,
-   "grade": "B",
+   "line": 37.5,
+   "price": -113,
+   "prob": 0.585,
+   "model_prob": 0.727,
+   "edge": 0.054,
+   "grade": "A",
    "proj": "CLE 24.5 \u2013 LV 21.1",
    "mu_h": 24.53,
    "mu_a": 21.14,
    "home": "CLE",
    "away": "LV",
    "notes": [],
-   "score": 3.49
+   "score": 5.4
   }
  ]
 }
