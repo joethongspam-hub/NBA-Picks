@@ -2,53 +2,6 @@
  {
   "game_id": "401910048",
   "game": "IND @ CHI",
-  "player": "Tre Jones",
-  "player_id": "4395626",
-  "team": "CHI",
-  "opp": "IND",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 23.5,
-  "line_source": "DraftKings",
-  "price": -121,
-  "projection": 18.3,
-  "prob": 0.647,
-  "edge": 0.099,
-  "score": 8.45,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "16/18",
-  "vs_opp": "2/2",
-  "minutes": 20.9,
-  "status": "ACTIVE",
-  "season_avg": 19.4,
-  "l10_avg": 18.1,
-  "reasons": [
-   "Implied team total 115.0 (high vs slate avg 110.5)",
-   "Under hit 8/10 of last 10 at 23.5",
-   "Last game: 22 (under the line)",
-   "Last 2 vs IND: 18, 20"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 22.0,
-  "open_line": 19.5,
-  "open_price": -107,
-  "books": {
-   "DraftKings": [
-    23.5,
-    -121
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 8.32
-  }
- },
- {
-  "game_id": "401910048",
-  "game": "IND @ CHI",
   "player": "Andrew Nembhard",
   "player_id": "4395712",
   "team": "IND",
@@ -57,23 +10,23 @@
   "side": "UNDER",
   "line": 27.5,
   "line_source": "DraftKings",
-  "price": -110,
-  "projection": 23.9,
-  "prob": 0.628,
-  "edge": 0.105,
-  "score": 8.35,
+  "price": -125,
+  "projection": 24.0,
+  "prob": 0.639,
+  "edge": 0.083,
+  "score": 6.63,
   "grade": "B",
   "hit_l5": "5/5",
   "hit_l10": "7/10",
   "hit_season": "9/15",
   "vs_opp": "2/3",
-  "minutes": 31.8,
+  "minutes": 31.0,
   "status": "ACTIVE",
   "season_avg": 26.4,
   "l10_avg": 24.7,
   "reasons": [
    "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Implied team total 116.5 (high vs slate avg 110.5)",
+   "Implied team total 117.0 (high vs slate avg 110.7)",
    "Back-to-back",
    "Under hit 7/10 of last 10 at 27.5",
    "Last game: 21 (under the line)",
@@ -87,12 +40,59 @@
   "books": {
    "DraftKings": [
     27.5,
-    -110
+    -125
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.098
+   "sd": 6.102
+  }
+ },
+ {
+  "game_id": "401910050",
+  "game": "PHI @ HOU",
+  "player": "Reed Sheppard",
+  "player_id": "4711272",
+  "team": "HOU",
+  "opp": "PHI",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 6.5,
+  "line_source": "DraftKings",
+  "price": -121,
+  "projection": 8.9,
+  "prob": 0.598,
+  "edge": 0.051,
+  "score": 4.55,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "10/16",
+  "vs_opp": "1/2",
+  "minutes": 20.2,
+  "status": "ACTIVE",
+  "season_avg": 10.5,
+  "l10_avg": 7.5,
+  "reasons": [
+   "Implied team total 117.0 (high vs slate avg 110.7)",
+   "Over hit 5/10 of last 10 at 6.5",
+   "Last game: 7 (over the line)",
+   "Last 2 vs PHI: 6, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 7.5,
+  "open_price": -106,
+  "books": {
+   "DraftKings": [
+    6.5,
+    -121
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.983
   }
  },
  {
@@ -139,6 +139,7 @@
   "dist": {
    "k": "normal",
    "sd": 4.239
-  }
+  },
+  "locked": true
  }
 ]

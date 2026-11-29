@@ -3571,6 +3571,32 @@
    "date": "2026-11-27",
    "final": "MIN 109 \u2013 MEM 114",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910046",
+   "game": "ORL @ WSH",
+   "market": "Spread",
+   "pick": "WSH +3.5",
+   "side": "home",
+   "line": 3.5,
+   "price": -105,
+   "prob": 0.553,
+   "model_prob": 0.673,
+   "edge": 0.041,
+   "grade": "B",
+   "proj": "WSH 113.2 \u2013 ORL 111.1",
+   "mu_h": 113.16,
+   "mu_a": 111.07,
+   "home": "WSH",
+   "away": "ORL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 4.12,
+   "locked": true,
+   "date": "2026-11-28",
+   "final": "WSH 91 \u2013 ORL 116",
+   "result": "LOSS"
   }
  ]
 }
