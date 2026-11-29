@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910059",
+    "game": "LAC @ GS",
+    "player": "Brandon Ingram",
+    "player_id": "3913176",
+    "team": "LAC",
+    "opp": "GS",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 28.5,
+    "price": -111,
+    "prob": 0.649,
+    "edge": 0.123,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      28.5,
+      -111
+     ]
+    },
+    "projection": 22.7,
+    "dist": {
+     "k": "normal",
+     "sd": 8.544
+    }
+   }
+  ],
+  "hit": 0.649,
+  "payout": 1.9,
+  "odds": -111,
+  "ev": 0.234,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-11-29T12:28:33.931353-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910057",
+    "game": "DEN @ TOR",
+    "player": "Allen Graves",
+    "player_id": "5149115",
+    "team": "TOR",
+    "opp": "DEN",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 10.5,
+    "price": -110,
+    "prob": 0.635,
+    "edge": 0.111,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      10.5,
+      -110
+     ]
+    },
+    "projection": 7.2,
+    "dist": {
+     "k": "normal",
+     "sd": 5.482
+    }
+   }
+  ],
+  "hit": 0.635,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.212,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-11-29T12:28:33.931353-05:00"
+ }
+]

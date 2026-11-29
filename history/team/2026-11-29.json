@@ -1,0 +1,184 @@
+{
+ "made": "2026-11-29T12:28:33.931353-05:00",
+ "picks": [
+  {
+   "game_id": "401910054",
+   "game": "MIA @ CLE",
+   "market": "Moneyline",
+   "pick": "CLE ML",
+   "side": "home",
+   "line": null,
+   "price": -112,
+   "prob": 0.559,
+   "model_prob": 0.654,
+   "edge": 0.031,
+   "grade": "B",
+   "proj": "CLE 120.1 \u2013 MIA 115.2",
+   "mu_h": 120.14,
+   "mu_a": 115.2,
+   "home": "CLE",
+   "away": "MIA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.05
+  },
+  {
+   "game_id": "401910054",
+   "game": "MIA @ CLE",
+   "market": "Spread",
+   "pick": "CLE -1.5",
+   "side": "home",
+   "line": -1.5,
+   "price": -101,
+   "prob": 0.525,
+   "model_prob": 0.609,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "CLE 120.1 \u2013 MIA 115.2",
+   "mu_h": 120.14,
+   "mu_a": 115.2,
+   "home": "CLE",
+   "away": "MIA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.22
+  },
+  {
+   "game_id": "401910051",
+   "game": "LAL @ MEM",
+   "market": "Spread",
+   "pick": "MEM +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -109,
+   "prob": 0.551,
+   "model_prob": 0.65,
+   "edge": 0.029,
+   "grade": "C",
+   "proj": "MEM 112.4 \u2013 LAL 112.1",
+   "mu_h": 112.41,
+   "mu_a": 112.11,
+   "home": "MEM",
+   "away": "LAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MEM injuries (Boozer, Edey, Grant): -3.3 pts"
+   ],
+   "score": 2.94
+  },
+  {
+   "game_id": "401910053",
+   "game": "PHX @ UTAH",
+   "market": "Moneyline",
+   "pick": "PHX ML",
+   "side": "away",
+   "line": null,
+   "price": -197,
+   "prob": 0.688,
+   "model_prob": 0.784,
+   "edge": 0.025,
+   "grade": "C",
+   "proj": "UTAH 104.4 \u2013 PHX 114.3",
+   "mu_h": 104.44,
+   "mu_a": 114.28,
+   "home": "UTAH",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.5
+  },
+  {
+   "game_id": "401910053",
+   "game": "PHX @ UTAH",
+   "market": "Spread",
+   "pick": "PHX -4.5",
+   "side": "away",
+   "line": 4.5,
+   "price": -115,
+   "prob": 0.565,
+   "model_prob": 0.665,
+   "edge": 0.03,
+   "grade": "B",
+   "proj": "UTAH 104.4 \u2013 PHX 114.3",
+   "mu_h": 104.44,
+   "mu_a": 114.28,
+   "home": "UTAH",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.01
+  },
+  {
+   "game_id": "401910055",
+   "game": "ORL @ DET",
+   "market": "Spread",
+   "pick": "ORL +4.5",
+   "side": "away",
+   "line": -4.5,
+   "price": -106,
+   "prob": 0.565,
+   "model_prob": 0.703,
+   "edge": 0.05,
+   "grade": "A",
+   "proj": "DET 100.0 \u2013 ORL 102.2",
+   "mu_h": 100.03,
+   "mu_a": 102.19,
+   "home": "DET",
+   "away": "ORL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DET injuries (Cunningham): -2.6 pts"
+   ],
+   "score": 5.01
+  },
+  {
+   "game_id": "401910057",
+   "game": "DEN @ TOR",
+   "market": "Moneyline",
+   "pick": "DEN ML",
+   "side": "away",
+   "line": null,
+   "price": -148,
+   "prob": 0.612,
+   "model_prob": 0.685,
+   "edge": 0.016,
+   "grade": "C",
+   "proj": "TOR 104.3 \u2013 DEN 110.4",
+   "mu_h": 104.33,
+   "mu_a": 110.36,
+   "home": "TOR",
+   "away": "DEN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "TOR injuries (Barrett): -1.0 pts"
+   ],
+   "score": 1.56
+  },
+  {
+   "game_id": "401910059",
+   "game": "LAC @ GS",
+   "market": "Spread",
+   "pick": "LAC +3.5",
+   "side": "away",
+   "line": -3.5,
+   "price": -119,
+   "prob": 0.595,
+   "model_prob": 0.735,
+   "edge": 0.052,
+   "grade": "A",
+   "proj": "GS 100.8 \u2013 LAC 105.1",
+   "mu_h": 100.75,
+   "mu_a": 105.11,
+   "home": "GS",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.17
+  }
+ ]
+}
