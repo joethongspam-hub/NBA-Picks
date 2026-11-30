@@ -138,7 +138,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "DET injuries (Cunningham): -2.6 pts"
    ],
-   "score": 4.52
+   "score": 4.52,
+   "locked": true
   },
   {
    "game_id": "401910057",
@@ -161,7 +162,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "TOR injuries (Barrett): -1.0 pts"
    ],
-   "score": 1.63
+   "score": 1.63,
+   "locked": true
   },
   {
    "game_id": "401910059",
@@ -171,12 +173,12 @@
    "side": "away",
    "line": -3.5,
    "price": -120,
-   "prob": 0.596,
-   "model_prob": 0.735,
+   "prob": 0.595,
+   "model_prob": 0.734,
    "edge": 0.05,
-   "grade": "A",
+   "grade": "B",
    "proj": "GS 100.8 \u2013 LAC 105.1",
-   "mu_h": 100.75,
+   "mu_h": 100.8,
    "mu_a": 105.11,
    "home": "GS",
    "away": "LAC",
@@ -184,7 +186,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "LAC injuries (Niederhauser): -1.1 pts"
    ],
-   "score": 5.02
+   "score": 4.97
   },
   {
    "game_id": "401910060",
