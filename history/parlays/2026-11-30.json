@@ -1,0 +1,40 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910063",
+    "game": "OKC @ BKN",
+    "player": "Mikel Brown Jr.",
+    "player_id": "5101761",
+    "team": "BKN",
+    "opp": "OKC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -108,
+    "prob": 0.591,
+    "edge": 0.071,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -108
+     ]
+    },
+    "projection": 16.9,
+    "dist": {
+     "k": "normal",
+     "sd": 6.221
+    }
+   }
+  ],
+  "hit": 0.591,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.138,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-11-30T12:45:04.467039-05:00"
+ }
+]
