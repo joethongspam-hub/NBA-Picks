@@ -2,39 +2,77 @@
  {
   "legs": [
    {
-    "game_id": "401910063",
-    "game": "OKC @ BKN",
-    "player": "Mikel Brown Jr.",
-    "player_id": "5101761",
-    "team": "BKN",
-    "opp": "OKC",
-    "stat": "PRA",
+    "game_id": "401910066",
+    "game": "SA @ MIL",
+    "player": "Luke Kornet",
+    "player_id": "3064560",
+    "team": "SA",
+    "opp": "MIL",
+    "stat": "PR",
     "side": "UNDER",
-    "line": 19.5,
-    "price": -108,
-    "prob": 0.591,
-    "edge": 0.071,
-    "grade": "B",
+    "line": 16.5,
+    "price": -101,
+    "prob": 0.747,
+    "edge": 0.244,
+    "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      19.5,
-      -108
+      16.5,
+      -101
      ]
     },
-    "projection": 16.9,
+    "projection": 8.5,
     "dist": {
      "k": "normal",
-     "sd": 6.221
+     "sd": 5.411
     }
    }
   ],
-  "hit": 0.591,
-  "payout": 1.93,
-  "odds": -108,
-  "ev": 0.138,
+  "hit": 0.747,
+  "payout": 1.99,
+  "odds": -101,
+  "ev": 0.487,
   "type": "double",
   "label": "Double up",
-  "made": "2026-11-30T12:45:04.467039-05:00"
+  "made": "2026-11-30T17:24:17.302838-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910066",
+    "game": "SA @ MIL",
+    "player": "De'Aaron Fox",
+    "player_id": "4066259",
+    "team": "SA",
+    "opp": "MIL",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 16.5,
+    "price": -101,
+    "prob": 0.666,
+    "edge": 0.164,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      16.5,
+      -101
+     ]
+    },
+    "projection": 12.4,
+    "dist": {
+     "k": "normal",
+     "sd": 4.972
+    }
+   }
+  ],
+  "hit": 0.666,
+  "payout": 1.99,
+  "odds": -101,
+  "ev": 0.325,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-11-30T17:24:17.302838-05:00"
  }
 ]

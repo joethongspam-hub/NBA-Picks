@@ -27,12 +27,12 @@
    "game_id": "401910063",
    "game": "OKC @ BKN",
    "market": "Spread",
-   "pick": "BKN +8.5",
+   "pick": "BKN +9.5",
    "side": "home",
-   "line": 8.5,
-   "price": -106,
-   "prob": 0.568,
-   "model_prob": 0.709,
+   "line": 9.5,
+   "price": -117,
+   "prob": 0.592,
+   "model_prob": 0.736,
    "edge": 0.053,
    "grade": "A",
    "proj": "BKN 107.6 \u2013 OKC 109.2",
@@ -45,51 +45,29 @@
     "BKN injuries (Traore, Wagner): -1.8 pts",
     "OKC injuries (Mara, Williams): -0.8 pts"
    ],
-   "score": 5.31
+   "score": 5.26
   },
   {
-   "game_id": "401910067",
-   "game": "NO @ SAC",
-   "market": "Moneyline",
-   "pick": "NO ML",
-   "side": "away",
-   "line": null,
-   "price": -142,
-   "prob": 0.618,
-   "model_prob": 0.719,
-   "edge": 0.031,
-   "grade": "B",
-   "proj": "SAC 110.1 \u2013 NO 117.3",
-   "mu_h": 110.08,
-   "mu_a": 117.33,
-   "home": "SAC",
-   "away": "NO",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
-   ],
-   "score": 3.12
-  },
-  {
-   "game_id": "401910067",
-   "game": "NO @ SAC",
+   "game_id": "401910064",
+   "game": "LAL @ HOU",
    "market": "Spread",
-   "pick": "NO -2.5",
+   "pick": "LAL +5.5",
    "side": "away",
-   "line": 2.5,
-   "price": -115,
-   "prob": 0.558,
-   "model_prob": 0.648,
-   "edge": 0.023,
-   "grade": "C",
-   "proj": "SAC 110.1 \u2013 NO 117.3",
-   "mu_h": 110.08,
-   "mu_a": 117.33,
-   "home": "SAC",
-   "away": "NO",
+   "line": -5.5,
+   "price": -105,
+   "prob": 0.571,
+   "model_prob": 0.724,
+   "edge": 0.059,
+   "grade": "A",
+   "proj": "HOU 114.1 \u2013 LAL 116.1",
+   "mu_h": 114.15,
+   "mu_a": 116.09,
+   "home": "HOU",
+   "away": "LAL",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 2.32
+   "score": 5.93
   }
  ]
 }
