@@ -4,44 +4,6 @@
    {
     "game_id": "401910066",
     "game": "SA @ MIL",
-    "player": "Luke Kornet",
-    "player_id": "3064560",
-    "team": "SA",
-    "opp": "MIL",
-    "stat": "PR",
-    "side": "UNDER",
-    "line": 16.5,
-    "price": -101,
-    "prob": 0.747,
-    "edge": 0.244,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      16.5,
-      -101
-     ]
-    },
-    "projection": 8.5,
-    "dist": {
-     "k": "normal",
-     "sd": 5.411
-    }
-   }
-  ],
-  "hit": 0.747,
-  "payout": 1.99,
-  "odds": -101,
-  "ev": 0.487,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-11-30T17:24:17.302838-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910066",
-    "game": "SA @ MIL",
     "player": "De'Aaron Fox",
     "player_id": "4066259",
     "team": "SA",
@@ -49,30 +11,68 @@
     "stat": "PTS",
     "side": "UNDER",
     "line": 16.5,
-    "price": -101,
-    "prob": 0.666,
-    "edge": 0.164,
+    "price": -103,
+    "prob": 0.665,
+    "edge": 0.158,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       16.5,
-      -101
+      -103
      ]
     },
-    "projection": 12.4,
+    "projection": 12.5,
     "dist": {
      "k": "normal",
-     "sd": 4.972
+     "sd": 4.984
     }
    }
   ],
-  "hit": 0.666,
+  "hit": 0.665,
+  "payout": 1.97,
+  "odds": -103,
+  "ev": 0.311,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-11-30T19:39:18.833276-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910066",
+    "game": "SA @ MIL",
+    "player": "Keldon Johnson",
+    "player_id": "4395723",
+    "team": "SA",
+    "opp": "MIL",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 12.5,
+    "price": -101,
+    "prob": 0.662,
+    "edge": 0.16,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      12.5,
+      -101
+     ]
+    },
+    "projection": 9.2,
+    "dist": {
+     "k": "normal",
+     "sd": 4.173
+    }
+   }
+  ],
+  "hit": 0.662,
   "payout": 1.99,
   "odds": -101,
-  "ev": 0.325,
+  "ev": 0.317,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-11-30T17:24:17.302838-05:00"
+  "made": "2026-11-30T19:39:18.833276-05:00"
  }
 ]

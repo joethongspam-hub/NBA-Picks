@@ -21,7 +21,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 5.11
+   "score": 5.11,
+   "locked": true
   },
   {
    "game_id": "401910063",
@@ -45,7 +46,8 @@
     "BKN injuries (Traore, Wagner): -1.8 pts",
     "OKC injuries (Mara, Williams): -0.8 pts"
    ],
-   "score": 5.26
+   "score": 5.26,
+   "locked": true
   },
   {
    "game_id": "401910064",
@@ -67,7 +69,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 5.93
+   "score": 5.93,
+   "locked": true
   }
  ]
 }
