@@ -19681,6 +19681,42 @@
    "date": "2026-11-30",
    "actual": 17.0,
    "result": "WIN"
+  },
+  {
+   "game_id": "401910062",
+   "game": "DEN @ DET",
+   "player": "Aaron Gordon",
+   "player_id": "3064290",
+   "team": "DEN",
+   "opp": "DET",
+   "stat": "PRA",
+   "side": "UNDER",
+   "line": 19.5,
+   "line_source": "DraftKings",
+   "projection": 17.6,
+   "prob": 0.558,
+   "edge": 0.051,
+   "grade": "B",
+   "score": 3.06,
+   "price": -103,
+   "minutes": 28.7,
+   "actual_min": null,
+   "status": "QUESTIONABLE",
+   "last_game": 18.0,
+   "open_line": 19.5,
+   "open_price": -117,
+   "hit_l10": "7/10",
+   "reasons": [
+    "DET limits assists to Fs (-6% vs expected)",
+    "Listed Day-To-Day: Rest  - Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
+    "Back-to-back",
+    "Under hit 7/10 of last 10 at 19.5",
+    "Last game: 18 (under the line)"
+   ],
+   "locked": true,
+   "date": "2026-11-30",
+   "actual": null,
+   "result": "VOID"
   }
  ]
 }
