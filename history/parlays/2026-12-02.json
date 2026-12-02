@@ -2,77 +2,77 @@
  {
   "legs": [
    {
-    "game_id": "401910077",
-    "game": "DEN @ PHI",
-    "player": "VJ Edgecombe",
-    "player_id": "5124612",
-    "team": "PHI",
-    "opp": "DEN",
-    "stat": "PR",
+    "game_id": "401910084",
+    "game": "MIN @ LAC",
+    "player": "Terrence Shannon Jr.",
+    "player_id": "4432847",
+    "team": "MIN",
+    "opp": "LAC",
+    "stat": "PRA",
     "side": "UNDER",
     "line": 23.5,
-    "price": -114,
-    "prob": 0.73,
-    "edge": 0.198,
-    "grade": "A",
+    "price": -112,
+    "prob": 0.646,
+    "edge": 0.118,
+    "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       23.5,
-      -114
+      -112
      ]
     },
     "projection": 17.7,
     "dist": {
      "k": "normal",
-     "sd": 4.833
+     "sd": 8.786
     }
    }
   ],
-  "hit": 0.73,
-  "payout": 1.88,
-  "odds": -114,
-  "ev": 0.37,
+  "hit": 0.646,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.223,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-02T11:50:58.023001-05:00"
+  "made": "2026-12-02T13:31:00.738748-05:00"
  },
  {
   "legs": [
    {
-    "game_id": "401910077",
-    "game": "DEN @ PHI",
-    "player": "Tyrese Maxey",
-    "player_id": "4431678",
-    "team": "PHI",
-    "opp": "DEN",
-    "stat": "PA",
-    "side": "UNDER",
-    "line": 33.5,
+    "game_id": "401910078",
+    "game": "CHA @ BOS",
+    "player": "Moussa Diabate",
+    "player_id": "4433249",
+    "team": "CHA",
+    "opp": "BOS",
+    "stat": "PTS",
+    "side": "OVER",
+    "line": 6.5,
     "price": -110,
-    "prob": 0.721,
-    "edge": 0.197,
-    "grade": "A",
+    "prob": 0.614,
+    "edge": 0.09,
+    "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      33.5,
+      6.5,
       -110
      ]
     },
-    "projection": 26.9,
+    "projection": 8.8,
     "dist": {
      "k": "normal",
-     "sd": 5.789
+     "sd": 4.563
     }
    }
   ],
-  "hit": 0.721,
+  "hit": 0.614,
   "payout": 1.91,
   "odds": -110,
-  "ev": 0.376,
+  "ev": 0.172,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-02T11:50:58.023001-05:00"
+  "made": "2026-12-02T13:31:00.738748-05:00"
  }
 ]
