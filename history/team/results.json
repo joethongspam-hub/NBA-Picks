@@ -3916,6 +3916,86 @@
    "date": "2026-11-29",
    "final": "SAC 98 \u2013 MIN 116",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910061",
+   "game": "WSH @ CHA",
+   "market": "Spread",
+   "pick": "WSH +3.5",
+   "side": "away",
+   "line": -3.5,
+   "price": -108,
+   "prob": 0.57,
+   "model_prob": 0.709,
+   "edge": 0.051,
+   "grade": "A",
+   "proj": "CHA 106.1 \u2013 WSH 109.5",
+   "mu_h": 106.07,
+   "mu_a": 109.46,
+   "home": "CHA",
+   "away": "WSH",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.11,
+   "locked": true,
+   "date": "2026-11-30",
+   "final": "CHA 115 \u2013 WSH 103",
+   "result": "LOSS"
+  },
+  {
+   "game_id": "401910063",
+   "game": "OKC @ BKN",
+   "market": "Spread",
+   "pick": "BKN +9.5",
+   "side": "home",
+   "line": 9.5,
+   "price": -117,
+   "prob": 0.592,
+   "model_prob": 0.736,
+   "edge": 0.053,
+   "grade": "A",
+   "proj": "BKN 107.6 \u2013 OKC 109.2",
+   "mu_h": 107.6,
+   "mu_a": 109.2,
+   "home": "BKN",
+   "away": "OKC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "BKN injuries (Traore, Wagner): -1.8 pts",
+    "OKC injuries (Mara, Williams): -0.8 pts"
+   ],
+   "score": 5.26,
+   "locked": true,
+   "date": "2026-11-30",
+   "final": "BKN 101 \u2013 OKC 109",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910064",
+   "game": "LAL @ HOU",
+   "market": "Spread",
+   "pick": "LAL +5.5",
+   "side": "away",
+   "line": -5.5,
+   "price": -105,
+   "prob": 0.571,
+   "model_prob": 0.724,
+   "edge": 0.059,
+   "grade": "A",
+   "proj": "HOU 114.1 \u2013 LAL 116.1",
+   "mu_h": 114.15,
+   "mu_a": 116.09,
+   "home": "HOU",
+   "away": "LAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.93,
+   "locked": true,
+   "date": "2026-11-30",
+   "final": "HOU 110 \u2013 LAL 105",
+   "result": "WIN"
   }
  ]
 }
