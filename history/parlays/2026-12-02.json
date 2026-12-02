@@ -4,6 +4,44 @@
    {
     "game_id": "401910077",
     "game": "DEN @ PHI",
+    "player": "VJ Edgecombe",
+    "player_id": "5124612",
+    "team": "PHI",
+    "opp": "DEN",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 23.5,
+    "price": -114,
+    "prob": 0.73,
+    "edge": 0.198,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      23.5,
+      -114
+     ]
+    },
+    "projection": 17.7,
+    "dist": {
+     "k": "normal",
+     "sd": 4.833
+    }
+   }
+  ],
+  "hit": 0.73,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.37,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-02T11:50:58.023001-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910077",
+    "game": "DEN @ PHI",
     "player": "Tyrese Maxey",
     "player_id": "4431678",
     "team": "PHI",
@@ -25,7 +63,7 @@
     "projection": 26.9,
     "dist": {
      "k": "normal",
-     "sd": 5.787
+     "sd": 5.789
     }
    }
   ],
@@ -33,138 +71,8 @@
   "payout": 1.91,
   "odds": -110,
   "ev": 0.376,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-02T09:10:04.019159-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910077",
-    "game": "DEN @ PHI",
-    "player": "VJ Edgecombe",
-    "player_id": "5124612",
-    "team": "PHI",
-    "opp": "DEN",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 28.5,
-    "price": -107,
-    "prob": 0.719,
-    "edge": 0.202,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      28.5,
-      -107
-     ]
-    },
-    "projection": 22.2,
-    "dist": {
-     "k": "normal",
-     "sd": 5.418
-    }
-   }
-  ],
-  "hit": 0.719,
-  "payout": 1.93,
-  "odds": -107,
-  "ev": 0.391,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-02T09:10:04.019159-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910077",
-    "game": "DEN @ PHI",
-    "player": "Tyrese Maxey",
-    "player_id": "4431678",
-    "team": "PHI",
-    "opp": "DEN",
-    "stat": "PA",
-    "side": "UNDER",
-    "line": 33.5,
-    "price": -110,
-    "prob": 0.721,
-    "edge": 0.197,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      33.5,
-      -110
-     ]
-    },
-    "projection": 26.9,
-    "dist": {
-     "k": "normal",
-     "sd": 5.787
-    }
-   },
-   {
-    "game_id": "401910084",
-    "game": "MIN @ LAC",
-    "player": "Terrence Shannon Jr.",
-    "player_id": "4432847",
-    "team": "MIN",
-    "opp": "LAC",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 23.5,
-    "price": -117,
-    "prob": 0.65,
-    "edge": 0.111,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      23.5,
-      -117
-     ]
-    },
-    "projection": 17.7,
-    "dist": {
-     "k": "normal",
-     "sd": 8.786
-    }
-   },
-   {
-    "game_id": "401910079",
-    "game": "ORL @ DAL",
-    "player": "Anthony Black",
-    "player_id": "4712849",
-    "team": "ORL",
-    "opp": "DAL",
-    "stat": "RA",
-    "side": "OVER",
-    "line": 6.5,
-    "price": -130,
-    "prob": 0.651,
-    "edge": 0.086,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      6.5,
-      -130
-     ]
-    },
-    "projection": 9.0,
-    "dist": {
-     "k": "normal",
-     "sd": 3.963
-    }
-   }
-  ],
-  "hit": 0.3051,
-  "payout": 6.26,
-  "odds": 526,
-  "ev": 0.911,
-  "type": "safe",
-  "label": "Safest",
-  "made": "2026-12-02T09:10:04.019159-05:00"
+  "made": "2026-12-02T11:50:58.023001-05:00"
  }
 ]

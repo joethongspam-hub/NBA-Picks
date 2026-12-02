@@ -8,10 +8,10 @@
    "pick": "CHA +12.5",
    "side": "away",
    "line": -12.5,
-   "price": -115,
-   "prob": 0.568,
+   "price": -111,
+   "prob": 0.562,
    "model_prob": 0.674,
-   "edge": 0.033,
+   "edge": 0.036,
    "grade": "B",
    "proj": "BOS 108.1 \u2013 CHA 101.2",
    "mu_h": 108.07,
@@ -21,31 +21,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.3
-  },
-  {
-   "game_id": "401910080",
-   "game": "NY @ MIL",
-   "market": "Spread",
-   "pick": "MIL +7.5",
-   "side": "home",
-   "line": 7.5,
-   "price": -105,
-   "prob": 0.529,
-   "model_prob": 0.604,
-   "edge": 0.017,
-   "grade": "C",
-   "proj": "MIL 108.7 \u2013 NY 112.9",
-   "mu_h": 108.74,
-   "mu_a": 112.95,
-   "home": "MIL",
-   "away": "NY",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MIL injuries (Jakucionis, Turner): -2.6 pts",
-    "NY injuries (Drummond, Hart): -1.6 pts"
-   ],
-   "score": 1.72
+   "score": 3.62
   },
   {
    "game_id": "401910082",
