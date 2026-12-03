@@ -1,0 +1,71 @@
+{
+ "made": "2026-12-03T13:29:17.787330-05:00",
+ "picks": [
+  {
+   "game_id": "401910086",
+   "game": "WSH @ MIA",
+   "market": "Spread",
+   "pick": "MIA -10.5",
+   "side": "home",
+   "line": -10.5,
+   "price": -110,
+   "prob": 0.548,
+   "model_prob": 0.638,
+   "edge": 0.025,
+   "grade": "C",
+   "proj": "MIA 126.5 \u2013 WSH 111.5",
+   "mu_h": 126.46,
+   "mu_a": 111.54,
+   "home": "MIA",
+   "away": "WSH",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.46
+  },
+  {
+   "game_id": "401910087",
+   "game": "CLE @ CHI",
+   "market": "Moneyline",
+   "pick": "CLE ML",
+   "side": "away",
+   "line": null,
+   "price": -162,
+   "prob": 0.667,
+   "model_prob": 0.804,
+   "edge": 0.049,
+   "grade": "B",
+   "proj": "CHI 108.0 \u2013 CLE 118.7",
+   "mu_h": 107.96,
+   "mu_a": 118.66,
+   "home": "CHI",
+   "away": "CLE",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 4.88
+  },
+  {
+   "game_id": "401910087",
+   "game": "CLE @ CHI",
+   "market": "Spread",
+   "pick": "CLE -3.5",
+   "side": "away",
+   "line": 3.5,
+   "price": -112,
+   "prob": 0.579,
+   "model_prob": 0.718,
+   "edge": 0.051,
+   "grade": "A",
+   "proj": "CHI 108.0 \u2013 CLE 118.7",
+   "mu_h": 107.96,
+   "mu_a": 118.66,
+   "home": "CHI",
+   "away": "CLE",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.07
+  }
+ ]
+}

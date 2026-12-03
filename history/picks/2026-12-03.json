@@ -1,0 +1,142 @@
+[
+ {
+  "game_id": "401910087",
+  "game": "CLE @ CHI",
+  "player": "Meleek Thomas",
+  "player_id": "5041951",
+  "team": "CLE",
+  "opp": "CHI",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 10.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 12.1,
+  "prob": 0.588,
+  "edge": 0.073,
+  "score": 6.59,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "12/18",
+  "vs_opp": "1/2",
+  "minutes": 21.2,
+  "status": "ACTIVE",
+  "season_avg": 12.7,
+  "l10_avg": 12.4,
+  "reasons": [
+   "Implied team total 120.0 (high vs slate avg 115.6)",
+   "Over hit 7/10 of last 10 at 10.5",
+   "Last game: 11 (over the line)",
+   "Last 2 vs CHI: 13, 10"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 11.0,
+  "open_line": 10.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    10.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.892
+  }
+ },
+ {
+  "game_id": "401910087",
+  "game": "CLE @ CHI",
+  "player": "Josh Giddey",
+  "player_id": "4871145",
+  "team": "CHI",
+  "opp": "CLE",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -113,
+  "projection": 11.0,
+  "prob": 0.597,
+  "edge": 0.067,
+  "score": 6.0,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/19",
+  "vs_opp": "3/5",
+  "minutes": 28.5,
+  "status": "ACTIVE",
+  "season_avg": 12.6,
+  "l10_avg": 10.1,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 13.5",
+   "Last game: 6 (under the line)",
+   "Last 5 vs CLE: 4, 4, 9, 17, 23"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 13.5,
+  "open_price": -110,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -113
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.015
+  }
+ },
+ {
+  "game_id": "401910086",
+  "game": "WSH @ MIA",
+  "player": "Alex Sarr",
+  "player_id": "5160992",
+  "team": "WSH",
+  "opp": "MIA",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 8.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 11.1,
+  "prob": 0.596,
+  "edge": 0.057,
+  "score": 4.99,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "12/20",
+  "vs_opp": "2/2",
+  "minutes": 24.3,
+  "status": "ACTIVE",
+  "season_avg": 12.6,
+  "l10_avg": 11.7,
+  "reasons": [
+   "Implied team total 110.5 (low vs slate avg 115.6)",
+   "Over hit 6/10 of last 10 at 8.5",
+   "Last game: 9 (over the line)",
+   "Last 2 vs MIA: 28, 12"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 8.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    8.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.427
+  }
+ }
+]
