@@ -52,10 +52,10 @@
    "pick": "CLE -4.5",
    "side": "away",
    "line": 4.5,
-   "price": -108,
-   "prob": 0.564,
+   "price": -105,
+   "prob": 0.56,
    "model_prob": 0.69,
-   "edge": 0.045,
+   "edge": 0.047,
    "grade": "B",
    "proj": "CHI 108.0 \u2013 CLE 118.7",
    "mu_h": 107.96,
@@ -65,7 +65,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 4.45
+   "score": 4.73
   }
  ]
 }
