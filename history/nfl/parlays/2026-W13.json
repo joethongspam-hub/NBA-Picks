@@ -1,0 +1,60 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401873096",
+    "game": "KC @ LAR",
+    "player": "Kyren Williams",
+    "player_id": "4430737",
+    "team": "LAR",
+    "opp": "KC",
+    "stat": "RUSH_YDS",
+    "side": "OVER",
+    "line": 38.5,
+    "price": -113,
+    "prob": 0.636,
+    "edge": 0.106,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      38.5,
+      -114
+     ],
+     "FanDuel": [
+      38.5,
+      -113
+     ],
+     "BetOnline.ag": [
+      38.5,
+      -114
+     ],
+     "BetRivers": [
+      39.5,
+      -118
+     ],
+     "Bovada": [
+      38.5,
+      -115
+     ],
+     "BetMGM": [
+      39.5,
+      -105
+     ]
+    },
+    "projection": 54.9,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.447
+    }
+   }
+  ],
+  "hit": 0.636,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.199,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-03T17:50:42.412896-05:00"
+ }
+]

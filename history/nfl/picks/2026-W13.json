@@ -1,0 +1,197 @@
+{
+ "made": "2026-12-03T17:50:42.412896-05:00",
+ "picks": [
+  {
+   "game_id": "401873096",
+   "game": "KC @ LAR",
+   "player": "Blake Corum",
+   "player_id": "4429096",
+   "team": "LAR",
+   "opp": "KC",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 2.5,
+   "line_source": "6 books",
+   "price": -119,
+   "projection": 1.2,
+   "prob": 0.736,
+   "edge": 0.193,
+   "score": 19.26,
+   "grade": "A",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "9/11",
+   "vs_opp": "0/0",
+   "minutes": 12.8,
+   "status": "ACTIVE",
+   "season_avg": 1.2,
+   "l10_avg": 1.2,
+   "reasons": [
+    "Under hit 4/5 last 5, 8/10 last 10 at 2.5",
+    "Last game: 2 (under the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 2.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     2.5,
+     -119
+    ],
+    "FanDuel": [
+     2.5,
+     -130
+    ],
+    "BetOnline.ag": [
+     2.5,
+     -128
+    ],
+    "Bovada": [
+     2.5,
+     -120
+    ],
+    "BetMGM": [
+     2.5,
+     -135
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 1.309
+   }
+  },
+  {
+   "game_id": "401873096",
+   "game": "KC @ LAR",
+   "player": "Kyren Williams",
+   "player_id": "4430737",
+   "team": "LAR",
+   "opp": "KC",
+   "stat": "RUSH_YDS",
+   "side": "OVER",
+   "line": 38.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 54.9,
+   "prob": 0.636,
+   "edge": 0.106,
+   "score": 10.55,
+   "grade": "A",
+   "hit_l5": "4/5",
+   "hit_l10": "9/10",
+   "hit_season": "10/11",
+   "vs_opp": "0/0",
+   "minutes": 17.8,
+   "status": "ACTIVE",
+   "season_avg": 63.3,
+   "l10_avg": 42.5,
+   "reasons": [
+    "KC limits rushing yards to RBs (-7%)",
+    "Over hit 4/5 last 5, 9/10 last 10 at 38.5",
+    "Last game: 46 (over the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 46.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     38.5,
+     -114
+    ],
+    "FanDuel": [
+     38.5,
+     -113
+    ],
+    "BetOnline.ag": [
+     38.5,
+     -114
+    ],
+    "BetRivers": [
+     39.5,
+     -118
+    ],
+    "Bovada": [
+     38.5,
+     -115
+    ],
+    "BetMGM": [
+     39.5,
+     -105
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.447
+   }
+  },
+  {
+   "game_id": "401873096",
+   "game": "KC @ LAR",
+   "player": "Tyler Higbee",
+   "player_id": "2573401",
+   "team": "LAR",
+   "opp": "KC",
+   "stat": "REC_YDS",
+   "side": "UNDER",
+   "line": 30.5,
+   "line_source": "6 books",
+   "price": -115,
+   "projection": 28.8,
+   "prob": 0.58,
+   "edge": 0.046,
+   "score": 4.56,
+   "grade": "C",
+   "hit_l5": "5/5",
+   "hit_l10": "7/10",
+   "hit_season": "8/11",
+   "vs_opp": "0/0",
+   "minutes": 3.9,
+   "status": "ACTIVE",
+   "season_avg": 28.7,
+   "l10_avg": 14.5,
+   "reasons": [
+    "Under hit 5/5 last 5, 7/10 last 10 at 30.5",
+    "Last game: 14 (under the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 14.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     30.5,
+     -115
+    ],
+    "FanDuel": [
+     29.5,
+     -113
+    ],
+    "BetOnline.ag": [
+     30.5,
+     -118
+    ],
+    "BetRivers": [
+     31.5,
+     -117
+    ],
+    "Bovada": [
+     30.5,
+     -120
+    ],
+    "BetMGM": [
+     31.5,
+     -135
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.761
+   }
+  }
+ ]
+}
