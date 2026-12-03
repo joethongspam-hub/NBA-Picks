@@ -10,11 +10,11 @@
   "side": "OVER",
   "line": 10.5,
   "line_source": "DraftKings",
-  "price": -106,
+  "price": -112,
   "projection": 12.1,
-  "prob": 0.588,
-  "edge": 0.073,
-  "score": 6.59,
+  "prob": 0.595,
+  "edge": 0.066,
+  "score": 5.95,
   "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "7/10",
@@ -25,7 +25,7 @@
   "season_avg": 12.7,
   "l10_avg": 12.4,
   "reasons": [
-   "Implied team total 120.0 (high vs slate avg 115.6)",
+   "Implied team total 120.5 (high vs slate avg 115.6)",
    "Over hit 7/10 of last 10 at 10.5",
    "Last game: 11 (over the line)",
    "Last 2 vs CHI: 13, 10"
@@ -38,12 +38,12 @@
   "books": {
    "DraftKings": [
     10.5,
-    -106
+    -112
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 3.892
+   "sd": 3.895
   }
  },
  {
@@ -57,11 +57,11 @@
   "side": "UNDER",
   "line": 13.5,
   "line_source": "DraftKings",
-  "price": -113,
+  "price": -118,
   "projection": 11.0,
-  "prob": 0.597,
-  "edge": 0.067,
-  "score": 6.0,
+  "prob": 0.602,
+  "edge": 0.061,
+  "score": 5.48,
   "grade": "B",
   "hit_l5": "4/5",
   "hit_l10": "7/10",
@@ -84,12 +84,12 @@
   "books": {
    "DraftKings": [
     13.5,
-    -113
+    -118
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.015
+   "sd": 6.009
   }
  },
  {

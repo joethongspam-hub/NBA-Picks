@@ -4,44 +4,6 @@
    {
     "game_id": "401910087",
     "game": "CLE @ CHI",
-    "player": "Josh Giddey",
-    "player_id": "4871145",
-    "team": "CHI",
-    "opp": "CLE",
-    "stat": "PTS",
-    "side": "UNDER",
-    "line": 13.5,
-    "price": -113,
-    "prob": 0.597,
-    "edge": 0.067,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      13.5,
-      -113
-     ]
-    },
-    "projection": 11.0,
-    "dist": {
-     "k": "normal",
-     "sd": 6.015
-    }
-   }
-  ],
-  "hit": 0.597,
-  "payout": 1.88,
-  "odds": -113,
-  "ev": 0.125,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-03T13:29:17.787330-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910087",
-    "game": "CLE @ CHI",
     "player": "Meleek Thomas",
     "player_id": "5041951",
     "team": "CLE",
@@ -49,30 +11,30 @@
     "stat": "PTS",
     "side": "OVER",
     "line": 10.5,
-    "price": -106,
-    "prob": 0.588,
-    "edge": 0.073,
+    "price": -112,
+    "prob": 0.595,
+    "edge": 0.066,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       10.5,
-      -106
+      -112
      ]
     },
     "projection": 12.1,
     "dist": {
      "k": "normal",
-     "sd": 3.892
+     "sd": 3.895
     }
    }
   ],
-  "hit": 0.588,
-  "payout": 1.94,
-  "odds": -106,
-  "ev": 0.143,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-03T13:29:17.787330-05:00"
+  "hit": 0.595,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.126,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-03T16:01:48.166255-05:00"
  }
 ]

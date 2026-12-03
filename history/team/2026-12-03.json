@@ -30,10 +30,10 @@
    "pick": "CLE ML",
    "side": "away",
    "line": null,
-   "price": -162,
-   "prob": 0.667,
+   "price": -179,
+   "prob": 0.682,
    "model_prob": 0.804,
-   "edge": 0.049,
+   "edge": 0.04,
    "grade": "B",
    "proj": "CHI 108.0 \u2013 CLE 118.7",
    "mu_h": 107.96,
@@ -43,20 +43,20 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 4.88
+   "score": 4.02
   },
   {
    "game_id": "401910087",
    "game": "CLE @ CHI",
    "market": "Spread",
-   "pick": "CLE -3.5",
+   "pick": "CLE -4.5",
    "side": "away",
-   "line": 3.5,
-   "price": -112,
-   "prob": 0.579,
-   "model_prob": 0.718,
-   "edge": 0.051,
-   "grade": "A",
+   "line": 4.5,
+   "price": -108,
+   "prob": 0.564,
+   "model_prob": 0.69,
+   "edge": 0.045,
+   "grade": "B",
    "proj": "CHI 108.0 \u2013 CLE 118.7",
    "mu_h": 107.96,
    "mu_a": 118.66,
@@ -65,7 +65,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 5.07
+   "score": 4.45
   }
  ]
 }
