@@ -35,44 +35,6 @@
   "ev": 0.286,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-04T06:41:15.815449-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401909451",
-    "game": "SA @ DAL",
-    "player": "Kyrie Irving",
-    "player_id": "6442",
-    "team": "DAL",
-    "opp": "SA",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 31.5,
-    "price": -111,
-    "prob": 0.623,
-    "edge": 0.097,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      31.5,
-      -111
-     ]
-    },
-    "projection": 26.6,
-    "dist": {
-     "k": "normal",
-     "sd": 8.795
-    }
-   }
-  ],
-  "hit": 0.623,
-  "payout": 1.9,
-  "odds": -111,
-  "ev": 0.184,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-04T06:41:15.815449-05:00"
+  "made": "2026-12-04T18:33:07.063254-05:00"
  }
 ]

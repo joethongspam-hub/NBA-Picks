@@ -8,10 +8,10 @@
    "pick": "PHI ML",
    "side": "away",
    "line": null,
-   "price": -117,
-   "prob": 0.589,
+   "price": -110,
+   "prob": 0.579,
    "model_prob": 0.723,
-   "edge": 0.05,
+   "edge": 0.056,
    "grade": "A",
    "proj": "ATL 107.5 \u2013 PHI 114.9",
    "mu_h": 107.53,
@@ -22,7 +22,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHI injuries (Brown, Wade): -1.4 pts"
    ],
-   "score": 5.02
+   "score": 5.55
   },
   {
    "game_id": "401909450",
@@ -31,10 +31,10 @@
    "pick": "PHI -1.5",
    "side": "away",
    "line": 1.5,
-   "price": -110,
-   "prob": 0.563,
+   "price": -102,
+   "prob": 0.551,
    "model_prob": 0.681,
-   "edge": 0.04,
+   "edge": 0.046,
    "grade": "B",
    "proj": "ATL 107.5 \u2013 PHI 114.9",
    "mu_h": 107.53,
@@ -45,7 +45,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHI injuries (Brown, Wade): -1.4 pts"
    ],
-   "score": 3.95
+   "score": 4.65
   }
  ]
 }
