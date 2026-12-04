@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401909451",
+    "game": "SA @ DAL",
+    "player": "Kyrie Irving",
+    "player_id": "6442",
+    "team": "DAL",
+    "opp": "SA",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 31.5,
+    "price": -111,
+    "prob": 0.623,
+    "edge": 0.097,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      31.5,
+      -111
+     ]
+    },
+    "projection": 26.6,
+    "dist": {
+     "k": "normal",
+     "sd": 8.795
+    }
+   }
+  ],
+  "hit": 0.623,
+  "payout": 1.9,
+  "odds": -111,
+  "ev": 0.184,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-04T05:41:16.478150-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401909451",
+    "game": "SA @ DAL",
+    "player": "Stephon Castle",
+    "player_id": "4845367",
+    "team": "SA",
+    "opp": "DAL",
+    "stat": "RA",
+    "side": "OVER",
+    "line": 11.5,
+    "price": -111,
+    "prob": 0.62,
+    "edge": 0.094,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      11.5,
+      -111
+     ]
+    },
+    "projection": 13.5,
+    "dist": {
+     "k": "normal",
+     "sd": 3.673
+    }
+   }
+  ],
+  "hit": 0.62,
+  "payout": 1.9,
+  "odds": -111,
+  "ev": 0.179,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-04T05:41:16.478150-05:00"
+ }
+]

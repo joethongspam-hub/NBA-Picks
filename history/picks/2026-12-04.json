@@ -1,0 +1,285 @@
+[
+ {
+  "game_id": "401909450",
+  "game": "PHI @ ATL",
+  "player": "Jalen Johnson",
+  "player_id": "4701230",
+  "team": "ATL",
+  "opp": "PHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 41.5,
+  "line_source": "DraftKings",
+  "price": -123,
+  "projection": 34.6,
+  "prob": 0.712,
+  "edge": 0.161,
+  "score": 12.87,
+  "grade": "A",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "13/18",
+  "vs_opp": "1/4",
+  "minutes": 32.0,
+  "status": "ACTIVE",
+  "season_avg": 37.4,
+  "l10_avg": 37.1,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Under hit 7/10 of last 10 at 41.5",
+   "Last game: 38 (under the line)",
+   "Last 4 vs PHI: 52, 47, 34, 62"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 38.0,
+  "open_line": 40.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    41.5,
+    -123
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.871
+  }
+ },
+ {
+  "game_id": "401909450",
+  "game": "PHI @ ATL",
+  "player": "Kentavious Caldwell-Pope",
+  "player_id": "2581018",
+  "team": "PHI",
+  "opp": "ATL",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 6.9,
+  "prob": 0.636,
+  "edge": 0.097,
+  "score": 8.69,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "16/23",
+  "vs_opp": "1/1",
+  "minutes": 24.3,
+  "status": "ACTIVE",
+  "season_avg": 6.9,
+  "l10_avg": 7.1,
+  "reasons": [
+   "Over hit 8/10 of last 10 at 4.5",
+   "Last game: 6 (over the line)",
+   "Last 1 vs ATL: 9"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 4.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    4.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.145
+  }
+ },
+ {
+  "game_id": "401909451",
+  "game": "SA @ DAL",
+  "player": "Kyrie Irving",
+  "player_id": "6442",
+  "team": "DAL",
+  "opp": "SA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 31.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 26.6,
+  "prob": 0.623,
+  "edge": 0.097,
+  "score": 7.69,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "12/17",
+  "vs_opp": "0/1",
+  "minutes": 30.2,
+  "status": "ACTIVE",
+  "season_avg": 29.0,
+  "l10_avg": 28.6,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 108.0 (low vs slate avg 112.8)",
+   "Under hit 7/10 of last 10 at 31.5",
+   "Last game: 26 (under the line)",
+   "Last 1 vs SA: 41"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 26.0,
+  "open_line": 31.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    31.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.795
+  }
+ },
+ {
+  "game_id": "401909451",
+  "game": "SA @ DAL",
+  "player": "Stephon Castle",
+  "player_id": "4845367",
+  "team": "SA",
+  "opp": "DAL",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 11.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 13.5,
+  "prob": 0.62,
+  "edge": 0.094,
+  "score": 7.54,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "7/10",
+  "hit_season": "13/22",
+  "vs_opp": "5/5",
+  "minutes": 31.2,
+  "status": "ACTIVE",
+  "season_avg": 12.2,
+  "l10_avg": 13.9,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "DAL allows rebounds to Gs (+5% vs expected)",
+   "DAL allows assists to Gs (+5% vs expected)",
+   "Implied team total 116.5 (high vs slate avg 112.8)",
+   "Over hit 7/10 of last 10 at 11.5",
+   "Last game: 19 (over the line)",
+   "Last 5 vs DAL: 13, 12, 24, 13, 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 19.0,
+  "open_line": 11.5,
+  "open_price": -102,
+  "books": {
+   "DraftKings": [
+    11.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.673
+  }
+ },
+ {
+  "game_id": "401909450",
+  "game": "PHI @ ATL",
+  "player": "Nickeil Alexander-Walker",
+  "player_id": "4278039",
+  "team": "ATL",
+  "opp": "PHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 27.5,
+  "line_source": "DraftKings",
+  "price": -121,
+  "projection": 24.2,
+  "prob": 0.617,
+  "edge": 0.069,
+  "score": 6.94,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "12/21",
+  "vs_opp": "2/4",
+  "minutes": 29.4,
+  "status": "ACTIVE",
+  "season_avg": 26.8,
+  "l10_avg": 25.2,
+  "reasons": [
+   "Under hit 6/10 of last 10 at 27.5",
+   "Last game: 14 (under the line)",
+   "Last 4 vs PHI: 32, 21, 25, 49"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 27.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    27.5,
+    -121
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.856
+  }
+ },
+ {
+  "game_id": "401909450",
+  "game": "PHI @ ATL",
+  "player": "Onyeka Okongwu",
+  "player_id": "4431680",
+  "team": "ATL",
+  "opp": "PHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 25.5,
+  "line_source": "DraftKings",
+  "price": -113,
+  "projection": 22.7,
+  "prob": 0.588,
+  "edge": 0.058,
+  "score": 5.78,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "13/21",
+  "vs_opp": "2/4",
+  "minutes": 29.4,
+  "status": "ACTIVE",
+  "season_avg": 24.6,
+  "l10_avg": 24.0,
+  "reasons": [
+   "Under hit 6/10 of last 10 at 25.5",
+   "Last game: 15 (under the line)",
+   "Last 4 vs PHI: 21, 20, 39, 29"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 15.0,
+  "open_line": 24.5,
+  "open_price": -106,
+  "books": {
+   "DraftKings": [
+    25.5,
+    -113
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.183
+  }
+ }
+]
