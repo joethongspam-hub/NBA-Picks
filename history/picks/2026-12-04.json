@@ -8,13 +8,13 @@
   "opp": "PHI",
   "stat": "PRA",
   "side": "UNDER",
-  "line": 41.5,
+  "line": 40.5,
   "line_source": "DraftKings",
-  "price": -123,
+  "price": -113,
   "projection": 34.6,
-  "prob": 0.712,
-  "edge": 0.161,
-  "score": 12.87,
+  "prob": 0.682,
+  "edge": 0.151,
+  "score": 12.1,
   "grade": "A",
   "hit_l5": "3/5",
   "hit_l10": "7/10",
@@ -26,7 +26,7 @@
   "l10_avg": 37.1,
   "reasons": [
    "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Under hit 7/10 of last 10 at 41.5",
+   "Under hit 7/10 of last 10 at 40.5",
    "Last game: 38 (under the line)",
    "Last 4 vs PHI: 52, 47, 34, 62"
   ],
@@ -37,8 +37,8 @@
   "open_price": -111,
   "books": {
    "DraftKings": [
-    41.5,
-    -123
+    40.5,
+    -113
    ]
   },
   "dist": {
@@ -197,43 +197,43 @@
   "player_id": "4278039",
   "team": "ATL",
   "opp": "PHI",
-  "stat": "PRA",
+  "stat": "PR",
   "side": "UNDER",
-  "line": 27.5,
+  "line": 24.5,
   "line_source": "DraftKings",
-  "price": -121,
-  "projection": 24.2,
+  "price": -124,
+  "projection": 21.3,
   "prob": 0.617,
-  "edge": 0.069,
-  "score": 6.94,
+  "edge": 0.063,
+  "score": 6.31,
   "grade": "B",
   "hit_l5": "4/5",
-  "hit_l10": "6/10",
-  "hit_season": "12/21",
+  "hit_l10": "8/10",
+  "hit_season": "13/21",
   "vs_opp": "2/4",
   "minutes": 29.4,
   "status": "ACTIVE",
-  "season_avg": 26.8,
-  "l10_avg": 25.2,
+  "season_avg": 23.7,
+  "l10_avg": 21.9,
   "reasons": [
-   "Under hit 6/10 of last 10 at 27.5",
-   "Last game: 14 (under the line)",
-   "Last 4 vs PHI: 32, 21, 25, 49"
+   "Under hit 8/10 of last 10 at 24.5",
+   "Last game: 11 (under the line)",
+   "Last 4 vs PHI: 26, 17, 19, 42"
   ],
   "actual": null,
   "result": null,
-  "last_game": 14.0,
-  "open_line": 27.5,
-  "open_price": -114,
+  "last_game": 11.0,
+  "open_line": 24.5,
+  "open_price": -111,
   "books": {
    "DraftKings": [
-    27.5,
-    -121
+    24.5,
+    -124
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.856
+   "sd": 6.734
   }
  },
  {

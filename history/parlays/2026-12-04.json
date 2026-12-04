@@ -2,6 +2,44 @@
  {
   "legs": [
    {
+    "game_id": "401909450",
+    "game": "PHI @ ATL",
+    "player": "Jalen Johnson",
+    "player_id": "4701230",
+    "team": "ATL",
+    "opp": "PHI",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 40.5,
+    "price": -113,
+    "prob": 0.682,
+    "edge": 0.151,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      40.5,
+      -113
+     ]
+    },
+    "projection": 34.6,
+    "dist": {
+     "k": "normal",
+     "sd": 6.871
+    }
+   }
+  ],
+  "hit": 0.682,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.286,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-04T06:41:15.815449-05:00"
+ },
+ {
+  "legs": [
+   {
     "game_id": "401909451",
     "game": "SA @ DAL",
     "player": "Kyrie Irving",
@@ -33,46 +71,8 @@
   "payout": 1.9,
   "odds": -111,
   "ev": 0.184,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-04T05:41:16.478150-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401909451",
-    "game": "SA @ DAL",
-    "player": "Stephon Castle",
-    "player_id": "4845367",
-    "team": "SA",
-    "opp": "DAL",
-    "stat": "RA",
-    "side": "OVER",
-    "line": 11.5,
-    "price": -111,
-    "prob": 0.62,
-    "edge": 0.094,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      11.5,
-      -111
-     ]
-    },
-    "projection": 13.5,
-    "dist": {
-     "k": "normal",
-     "sd": 3.673
-    }
-   }
-  ],
-  "hit": 0.62,
-  "payout": 1.9,
-  "odds": -111,
-  "ev": 0.179,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-04T05:41:16.478150-05:00"
+  "made": "2026-12-04T06:41:15.815449-05:00"
  }
 ]
