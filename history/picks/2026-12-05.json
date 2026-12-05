@@ -1,0 +1,48 @@
+[
+ {
+  "game_id": "401909452",
+  "game": "BOS @ DET",
+  "player": "Sam Hauser",
+  "player_id": "4065804",
+  "team": "BOS",
+  "opp": "DET",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 6.5,
+  "line_source": "DraftKings",
+  "price": 111,
+  "projection": 7.8,
+  "prob": 0.553,
+  "edge": 0.079,
+  "score": 6.67,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/22",
+  "vs_opp": "3/5",
+  "minutes": 20.9,
+  "status": "ACTIVE",
+  "season_avg": 8.4,
+  "l10_avg": 8.1,
+  "reasons": [
+   "Over hit 7/10 of last 10 at 6.5",
+   "Last game: 9 (over the line)",
+   "Last 5 vs DET: 11, 16, 0, 5, 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 6.5,
+  "open_price": 101,
+  "books": {
+   "DraftKings": [
+    6.5,
+    111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.981
+  }
+ }
+]
