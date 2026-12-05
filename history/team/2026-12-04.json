@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHI injuries (Brown, Wade): -1.4 pts"
    ],
-   "score": 5.55
+   "score": 5.55,
+   "locked": true
   },
   {
    "game_id": "401909450",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHI injuries (Brown, Wade): -1.4 pts"
    ],
-   "score": 4.65
+   "score": 4.65,
+   "locked": true
   }
  ]
 }

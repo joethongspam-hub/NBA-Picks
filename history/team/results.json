@@ -4201,6 +4201,60 @@
    "date": "2026-12-03",
    "final": "CHI 104 \u2013 CLE 116",
    "result": "WIN"
+  },
+  {
+   "game_id": "401909450",
+   "game": "PHI @ ATL",
+   "market": "Moneyline",
+   "pick": "PHI ML",
+   "side": "away",
+   "line": null,
+   "price": -110,
+   "prob": 0.579,
+   "model_prob": 0.723,
+   "edge": 0.056,
+   "grade": "A",
+   "proj": "ATL 107.5 \u2013 PHI 114.9",
+   "mu_h": 107.53,
+   "mu_a": 114.91,
+   "home": "ATL",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHI injuries (Brown, Wade): -1.4 pts"
+   ],
+   "score": 5.55,
+   "locked": true,
+   "date": "2026-12-04",
+   "final": "ATL 107 \u2013 PHI 98",
+   "result": "LOSS"
+  },
+  {
+   "game_id": "401909450",
+   "game": "PHI @ ATL",
+   "market": "Spread",
+   "pick": "PHI -1.5",
+   "side": "away",
+   "line": 1.5,
+   "price": -102,
+   "prob": 0.551,
+   "model_prob": 0.681,
+   "edge": 0.046,
+   "grade": "B",
+   "proj": "ATL 107.5 \u2013 PHI 114.9",
+   "mu_h": 107.53,
+   "mu_a": 114.91,
+   "home": "ATL",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHI injuries (Brown, Wade): -1.4 pts"
+   ],
+   "score": 4.65,
+   "locked": true,
+   "date": "2026-12-04",
+   "final": "ATL 107 \u2013 PHI 98",
+   "result": "LOSS"
   }
  ]
 }
