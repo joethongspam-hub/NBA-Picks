@@ -44,7 +44,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.701
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401909452",
