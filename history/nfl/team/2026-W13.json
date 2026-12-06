@@ -28,10 +28,10 @@
    "pick": "JAX ML",
    "side": "away",
    "line": null,
-   "price": 147,
-   "prob": 0.445,
+   "price": 145,
+   "prob": 0.447,
    "model_prob": 0.55,
-   "edge": 0.041,
+   "edge": 0.039,
    "grade": "B",
    "proj": "CHI 24.2 \u2013 JAX 25.9",
    "mu_h": 24.22,
@@ -39,7 +39,7 @@
    "home": "CHI",
    "away": "JAX",
    "notes": [],
-   "score": 4.05
+   "score": 3.88
   },
   {
    "game_id": "401873100",
@@ -105,14 +105,14 @@
    "game_id": "401873099",
    "game": "GB @ NO",
    "market": "Total",
-   "pick": "Under 45.5",
+   "pick": "Under 44.5",
    "side": "under",
-   "line": 45.5,
-   "price": -116,
-   "prob": 0.583,
-   "model_prob": 0.714,
-   "edge": 0.046,
-   "grade": "B",
+   "line": 44.5,
+   "price": -102,
+   "prob": 0.555,
+   "model_prob": 0.688,
+   "edge": 0.05,
+   "grade": "A",
    "proj": "NO 16.1 \u2013 GB 21.7",
    "mu_h": 16.13,
    "mu_a": 21.74,
@@ -121,7 +121,7 @@
    "notes": [
     "NO: backup QB Spencer Rattler starting (-3 pts)"
    ],
-   "score": 4.63
+   "score": 5.03
   },
   {
    "game_id": "401873095",
@@ -130,10 +130,10 @@
    "pick": "NYG ML",
    "side": "home",
    "line": null,
-   "price": 286,
-   "prob": 0.301,
+   "price": 275,
+   "prob": 0.306,
    "model_prob": 0.398,
-   "edge": 0.042,
+   "edge": 0.039,
    "grade": "B",
    "proj": "NYG 23.4 \u2013 SF 26.8",
    "mu_h": 23.35,
@@ -141,7 +141,7 @@
    "home": "NYG",
    "away": "SF",
    "notes": [],
-   "score": 4.21
+   "score": 3.93
   },
   {
    "game_id": "401873095",
@@ -150,10 +150,10 @@
    "pick": "NYG +7",
    "side": "home",
    "line": 7.0,
-   "price": -102,
-   "prob": 0.526,
+   "price": -108,
+   "prob": 0.535,
    "model_prob": 0.606,
-   "edge": 0.021,
+   "edge": 0.016,
    "grade": "C",
    "proj": "NYG 23.4 \u2013 SF 26.8",
    "mu_h": 23.35,
@@ -161,7 +161,7 @@
    "home": "NYG",
    "away": "SF",
    "notes": [],
-   "score": 2.08
+   "score": 1.56
   },
   {
    "game_id": "401873103",
@@ -181,7 +181,7 @@
    "home": "DEN",
    "away": "MIA",
    "notes": [],
-   "score": 6.38
+   "score": 6.39
   },
   {
    "game_id": "401873103",
@@ -210,10 +210,10 @@
    "pick": "CAR ML",
    "side": "away",
    "line": null,
-   "price": 263,
-   "prob": 0.309,
+   "price": 256,
+   "prob": 0.312,
    "model_prob": 0.391,
-   "edge": 0.034,
+   "edge": 0.032,
    "grade": "B",
    "proj": "MIN 23.0 \u2013 CAR 19.3",
    "mu_h": 23.01,
@@ -221,7 +221,7 @@
    "home": "MIN",
    "away": "CAR",
    "notes": [],
-   "score": 3.35
+   "score": 3.16
   },
   {
    "game_id": "401873105",
@@ -230,10 +230,10 @@
    "pick": "NE ML",
    "side": "home",
    "line": null,
-   "price": 354,
-   "prob": 0.285,
+   "price": 350,
+   "prob": 0.286,
    "model_prob": 0.422,
-   "edge": 0.065,
+   "edge": 0.064,
    "grade": "A",
    "proj": "NE 22.8 \u2013 BUF 25.4",
    "mu_h": 22.77,
@@ -241,7 +241,7 @@
    "home": "NE",
    "away": "BUF",
    "notes": [],
-   "score": 6.49
+   "score": 6.42
   },
   {
    "game_id": "401873105",
@@ -250,10 +250,10 @@
    "pick": "NE +8.5",
    "side": "home",
    "line": 8.5,
-   "price": -110,
-   "prob": 0.559,
+   "price": -115,
+   "prob": 0.566,
    "model_prob": 0.667,
-   "edge": 0.035,
+   "edge": 0.031,
    "grade": "B",
    "proj": "NE 22.8 \u2013 BUF 25.4",
    "mu_h": 22.77,
@@ -261,7 +261,7 @@
    "home": "NE",
    "away": "BUF",
    "notes": [],
-   "score": 3.54
+   "score": 3.06
   },
   {
    "game_id": "401873107",
@@ -270,10 +270,10 @@
    "pick": "Over 36.5",
    "side": "over",
    "line": 36.5,
-   "price": -109,
-   "prob": 0.565,
+   "price": -111,
+   "prob": 0.568,
    "model_prob": 0.688,
-   "edge": 0.044,
+   "edge": 0.042,
    "grade": "B",
    "proj": "PIT 21.6 \u2013 HOU 21.5",
    "mu_h": 21.63,
@@ -283,7 +283,7 @@
    "notes": [
     "Wind 21 mph (total already reflects weather in the market)"
    ],
-   "score": 4.35
+   "score": 4.18
   },
   {
    "game_id": "401873108",
@@ -292,10 +292,10 @@
    "pick": "DAL ML",
    "side": "away",
    "line": null,
-   "price": 270,
-   "prob": 0.289,
+   "price": 265,
+   "prob": 0.291,
    "model_prob": 0.343,
-   "edge": 0.018,
+   "edge": 0.017,
    "grade": "C",
    "proj": "SEA 29.4 \u2013 DAL 24.0",
    "mu_h": 29.43,
@@ -303,7 +303,7 @@
    "home": "SEA",
    "away": "DAL",
    "notes": [],
-   "score": 1.85
+   "score": 1.7
   }
  ]
 }
