@@ -1,0 +1,75 @@
+{
+ "made": "2026-12-06T17:57:34.477958-05:00",
+ "picks": [
+  {
+   "game_id": "401937098",
+   "game": "ORL @ CLE",
+   "market": "Moneyline",
+   "pick": "CLE ML",
+   "side": "home",
+   "line": null,
+   "price": -121,
+   "prob": 0.589,
+   "model_prob": 0.708,
+   "edge": 0.042,
+   "grade": "B",
+   "proj": "CLE 113.1 \u2013 ORL 106.2",
+   "mu_h": 113.09,
+   "mu_a": 106.23,
+   "home": "CLE",
+   "away": "ORL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CLE injuries (Thomas): -2.9 pts"
+   ],
+   "score": 4.18
+  },
+  {
+   "game_id": "401937098",
+   "game": "ORL @ CLE",
+   "market": "Spread",
+   "pick": "CLE -1.5",
+   "side": "home",
+   "line": -1.5,
+   "price": -112,
+   "prob": 0.561,
+   "model_prob": 0.666,
+   "edge": 0.033,
+   "grade": "B",
+   "proj": "CLE 113.1 \u2013 ORL 106.2",
+   "mu_h": 113.09,
+   "mu_a": 106.23,
+   "home": "CLE",
+   "away": "ORL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CLE injuries (Thomas): -2.9 pts"
+   ],
+   "score": 3.26
+  },
+  {
+   "game_id": "401937099",
+   "game": "WSH @ NY",
+   "market": "Spread",
+   "pick": "WSH +9.5",
+   "side": "away",
+   "line": -9.5,
+   "price": -116,
+   "prob": 0.582,
+   "model_prob": 0.713,
+   "edge": 0.045,
+   "grade": "B",
+   "proj": "NY 108.5 \u2013 WSH 106.1",
+   "mu_h": 108.55,
+   "mu_a": 106.08,
+   "home": "NY",
+   "away": "WSH",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "NY injuries (Anunoby): -2.5 pts",
+    "WSH injuries (Ayton): -1.0 pts"
+   ],
+   "score": 4.53
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401937100",
+    "game": "LAC @ MIN",
+    "player": "Terrence Shannon Jr.",
+    "player_id": "4432847",
+    "team": "MIN",
+    "opp": "LAC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 25.5,
+    "price": -113,
+    "prob": 0.671,
+    "edge": 0.14,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      25.5,
+      -113
+     ]
+    },
+    "projection": 18.4,
+    "dist": {
+     "k": "normal",
+     "sd": 8.9
+    }
+   }
+  ],
+  "hit": 0.671,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.265,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-06T17:57:34.477958-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937100",
+    "game": "LAC @ MIN",
+    "player": "Brandon Ingram",
+    "player_id": "3913176",
+    "team": "LAC",
+    "opp": "MIN",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -110,
+    "prob": 0.628,
+    "edge": 0.105,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -110
+     ]
+    },
+    "projection": 19.7,
+    "dist": {
+     "k": "normal",
+     "sd": 8.233
+    }
+   }
+  ],
+  "hit": 0.628,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.199,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-06T17:57:34.477958-05:00"
+ }
+]
