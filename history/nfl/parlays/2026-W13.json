@@ -55,6 +55,541 @@
   "ev": 0.199,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-03T17:50:42.412896-05:00"
+  "made": "2026-12-03T17:50:42.412896-05:00",
+  "locked": true
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401873095",
+    "game": "SF @ NYG",
+    "player": "Devin Singletary",
+    "player_id": "4040761",
+    "team": "NYG",
+    "opp": "SF",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 2.5,
+    "price": -144,
+    "prob": 0.752,
+    "edge": 0.162,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      2.5,
+      -162
+     ],
+     "FanDuel": [
+      2.5,
+      -144
+     ],
+     "BetOnline.ag": [
+      2.5,
+      -152
+     ],
+     "BetMGM": [
+      2.5,
+      -150
+     ],
+     "Bovada": [
+      2.5,
+      -165
+     ]
+    },
+    "projection": 1.2,
+    "dist": {
+     "k": "count",
+     "var": 1.276
+    }
+   },
+   {
+    "game_id": "401873106",
+    "game": "CAR @ MIN",
+    "player": "Justin Jefferson",
+    "player_id": "4262921",
+    "team": "MIN",
+    "opp": "CAR",
+    "stat": "REC_YDS",
+    "side": "UNDER",
+    "line": 84.5,
+    "price": -110,
+    "prob": 0.676,
+    "edge": 0.153,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      84.5,
+      -114
+     ],
+     "FanDuel": [
+      82.5,
+      -113
+     ],
+     "BetOnline.ag": [
+      84.5,
+      -110
+     ],
+     "BetRivers": [
+      87.5,
+      -129
+     ],
+     "BetMGM": [
+      83.5,
+      -115
+     ],
+     "Bovada": [
+      84.5,
+      -115
+     ]
+    },
+    "projection": 59.1,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.614
+    }
+   },
+   {
+    "game_id": "401873104",
+    "game": "PHI @ ARI",
+    "player": "Darius Cooper",
+    "player_id": "4715355",
+    "team": "PHI",
+    "opp": "ARI",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 2.5,
+    "price": -180,
+    "prob": 0.719,
+    "edge": 0.076,
+    "grade": "B",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      2.5,
+      -180
+     ],
+     "FanDuel": [
+      2.5,
+      -194
+     ],
+     "BetOnline.ag": [
+      2.5,
+      -182
+     ],
+     "BetMGM": [
+      2.5,
+      -185
+     ],
+     "Bovada": [
+      2.5,
+      -185
+     ]
+    },
+    "projection": 1.6,
+    "dist": {
+     "k": "count",
+     "var": 1.639
+    }
+   }
+  ],
+  "hit": 0.3655,
+  "payout": 5.03,
+  "odds": 403,
+  "ev": 0.839,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-06T11:25:28.960041-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401873097",
+    "game": "CIN @ CLE",
+    "player": "Dohnte Meyers",
+    "player_id": "4384852",
+    "team": "CIN",
+    "opp": "CLE",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 0.5,
+    "price": -103,
+    "prob": 0.637,
+    "edge": 0.13,
+    "grade": "A",
+    "line_source": "5 books",
+    "books": {
+     "DraftKings": [
+      0.5,
+      -106
+     ],
+     "FanDuel": [
+      0.5,
+      -114
+     ],
+     "BetOnline.ag": [
+      0.5,
+      -103
+     ],
+     "BetMGM": [
+      0.5,
+      -118
+     ],
+     "Bovada": [
+      0.5,
+      -105
+     ]
+    },
+    "projection": 1.4,
+    "dist": {
+     "k": "count",
+     "var": 1.429
+    }
+   },
+   {
+    "game_id": "401873108",
+    "game": "DAL @ SEA",
+    "player": "Zach Charbonnet",
+    "player_id": "4426385",
+    "team": "SEA",
+    "opp": "DAL",
+    "stat": "REC_YDS",
+    "side": "UNDER",
+    "line": 12.5,
+    "price": -107,
+    "prob": 0.621,
+    "edge": 0.104,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      12.5,
+      -107
+     ],
+     "FanDuel": [
+      12.5,
+      -114
+     ],
+     "BetOnline.ag": [
+      12.5,
+      -111
+     ],
+     "BetRivers": [
+      12.5,
+      -121
+     ],
+     "BetMGM": [
+      13.5,
+      -110
+     ],
+     "Bovada": [
+      12.5,
+      -110
+     ]
+    },
+    "projection": 10.1,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.808
+    }
+   },
+   {
+    "game_id": "401873104",
+    "game": "PHI @ ARI",
+    "player": "Joe Milton III",
+    "player_id": "4360698",
+    "team": "PHI",
+    "opp": "ARI",
+    "stat": "RUSH_YDS",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -114,
+    "prob": 0.636,
+    "edge": 0.103,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -114
+     ],
+     "FanDuel": [
+      25.5,
+      -113
+     ],
+     "BetOnline.ag": [
+      27.5,
+      -116
+     ],
+     "BetRivers": [
+      25.5,
+      -122
+     ],
+     "BetMGM": [
+      27.5,
+      -115
+     ],
+     "Bovada": [
+      27.5,
+      -115
+     ]
+    },
+    "projection": 21.3,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.825
+    }
+   }
+  ],
+  "hit": 0.2516,
+  "payout": 7.16,
+  "odds": 616,
+  "ev": 0.801,
+  "type": "value",
+  "label": "Best value",
+  "made": "2026-12-06T11:25:28.960041-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401873102",
+    "game": "WSH @ TEN",
+    "player": "Tony Pollard",
+    "player_id": "3916148",
+    "team": "TEN",
+    "opp": "WSH",
+    "stat": "RUSH_YDS",
+    "side": "UNDER",
+    "line": 79.5,
+    "price": -112,
+    "prob": 0.63,
+    "edge": 0.102,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      79.5,
+      -112
+     ],
+     "FanDuel": [
+      79.5,
+      -113
+     ],
+     "BetOnline.ag": [
+      80.5,
+      -114
+     ],
+     "BetRivers": [
+      79.5,
+      -122
+     ],
+     "BetMGM": [
+      80.5,
+      -115
+     ],
+     "Bovada": [
+      79.5,
+      -115
+     ]
+    },
+    "projection": 65.4,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.488
+    }
+   },
+   {
+    "game_id": "401873099",
+    "game": "GB @ NO",
+    "player": "Chris Olave",
+    "player_id": "4361370",
+    "team": "NO",
+    "opp": "GB",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 5.5,
+    "price": -105,
+    "prob": 0.609,
+    "edge": 0.096,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      5.5,
+      -105
+     ],
+     "FanDuel": [
+      5.5,
+      -128
+     ],
+     "BetOnline.ag": [
+      5.5,
+      -123
+     ],
+     "BetRivers": [
+      5.5,
+      -125
+     ],
+     "BetMGM": [
+      5.5,
+      -125
+     ],
+     "Bovada": [
+      5.5,
+      -105
+     ]
+    },
+    "projection": 7.1,
+    "dist": {
+     "k": "count",
+     "var": 9.003
+    }
+   },
+   {
+    "game_id": "401873101",
+    "game": "LAC @ TB",
+    "player": "Bucky Irving",
+    "player_id": "4596448",
+    "team": "TB",
+    "opp": "LAC",
+    "stat": "REC_YDS",
+    "side": "UNDER",
+    "line": 18.5,
+    "price": -113,
+    "prob": 0.627,
+    "edge": 0.096,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -114
+     ],
+     "FanDuel": [
+      18.5,
+      -113
+     ],
+     "BetOnline.ag": [
+      18.5,
+      -116
+     ],
+     "BetRivers": [
+      20.5,
+      -122
+     ],
+     "BetMGM": [
+      18.5,
+      -115
+     ],
+     "Bovada": [
+      19.5,
+      -115
+     ]
+    },
+    "projection": 14.8,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.82
+    }
+   },
+   {
+    "game_id": "401873103",
+    "game": "MIA @ DEN",
+    "player": "Jonah Coleman",
+    "player_id": "4702555",
+    "team": "DEN",
+    "opp": "MIA",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 2.5,
+    "price": -117,
+    "prob": 0.627,
+    "edge": 0.087,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      2.5,
+      -117
+     ],
+     "FanDuel": [
+      2.5,
+      -130
+     ],
+     "BetOnline.ag": [
+      2.5,
+      -123
+     ],
+     "BetRivers": [
+      2.5,
+      -137
+     ],
+     "BetMGM": [
+      2.5,
+      -120
+     ],
+     "Bovada": [
+      2.5,
+      -120
+     ]
+    },
+    "projection": 3.7,
+    "dist": {
+     "k": "count",
+     "var": 3.839
+    }
+   },
+   {
+    "game_id": "401873097",
+    "game": "CIN @ CLE",
+    "player": "Samaje Perine",
+    "player_id": "3116389",
+    "team": "CIN",
+    "opp": "CLE",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 1.5,
+    "price": -136,
+    "prob": 0.651,
+    "edge": 0.074,
+    "grade": "B",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      1.5,
+      -160
+     ],
+     "FanDuel": [
+      1.5,
+      -136
+     ],
+     "BetOnline.ag": [
+      1.5,
+      -149
+     ],
+     "BetMGM": [
+      1.5,
+      -155
+     ],
+     "Bovada": [
+      1.5,
+      -165
+     ]
+    },
+    "projection": 1.1,
+    "dist": {
+     "k": "count",
+     "var": 1.131
+    }
+   }
+  ],
+  "hit": 0.0982,
+  "payout": 22.42,
+  "odds": 2142,
+  "ev": 1.201,
+  "type": "longshot",
+  "label": "Long shot",
+  "made": "2026-12-06T11:25:28.960041-05:00"
  }
 ]
