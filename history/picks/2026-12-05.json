@@ -1,5 +1,52 @@
 [
  {
+  "game_id": "401909453",
+  "game": "MEM @ POR",
+  "player": "Robert Williams III",
+  "player_id": "4066211",
+  "team": "POR",
+  "opp": "MEM",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": -120,
+  "projection": 6.4,
+  "prob": 0.623,
+  "edge": 0.077,
+  "score": 7.75,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "9/16",
+  "vs_opp": "2/2",
+  "minutes": 18.8,
+  "status": "ACTIVE",
+  "season_avg": 6.6,
+  "l10_avg": 6.1,
+  "reasons": [
+   "Implied team total 113.0 (high vs slate avg 107.0)",
+   "Over hit 6/10 of last 10 at 4.5",
+   "Last game: 12 (over the line)",
+   "Last 2 vs MEM: 20, 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 12.0,
+  "open_line": 4.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    4.5,
+    -120
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.701
+  }
+ },
+ {
   "game_id": "401909452",
   "game": "BOS @ DET",
   "player": "Sam Hauser",
@@ -43,6 +90,7 @@
   "dist": {
    "k": "normal",
    "sd": 3.981
-  }
+  },
+  "locked": true
  }
 ]
