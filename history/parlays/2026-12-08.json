@@ -11,15 +11,15 @@
     "stat": "RA",
     "side": "OVER",
     "line": 3.5,
-    "price": -110,
-    "prob": 0.589,
-    "edge": 0.065,
+    "price": -114,
+    "prob": 0.592,
+    "edge": 0.059,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       3.5,
-      -110
+      -114
      ]
     },
     "projection": 4.6,
@@ -29,13 +29,13 @@
     }
    }
   ],
-  "hit": 0.589,
-  "payout": 1.91,
-  "odds": -110,
-  "ev": 0.124,
+  "hit": 0.592,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.111,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-08T02:09:17.553912-05:00"
+  "made": "2026-12-08T03:36:03.717476-05:00"
  },
  {
   "legs": [
@@ -73,6 +73,6 @@
   "ev": 0.11,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-08T02:09:17.553912-05:00"
+  "made": "2026-12-08T03:36:03.717476-05:00"
  }
 ]

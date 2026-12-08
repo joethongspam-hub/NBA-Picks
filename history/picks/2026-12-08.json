@@ -10,11 +10,11 @@
   "side": "OVER",
   "line": 3.5,
   "line_source": "DraftKings",
-  "price": -110,
+  "price": -114,
   "projection": 4.6,
-  "prob": 0.589,
-  "edge": 0.065,
-  "score": 6.08,
+  "prob": 0.592,
+  "edge": 0.059,
+  "score": 5.51,
   "grade": "B",
   "hit_l5": "2/5",
   "hit_l10": "5/10",
@@ -37,7 +37,7 @@
   "books": {
    "DraftKings": [
     3.5,
-    -110
+    -114
    ]
   },
   "dist": {
