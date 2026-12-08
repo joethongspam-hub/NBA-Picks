@@ -10,11 +10,11 @@
   "side": "OVER",
   "line": 3.5,
   "line_source": "DraftKings",
-  "price": -112,
+  "price": -110,
   "projection": 4.6,
-  "prob": 0.591,
-  "edge": 0.063,
-  "score": 5.81,
+  "prob": 0.589,
+  "edge": 0.065,
+  "score": 6.08,
   "grade": "B",
   "hit_l5": "2/5",
   "hit_l10": "5/10",
@@ -37,58 +37,12 @@
   "books": {
    "DraftKings": [
     3.5,
-    -112
+    -110
    ]
   },
   "dist": {
    "k": "normal",
    "sd": 2.828
-  }
- },
- {
-  "game_id": "401937079",
-  "game": "BOS @ ATL",
-  "player": "Neemias Queta",
-  "player_id": "4397424",
-  "team": "BOS",
-  "opp": "ATL",
-  "stat": "PTS",
-  "side": "OVER",
-  "line": 8.5,
-  "line_source": "DraftKings",
-  "price": -127,
-  "projection": 10.6,
-  "prob": 0.623,
-  "edge": 0.063,
-  "score": 5.71,
-  "grade": "B",
-  "hit_l5": "5/5",
-  "hit_l10": "8/10",
-  "hit_season": "14/22",
-  "vs_opp": "2/3",
-  "minutes": 22.8,
-  "status": "ACTIVE",
-  "season_avg": 10.5,
-  "l10_avg": 12.4,
-  "reasons": [
-   "Over hit 8/10 of last 10 at 8.5",
-   "Last game: 10 (over the line)",
-   "Last 3 vs ATL: 11, 5, 14"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 10.0,
-  "open_line": 8.5,
-  "open_price": -111,
-  "books": {
-   "DraftKings": [
-    8.5,
-    -127
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 4.427
   }
  },
  {
