@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-08T00:27:39.276249-05:00",
+ "picks": [
+  {
+   "game_id": "401937080",
+   "game": "SA @ MEM",
+   "market": "Moneyline",
+   "pick": "SA ML",
+   "side": "away",
+   "line": null,
+   "price": -354,
+   "prob": 0.8,
+   "model_prob": 0.896,
+   "edge": 0.021,
+   "grade": "C",
+   "proj": "MEM 105.0 \u2013 SA 120.7",
+   "mu_h": 105.0,
+   "mu_a": 120.7,
+   "home": "MEM",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.06
+  },
+  {
+   "game_id": "401937080",
+   "game": "SA @ MEM",
+   "market": "Spread",
+   "pick": "SA -8.5",
+   "side": "away",
+   "line": 8.5,
+   "price": -108,
+   "prob": 0.573,
+   "model_prob": 0.718,
+   "edge": 0.054,
+   "grade": "A",
+   "proj": "MEM 105.0 \u2013 SA 120.7",
+   "mu_h": 105.0,
+   "mu_a": 120.7,
+   "home": "MEM",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.42
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401937079",
+    "game": "BOS @ ATL",
+    "player": "Baylor Scheierman",
+    "player_id": "4593841",
+    "team": "BOS",
+    "opp": "ATL",
+    "stat": "RA",
+    "side": "OVER",
+    "line": 3.5,
+    "price": -112,
+    "prob": 0.591,
+    "edge": 0.063,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      3.5,
+      -112
+     ]
+    },
+    "projection": 4.6,
+    "dist": {
+     "k": "normal",
+     "sd": 2.828
+    }
+   }
+  ],
+  "hit": 0.591,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.119,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-08T00:27:39.276249-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937080",
+    "game": "SA @ MEM",
+    "player": "Cedric Coward",
+    "player_id": "4903027",
+    "team": "MEM",
+    "opp": "SA",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 26.5,
+    "price": -109,
+    "prob": 0.579,
+    "edge": 0.057,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -109
+     ]
+    },
+    "projection": 24.0,
+    "dist": {
+     "k": "normal",
+     "sd": 7.087
+    }
+   }
+  ],
+  "hit": 0.579,
+  "payout": 1.92,
+  "odds": -109,
+  "ev": 0.11,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-08T00:27:39.276249-05:00"
+ }
+]

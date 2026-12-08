@@ -1,0 +1,142 @@
+[
+ {
+  "game_id": "401937079",
+  "game": "BOS @ ATL",
+  "player": "Baylor Scheierman",
+  "player_id": "4593841",
+  "team": "BOS",
+  "opp": "ATL",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 3.5,
+  "line_source": "DraftKings",
+  "price": -112,
+  "projection": 4.6,
+  "prob": 0.591,
+  "edge": 0.063,
+  "score": 5.81,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "14/23",
+  "vs_opp": "4/5",
+  "minutes": 16.8,
+  "status": "ACTIVE",
+  "season_avg": 5.0,
+  "l10_avg": 4.4,
+  "reasons": [
+   "Over hit 5/10 of last 10 at 3.5",
+   "Last game: 8 (over the line)",
+   "Last 5 vs ATL: 3, 4, 8, 7, 11"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 8.0,
+  "open_line": 3.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    3.5,
+    -112
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 2.828
+  }
+ },
+ {
+  "game_id": "401937079",
+  "game": "BOS @ ATL",
+  "player": "Neemias Queta",
+  "player_id": "4397424",
+  "team": "BOS",
+  "opp": "ATL",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 8.5,
+  "line_source": "DraftKings",
+  "price": -127,
+  "projection": 10.6,
+  "prob": 0.623,
+  "edge": 0.063,
+  "score": 5.71,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "14/22",
+  "vs_opp": "2/3",
+  "minutes": 22.8,
+  "status": "ACTIVE",
+  "season_avg": 10.5,
+  "l10_avg": 12.4,
+  "reasons": [
+   "Over hit 8/10 of last 10 at 8.5",
+   "Last game: 10 (over the line)",
+   "Last 3 vs ATL: 11, 5, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 8.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    8.5,
+    -127
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.427
+  }
+ },
+ {
+  "game_id": "401937080",
+  "game": "SA @ MEM",
+  "player": "Cedric Coward",
+  "player_id": "4903027",
+  "team": "MEM",
+  "opp": "SA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 26.5,
+  "line_source": "DraftKings",
+  "price": -109,
+  "projection": 24.0,
+  "prob": 0.579,
+  "edge": 0.057,
+  "score": 3.43,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "3/10",
+  "hit_season": "8/23",
+  "vs_opp": "2/3",
+  "minutes": 26.8,
+  "status": "QUESTIONABLE",
+  "season_avg": 25.4,
+  "l10_avg": 27.6,
+  "reasons": [
+   "Implied team total 105.5 (low vs slate avg 109.0)",
+   "Listed Day-To-Day: Calf Soreness - Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "Under hit 3/10 of last 10 at 26.5",
+   "Last game: 19 (under the line)",
+   "Last 3 vs SA: 17, 12, 31"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 19.0,
+  "open_line": 26.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    26.5,
+    -109
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.087
+  }
+ }
+]
