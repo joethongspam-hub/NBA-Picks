@@ -11669,6 +11669,150 @@
    "actual_min": 29.0,
    "week": "2026-W13",
    "date": "2026-W13"
+  },
+  {
+   "game_id": "401873108",
+   "game": "DAL @ SEA",
+   "player": "Zach Charbonnet",
+   "player_id": "4426385",
+   "team": "SEA",
+   "opp": "DAL",
+   "stat": "REC_YDS",
+   "side": "UNDER",
+   "line": 12.5,
+   "line_source": "6 books",
+   "price": -107,
+   "projection": 10.1,
+   "prob": 0.621,
+   "edge": 0.104,
+   "score": 10.4,
+   "grade": "A",
+   "hit_l5": "5/5",
+   "hit_l10": "7/10",
+   "hit_season": "4/4",
+   "vs_opp": "0/0",
+   "minutes": 18.4,
+   "status": "ACTIVE",
+   "season_avg": 7.6,
+   "l10_avg": 6.8,
+   "reasons": [
+    "Weather: wind 11 mph (gusts 28): passing trimmed 9%",
+    "DAL allows receiving yards to RBs (+18%)",
+    "Implied team total 29.2 (high vs avg 21.6)",
+    "Favorite by 7: expect more rushing",
+    "Price out: +3.0 carries",
+    "Under hit 5/5 last 5, 7/10 last 10 at 12.5",
+    "Last game: 12 (under the line)"
+   ],
+   "actual": 14.0,
+   "result": "LOSS",
+   "last_game": 12.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     12.5,
+     -107
+    ],
+    "FanDuel": [
+     12.5,
+     -114
+    ],
+    "BetOnline.ag": [
+     12.5,
+     -111
+    ],
+    "BetRivers": [
+     12.5,
+     -121
+    ],
+    "BetMGM": [
+     13.5,
+     -110
+    ],
+    "Bovada": [
+     12.5,
+     -110
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.808
+   },
+   "actual_min": 25.0,
+   "week": "2026-W13",
+   "date": "2026-W13"
+  },
+  {
+   "game_id": "401873108",
+   "game": "DAL @ SEA",
+   "player": "AJ Barner",
+   "player_id": "4576297",
+   "team": "SEA",
+   "opp": "DAL",
+   "stat": "REC_YDS",
+   "side": "UNDER",
+   "line": 25.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 24.2,
+   "prob": 0.576,
+   "edge": 0.046,
+   "score": 4.56,
+   "grade": "C",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "9/11",
+   "vs_opp": "0/0",
+   "minutes": 4.6,
+   "status": "ACTIVE",
+   "season_avg": 24.1,
+   "l10_avg": 16.2,
+   "reasons": [
+    "Weather: wind 11 mph (gusts 28): passing trimmed 9%",
+    "Implied team total 29.2 (high vs avg 21.6)",
+    "Favorite by 7: expect more rushing",
+    "Under hit 4/5 last 5, 8/10 last 10 at 25.5",
+    "Last game: 16 (under the line)"
+   ],
+   "actual": 34.0,
+   "result": "LOSS",
+   "last_game": 16.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     25.5,
+     -113
+    ],
+    "FanDuel": [
+     24.5,
+     -114
+    ],
+    "BetOnline.ag": [
+     25.5,
+     -114
+    ],
+    "BetRivers": [
+     25.5,
+     -113
+    ],
+    "BetMGM": [
+     26.5,
+     -125
+    ],
+    "Bovada": [
+     25.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.732
+   },
+   "actual_min": 5.0,
+   "week": "2026-W13",
+   "date": "2026-W13"
   }
  ]
 }
