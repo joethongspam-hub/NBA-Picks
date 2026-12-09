@@ -35,44 +35,7 @@
   "ev": 0.111,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-08T03:36:03.717476-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401937080",
-    "game": "SA @ MEM",
-    "player": "Cedric Coward",
-    "player_id": "4903027",
-    "team": "MEM",
-    "opp": "SA",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 26.5,
-    "price": -109,
-    "prob": 0.579,
-    "edge": 0.057,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      26.5,
-      -109
-     ]
-    },
-    "projection": 24.0,
-    "dist": {
-     "k": "normal",
-     "sd": 7.087
-    }
-   }
-  ],
-  "hit": 0.579,
-  "payout": 1.92,
-  "odds": -109,
-  "ev": 0.11,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-08T03:36:03.717476-05:00"
+  "made": "2026-12-08T03:36:03.717476-05:00",
+  "locked": true
  }
 ]

@@ -43,54 +43,7 @@
   "dist": {
    "k": "normal",
    "sd": 2.828
-  }
- },
- {
-  "game_id": "401937080",
-  "game": "SA @ MEM",
-  "player": "Cedric Coward",
-  "player_id": "4903027",
-  "team": "MEM",
-  "opp": "SA",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 26.5,
-  "line_source": "DraftKings",
-  "price": -109,
-  "projection": 24.0,
-  "prob": 0.579,
-  "edge": 0.057,
-  "score": 3.43,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "3/10",
-  "hit_season": "8/23",
-  "vs_opp": "2/3",
-  "minutes": 26.8,
-  "status": "QUESTIONABLE",
-  "season_avg": 25.4,
-  "l10_avg": 27.6,
-  "reasons": [
-   "Implied team total 105.5 (low vs slate avg 109.0)",
-   "Listed Day-To-Day: Calf Soreness - Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "Under hit 3/10 of last 10 at 26.5",
-   "Last game: 19 (under the line)",
-   "Last 3 vs SA: 17, 12, 31"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 19.0,
-  "open_line": 26.5,
-  "open_price": -114,
-  "books": {
-   "DraftKings": [
-    26.5,
-    -109
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 7.087
-  }
+  "locked": true
  }
 ]
