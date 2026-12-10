@@ -1,0 +1,170 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401937109",
+    "game": "IND @ WSH",
+    "player": "Tyrese Haliburton",
+    "player_id": "4396993",
+    "team": "IND",
+    "opp": "WSH",
+    "stat": "PA",
+    "side": "OVER",
+    "line": 22.5,
+    "price": -113,
+    "prob": 0.728,
+    "edge": 0.198,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -113
+     ]
+    },
+    "projection": 30.4,
+    "dist": {
+     "k": "normal",
+     "sd": 6.621
+    }
+   }
+  ],
+  "hit": 0.728,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.372,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-10T01:27:56.005289-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937116",
+    "game": "MIN @ SAC",
+    "player": "Terrence Shannon Jr.",
+    "player_id": "4432847",
+    "team": "MIN",
+    "opp": "SAC",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -114,
+    "prob": 0.611,
+    "edge": 0.078,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -114
+     ]
+    },
+    "projection": 16.5,
+    "dist": {
+     "k": "normal",
+     "sd": 8.26
+    }
+   }
+  ],
+  "hit": 0.611,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.147,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-10T01:27:56.005289-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937109",
+    "game": "IND @ WSH",
+    "player": "Tyrese Haliburton",
+    "player_id": "4396993",
+    "team": "IND",
+    "opp": "WSH",
+    "stat": "PA",
+    "side": "OVER",
+    "line": 22.5,
+    "price": -113,
+    "prob": 0.728,
+    "edge": 0.198,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -113
+     ]
+    },
+    "projection": 30.4,
+    "dist": {
+     "k": "normal",
+     "sd": 6.621
+    }
+   },
+   {
+    "game_id": "401937115",
+    "game": "UTAH @ LAL",
+    "player": "Collin Sexton",
+    "player_id": "4277811",
+    "team": "LAL",
+    "opp": "UTAH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -127,
+    "prob": 0.711,
+    "edge": 0.151,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -127
+     ]
+    },
+    "projection": 12.7,
+    "dist": {
+     "k": "normal",
+     "sd": 7.011
+    }
+   },
+   {
+    "game_id": "401938680",
+    "game": "DET @ PHI",
+    "player": "John Collins",
+    "player_id": "3908845",
+    "team": "DET",
+    "opp": "PHI",
+    "stat": "AST",
+    "side": "UNDER",
+    "line": 1.5,
+    "price": -177,
+    "prob": 0.732,
+    "edge": 0.093,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      1.5,
+      -177
+     ]
+    },
+    "projection": 0.7,
+    "dist": {
+     "k": "normal",
+     "sd": 0.849
+    }
+   }
+  ],
+  "hit": 0.3789,
+  "payout": 5.27,
+  "odds": 427,
+  "ev": 0.998,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-10T01:27:56.005289-05:00"
+ }
+]

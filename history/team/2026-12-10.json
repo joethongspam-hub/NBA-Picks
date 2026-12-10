@@ -1,0 +1,207 @@
+{
+ "made": "2026-12-10T01:27:56.005289-05:00",
+ "picks": [
+  {
+   "game_id": "401937108",
+   "game": "CHI @ ORL",
+   "market": "Moneyline",
+   "pick": "ORL ML",
+   "side": "home",
+   "line": null,
+   "price": -344,
+   "prob": 0.791,
+   "model_prob": 0.877,
+   "edge": 0.016,
+   "grade": "C",
+   "proj": "ORL 116.2 \u2013 CHI 101.7",
+   "mu_h": 116.18,
+   "mu_a": 101.7,
+   "home": "ORL",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 1.6
+  },
+  {
+   "game_id": "401937108",
+   "game": "CHI @ ORL",
+   "market": "Spread",
+   "pick": "ORL -7.5",
+   "side": "home",
+   "line": -7.5,
+   "price": -116,
+   "prob": 0.583,
+   "model_prob": 0.712,
+   "edge": 0.046,
+   "grade": "B",
+   "proj": "ORL 116.2 \u2013 CHI 101.7",
+   "mu_h": 116.18,
+   "mu_a": 101.7,
+   "home": "ORL",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 4.56
+  },
+  {
+   "game_id": "401937109",
+   "game": "IND @ WSH",
+   "market": "Moneyline",
+   "pick": "IND ML",
+   "side": "away",
+   "line": null,
+   "price": -205,
+   "prob": 0.69,
+   "model_prob": 0.774,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "WSH 117.0 \u2013 IND 126.4",
+   "mu_h": 117.02,
+   "mu_a": 126.41,
+   "home": "WSH",
+   "away": "IND",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "IND injuries (Jackson): -1.2 pts"
+   ],
+   "score": 1.82
+  },
+  {
+   "game_id": "401937109",
+   "game": "IND @ WSH",
+   "market": "Spread",
+   "pick": "IND -5.5",
+   "side": "away",
+   "line": 5.5,
+   "price": -105,
+   "prob": 0.536,
+   "model_prob": 0.622,
+   "edge": 0.023,
+   "grade": "C",
+   "proj": "WSH 117.0 \u2013 IND 126.4",
+   "mu_h": 117.02,
+   "mu_a": 126.41,
+   "home": "WSH",
+   "away": "IND",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "IND injuries (Jackson): -1.2 pts"
+   ],
+   "score": 2.35
+  },
+  {
+   "game_id": "401938765",
+   "game": "POR @ DAL",
+   "market": "Moneyline",
+   "pick": "DAL ML",
+   "side": "home",
+   "line": null,
+   "price": -119,
+   "prob": 0.597,
+   "model_prob": 0.736,
+   "edge": 0.054,
+   "grade": "A",
+   "proj": "DAL 115.2 \u2013 POR 107.3",
+   "mu_h": 115.17,
+   "mu_a": 107.28,
+   "home": "DAL",
+   "away": "POR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "POR injuries (Holiday): -3.0 pts"
+   ],
+   "score": 5.35
+  },
+  {
+   "game_id": "401938765",
+   "game": "POR @ DAL",
+   "market": "Spread",
+   "pick": "DAL -1.5",
+   "side": "home",
+   "line": -1.5,
+   "price": -110,
+   "prob": 0.568,
+   "model_prob": 0.695,
+   "edge": 0.045,
+   "grade": "B",
+   "proj": "DAL 115.2 \u2013 POR 107.3",
+   "mu_h": 115.17,
+   "mu_a": 107.28,
+   "home": "DAL",
+   "away": "POR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "POR injuries (Holiday): -3.0 pts"
+   ],
+   "score": 4.45
+  },
+  {
+   "game_id": "401937113",
+   "game": "OKC @ PHX",
+   "market": "Moneyline",
+   "pick": "OKC ML",
+   "side": "away",
+   "line": null,
+   "price": -169,
+   "prob": 0.659,
+   "model_prob": 0.765,
+   "edge": 0.031,
+   "grade": "B",
+   "proj": "PHX 104.2 \u2013 OKC 113.2",
+   "mu_h": 104.2,
+   "mu_a": 113.25,
+   "home": "PHX",
+   "away": "OKC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.11
+  },
+  {
+   "game_id": "401937113",
+   "game": "OKC @ PHX",
+   "market": "Spread",
+   "pick": "OKC -3.5",
+   "side": "away",
+   "line": 3.5,
+   "price": -108,
+   "prob": 0.557,
+   "model_prob": 0.671,
+   "edge": 0.038,
+   "grade": "B",
+   "proj": "PHX 104.2 \u2013 OKC 113.2",
+   "mu_h": 104.2,
+   "mu_a": 113.25,
+   "home": "PHX",
+   "away": "OKC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.79
+  },
+  {
+   "game_id": "401937116",
+   "game": "MIN @ SAC",
+   "market": "Spread",
+   "pick": "SAC +9.5",
+   "side": "home",
+   "line": 9.5,
+   "price": -110,
+   "prob": 0.547,
+   "model_prob": 0.634,
+   "edge": 0.023,
+   "grade": "C",
+   "proj": "SAC 103.6 \u2013 MIN 108.8",
+   "mu_h": 103.61,
+   "mu_a": 108.82,
+   "home": "SAC",
+   "away": "MIN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.33
+  }
+ ]
+}
