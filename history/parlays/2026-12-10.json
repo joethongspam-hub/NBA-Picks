@@ -4,44 +4,6 @@
    {
     "game_id": "401937115",
     "game": "UTAH @ LAL",
-    "player": "Austin Reaves",
-    "player_id": "4066457",
-    "team": "LAL",
-    "opp": "UTAH",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 41.5,
-    "price": -112,
-    "prob": 0.7,
-    "edge": 0.172,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      41.5,
-      -112
-     ]
-    },
-    "projection": 34.2,
-    "dist": {
-     "k": "normal",
-     "sd": 7.413
-    }
-   }
-  ],
-  "hit": 0.7,
-  "payout": 1.89,
-  "odds": -112,
-  "ev": 0.325,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-10T04:46:44.208099-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401937115",
-    "game": "UTAH @ LAL",
     "player": "Collin Sexton",
     "player_id": "4277811",
     "team": "LAL",
@@ -63,7 +25,7 @@
     "projection": 11.0,
     "dist": {
      "k": "normal",
-     "sd": 6.073
+     "sd": 6.074
     }
    }
   ],
@@ -71,9 +33,47 @@
   "payout": 1.87,
   "odds": -115,
   "ev": 0.292,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-10T06:34:20.394675-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937115",
+    "game": "UTAH @ LAL",
+    "player": "Austin Reaves",
+    "player_id": "4066457",
+    "team": "LAL",
+    "opp": "UTAH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 40.5,
+    "price": -112,
+    "prob": 0.679,
+    "edge": 0.151,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      40.5,
+      -112
+     ]
+    },
+    "projection": 34.2,
+    "dist": {
+     "k": "normal",
+     "sd": 7.414
+    }
+   }
+  ],
+  "hit": 0.679,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.285,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-10T04:46:44.208099-05:00"
+  "made": "2026-12-10T06:34:20.394675-05:00"
  },
  {
   "legs": [
@@ -101,74 +101,9 @@
     "projection": 34.0,
     "dist": {
      "k": "normal",
-     "sd": 6.786
+     "sd": 6.787
     }
    },
-   {
-    "game_id": "401937115",
-    "game": "UTAH @ LAL",
-    "player": "Austin Reaves",
-    "player_id": "4066457",
-    "team": "LAL",
-    "opp": "UTAH",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 41.5,
-    "price": -112,
-    "prob": 0.7,
-    "edge": 0.172,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      41.5,
-      -112
-     ]
-    },
-    "projection": 34.2,
-    "dist": {
-     "k": "normal",
-     "sd": 7.413
-    }
-   },
-   {
-    "game_id": "401937114",
-    "game": "DEN @ GS",
-    "player": "De'Anthony Melton",
-    "player_id": "4066436",
-    "team": "GS",
-    "opp": "DEN",
-    "stat": "RA",
-    "side": "OVER",
-    "line": 5.5,
-    "price": -143,
-    "prob": 0.651,
-    "edge": 0.062,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      5.5,
-      -143
-     ]
-    },
-    "projection": 7.3,
-    "dist": {
-     "k": "normal",
-     "sd": 3.054
-    }
-   }
-  ],
-  "hit": 0.3304,
-  "payout": 5.85,
-  "odds": 485,
-  "ev": 0.934,
-  "type": "safe",
-  "label": "Safest",
-  "made": "2026-12-10T04:46:44.208099-05:00"
- },
- {
-  "legs": [
    {
     "game_id": "401937115",
     "game": "UTAH @ LAL",
@@ -193,34 +128,7 @@
     "projection": 11.0,
     "dist": {
      "k": "normal",
-     "sd": 6.073
-    }
-   },
-   {
-    "game_id": "401937109",
-    "game": "IND @ WSH",
-    "player": "Aaron Nesmith",
-    "player_id": "4396909",
-    "team": "IND",
-    "opp": "WSH",
-    "stat": "AST",
-    "side": "OVER",
-    "line": 1.5,
-    "price": -138,
-    "prob": 0.668,
-    "edge": 0.088,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      1.5,
-      -138
-     ]
-    },
-    "projection": 2.6,
-    "dist": {
-     "k": "normal",
-     "sd": 1.624
+     "sd": 6.074
     }
    },
    {
@@ -234,7 +142,7 @@
     "side": "OVER",
     "line": 5.5,
     "price": -134,
-    "prob": 0.65,
+    "prob": 0.651,
     "edge": 0.078,
     "grade": "A",
     "line_source": "DraftKings",
@@ -251,12 +159,12 @@
     }
    }
   ],
-  "hit": 0.3,
-  "payout": 5.63,
-  "odds": 463,
-  "ev": 0.689,
-  "type": "value",
-  "label": "Best value",
-  "made": "2026-12-10T04:46:44.208099-05:00"
+  "hit": 0.3261,
+  "payout": 5.94,
+  "odds": 494,
+  "ev": 0.938,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-10T06:34:20.394675-05:00"
  }
 ]

@@ -144,10 +144,10 @@
    "pick": "OKC ML",
    "side": "away",
    "line": null,
-   "price": -155,
-   "prob": 0.648,
+   "price": -161,
+   "prob": 0.653,
    "model_prob": 0.765,
-   "edge": 0.04,
+   "edge": 0.036,
    "grade": "B",
    "proj": "PHX 104.2 \u2013 OKC 113.2",
    "mu_h": 104.2,
@@ -157,7 +157,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.97
+   "score": 3.64
   },
   {
    "game_id": "401937113",
