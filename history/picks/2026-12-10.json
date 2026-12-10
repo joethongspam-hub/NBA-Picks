@@ -10,11 +10,11 @@
   "side": "UNDER",
   "line": 41.5,
   "line_source": "DraftKings",
-  "price": -124,
+  "price": -112,
   "projection": 34.2,
-  "prob": 0.71,
-  "edge": 0.156,
-  "score": 12.49,
+  "prob": 0.7,
+  "edge": 0.172,
+  "score": 13.76,
   "grade": "A",
   "hit_l5": "5/5",
   "hit_l10": "9/10",
@@ -38,7 +38,7 @@
   "books": {
    "DraftKings": [
     41.5,
-    -124
+    -112
    ]
   },
   "dist": {
@@ -53,136 +53,43 @@
   "player_id": "4277811",
   "team": "LAL",
   "opp": "UTAH",
-  "stat": "PRA",
+  "stat": "PA",
   "side": "UNDER",
-  "line": 19.5,
+  "line": 16.5,
   "line_source": "DraftKings",
-  "price": -127,
-  "projection": 12.7,
-  "prob": 0.711,
-  "edge": 0.151,
-  "score": 12.33,
+  "price": -115,
+  "projection": 11.0,
+  "prob": 0.691,
+  "edge": 0.156,
+  "score": 12.73,
   "grade": "A",
   "hit_l5": "5/5",
-  "hit_l10": "10/10",
-  "hit_season": "18/22",
+  "hit_l10": "9/10",
+  "hit_season": "17/22",
   "vs_opp": "3/5",
   "minutes": 17.6,
   "status": "ACTIVE",
-  "season_avg": 16.2,
-  "l10_avg": 13.3,
+  "season_avg": 14.2,
+  "l10_avg": 11.4,
   "reasons": [
-   "Under hit 10/10 of last 10 at 19.5",
-   "Last game: 8 (under the line)",
-   "Last 5 vs UTAH: 18, 13, 16, 24, 26"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 18.5,
-  "open_price": -113,
-  "books": {
-   "DraftKings": [
-    19.5,
-    -127
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.011
-  }
- },
- {
-  "game_id": "401937112",
-  "game": "TOR @ MIL",
-  "player": "Brayden Burries",
-  "player_id": "5082206",
-  "team": "MIL",
-  "opp": "TOR",
-  "stat": "RA",
-  "side": "OVER",
-  "line": 6.5,
-  "line_source": "DraftKings",
-  "price": 110,
-  "projection": 7.8,
-  "prob": 0.571,
-  "edge": 0.095,
-  "score": 8.45,
-  "grade": "B",
-  "hit_l5": "5/5",
-  "hit_l10": "8/10",
-  "hit_season": "16/24",
-  "vs_opp": "2/2",
-  "minutes": 23.6,
-  "status": "ACTIVE",
-  "season_avg": 8.3,
-  "l10_avg": 9.1,
-  "reasons": [
-   "Over hit 8/10 of last 10 at 6.5",
-   "Last game: 8 (over the line)",
-   "Last 2 vs TOR: 14, 17"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 6.5,
-  "open_price": 105,
-  "books": {
-   "DraftKings": [
-    6.5,
-    110
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 3.271
-  }
- },
- {
-  "game_id": "401937110",
-  "game": "NO @ BKN",
-  "player": "Saddiq Bey",
-  "player_id": "4397136",
-  "team": "NO",
-  "opp": "BKN",
-  "stat": "RA",
-  "side": "OVER",
-  "line": 5.5,
-  "line_source": "DraftKings",
-  "price": -132,
-  "projection": 7.1,
-  "prob": 0.649,
-  "edge": 0.08,
-  "score": 7.69,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "9/10",
-  "hit_season": "18/24",
-  "vs_opp": "1/3",
-  "minutes": 28.4,
-  "status": "ACTIVE",
-  "season_avg": 7.4,
-  "l10_avg": 8.3,
-  "reasons": [
-   "Implied team total 115.0 (high vs slate avg 111.9)",
-   "Over hit 9/10 of last 10 at 5.5",
-   "Last game: 7 (over the line)",
-   "Last 3 vs BKN: 3, 5, 7"
+   "Under hit 9/10 of last 10 at 16.5",
+   "Last game: 7 (under the line)",
+   "Last 5 vs UTAH: 16, 13, 14, 19, 22"
   ],
   "actual": null,
   "result": null,
   "last_game": 7.0,
-  "open_line": 6.5,
-  "open_price": 100,
+  "open_line": 15.5,
+  "open_price": -105,
   "books": {
    "DraftKings": [
-    5.5,
-    -132
+    16.5,
+    -115
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 2.666
+   "sd": 6.073
   }
  },
  {
@@ -196,11 +103,11 @@
   "side": "UNDER",
   "line": 31.5,
   "line_source": "DraftKings",
-  "price": -125,
+  "price": -121,
   "projection": 26.9,
-  "prob": 0.631,
-  "edge": 0.076,
-  "score": 7.51,
+  "prob": 0.628,
+  "edge": 0.08,
+  "score": 7.98,
   "grade": "B",
   "hit_l5": "5/5",
   "hit_l10": "7/10",
@@ -223,7 +130,7 @@
   "books": {
    "DraftKings": [
     31.5,
-    -125
+    -121
    ]
   },
   "dist": {
@@ -232,51 +139,96 @@
   }
  },
  {
-  "game_id": "401938680",
-  "game": "DET @ PHI",
-  "player": "John Collins",
-  "player_id": "3908845",
-  "team": "DET",
-  "opp": "PHI",
-  "stat": "AST",
-  "side": "UNDER",
-  "line": 1.5,
+  "game_id": "401937112",
+  "game": "TOR @ MIL",
+  "player": "Brayden Burries",
+  "player_id": "5082206",
+  "team": "MIL",
+  "opp": "TOR",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 6.5,
   "line_source": "DraftKings",
-  "price": -177,
-  "projection": 0.7,
-  "prob": 0.732,
-  "edge": 0.093,
-  "score": 7.4,
-  "grade": "A",
+  "price": 104,
+  "projection": 7.8,
+  "prob": 0.576,
+  "edge": 0.086,
+  "score": 7.67,
+  "grade": "B",
   "hit_l5": "5/5",
-  "hit_l10": "9/10",
-  "hit_season": "20/22",
-  "vs_opp": "3/4",
-  "minutes": 28.5,
+  "hit_l10": "8/10",
+  "hit_season": "16/24",
+  "vs_opp": "2/2",
+  "minutes": 23.6,
   "status": "ACTIVE",
-  "season_avg": 0.8,
-  "l10_avg": 0.7,
+  "season_avg": 8.3,
+  "l10_avg": 9.1,
   "reasons": [
-   "Assists: grade lowered one level (17-17 on real lines)",
-   "Implied team total 104.5 (low vs slate avg 111.9)",
-   "Under hit 9/10 of last 10 at 1.5",
-   "Last game: 0 (under the line)",
-   "Last 4 vs PHI: 0, 0, 2, 0"
+   "Over hit 8/10 of last 10 at 6.5",
+   "Last game: 8 (over the line)",
+   "Last 2 vs TOR: 14, 17"
   ],
   "actual": null,
   "result": null,
-  "last_game": 0.0,
-  "open_line": 1.5,
-  "open_price": -184,
+  "last_game": 8.0,
+  "open_line": 6.5,
+  "open_price": 105,
   "books": {
    "DraftKings": [
-    1.5,
-    -177
+    6.5,
+    104
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 0.849
+   "sd": 3.271
+  }
+ },
+ {
+  "game_id": "401937110",
+  "game": "NO @ BKN",
+  "player": "Saddiq Bey",
+  "player_id": "4397136",
+  "team": "NO",
+  "opp": "BKN",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 5.5,
+  "line_source": "DraftKings",
+  "price": -134,
+  "projection": 7.1,
+  "prob": 0.65,
+  "edge": 0.078,
+  "score": 7.49,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "18/24",
+  "vs_opp": "1/3",
+  "minutes": 28.4,
+  "status": "ACTIVE",
+  "season_avg": 7.4,
+  "l10_avg": 8.3,
+  "reasons": [
+   "Implied team total 115.0 (high vs slate avg 111.9)",
+   "Over hit 9/10 of last 10 at 5.5",
+   "Last game: 7 (over the line)",
+   "Last 3 vs BKN: 3, 5, 7"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 6.5,
+  "open_price": 100,
+  "books": {
+   "DraftKings": [
+    5.5,
+    -134
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 2.666
   }
  },
  {
@@ -290,11 +242,11 @@
   "side": "OVER",
   "line": 5.5,
   "line_source": "DraftKings",
-  "price": -119,
+  "price": -117,
   "projection": 7.6,
-  "prob": 0.623,
-  "edge": 0.08,
-  "score": 7.25,
+  "prob": 0.621,
+  "edge": 0.082,
+  "score": 7.48,
   "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "7/10",
@@ -318,12 +270,105 @@
   "books": {
    "DraftKings": [
     5.5,
-    -119
+    -117
    ]
   },
   "dist": {
    "k": "normal",
    "sd": 4.057
+  }
+ },
+ {
+  "game_id": "401938680",
+  "game": "DET @ PHI",
+  "player": "Joel Embiid",
+  "player_id": "3059318",
+  "team": "PHI",
+  "opp": "DET",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 33.5,
+  "line_source": "DraftKings",
+  "price": -124,
+  "projection": 28.6,
+  "prob": 0.644,
+  "edge": 0.09,
+  "score": 7.2,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "13/17",
+  "vs_opp": "0/1",
+  "minutes": 31.5,
+  "status": "ACTIVE",
+  "season_avg": 30.8,
+  "l10_avg": 28.5,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Under hit 8/10 of last 10 at 33.5",
+   "Last game: 31 (under the line)",
+   "Last 1 vs DET: 41"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 31.0,
+  "open_line": 32.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    33.5,
+    -124
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.181
+  }
+ },
+ {
+  "game_id": "401938765",
+  "game": "POR @ DAL",
+  "player": "Deni Avdija",
+  "player_id": "4683021",
+  "team": "POR",
+  "opp": "DAL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 33.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 30.4,
+  "prob": 0.594,
+  "edge": 0.077,
+  "score": 7.14,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "4/10",
+  "hit_season": "15/21",
+  "vs_opp": "1/3",
+  "minutes": 34.1,
+  "status": "ACTIVE",
+  "season_avg": 30.8,
+  "l10_avg": 33.2,
+  "reasons": [
+   "Under hit 4/10 of last 10 at 33.5",
+   "Last game: 32 (under the line)",
+   "Last 3 vs DAL: 29, 36, 35"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 32.0,
+  "open_line": 33.5,
+  "open_price": -124,
+  "books": {
+   "DraftKings": [
+    33.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.048
   }
  },
  {
@@ -335,25 +380,25 @@
   "opp": "WSH",
   "stat": "PTS",
   "side": "OVER",
-  "line": 12.5,
+  "line": 11.5,
   "line_source": "DraftKings",
-  "price": -103,
+  "price": -129,
   "projection": 14.8,
-  "prob": 0.584,
+  "prob": 0.641,
   "edge": 0.077,
-  "score": 7.07,
+  "score": 7.12,
   "grade": "B",
   "hit_l5": "4/5",
   "hit_l10": "9/10",
   "hit_season": "14/21",
-  "vs_opp": "2/4",
+  "vs_opp": "3/4",
   "minutes": 27.7,
   "status": "ACTIVE",
   "season_avg": 13.2,
   "l10_avg": 15.9,
   "reasons": [
-   "Implied team total 119.0 (high vs slate avg 111.9)",
-   "Over hit 9/10 of last 10 at 12.5",
+   "Implied team total 118.5 (high vs slate avg 111.9)",
+   "Over hit 9/10 of last 10 at 11.5",
    "Last game: 16 (over the line)",
    "Last 4 vs WSH: 14, 12, 2, 17"
   ],
@@ -364,106 +409,62 @@
   "open_price": -103,
   "books": {
    "DraftKings": [
-    12.5,
-    -103
+    11.5,
+    -129
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.867
+   "sd": 5.862
   }
  },
  {
   "game_id": "401937109",
   "game": "IND @ WSH",
-  "player": "Tyrese Haliburton",
-  "player_id": "4396993",
+  "player": "Aaron Nesmith",
+  "player_id": "4396909",
   "team": "IND",
   "opp": "WSH",
-  "stat": "PA",
+  "stat": "AST",
   "side": "OVER",
-  "line": 22.5,
+  "line": 1.5,
   "line_source": "DraftKings",
-  "price": -113,
-  "projection": 30.4,
-  "prob": 0.728,
-  "edge": 0.198,
-  "score": 6.86,
+  "price": -138,
+  "projection": 2.6,
+  "prob": 0.668,
+  "edge": 0.088,
+  "score": 7.06,
   "grade": "A",
-  "hit_l5": "4/5",
-  "hit_l10": "5/6",
-  "hit_season": "5/6",
-  "vs_opp": "0/0",
-  "minutes": 27.5,
-  "status": "ACTIVE",
-  "season_avg": 30.0,
-  "l10_avg": 30.0,
-  "reasons": [
-   "Implied team total 119.0 (high vs slate avg 111.9)",
-   "WSH allows assists to Gs (+8% vs expected)",
-   "Over hit 5/6 of last 6 at 22.5",
-   "Last game: 37 (over the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 37.0,
-  "open_line": 22.5,
-  "open_price": -109,
-  "books": {
-   "DraftKings": [
-    22.5,
-    -113
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.621
-  }
- },
- {
-  "game_id": "401937108",
-  "game": "CHI @ ORL",
-  "player": "Jalen Suggs",
-  "player_id": "4432165",
-  "team": "ORL",
-  "opp": "CHI",
-  "stat": "REB",
-  "side": "OVER",
-  "line": 4.5,
-  "line_source": "DraftKings",
-  "price": 121,
-  "projection": 5.0,
-  "prob": 0.522,
-  "edge": 0.069,
-  "score": 6.67,
-  "grade": "B",
   "hit_l5": "3/5",
-  "hit_l10": "6/10",
-  "hit_season": "8/13",
-  "vs_opp": "0/3",
-  "minutes": 27.5,
+  "hit_l10": "7/10",
+  "hit_season": "12/20",
+  "vs_opp": "0/2",
+  "minutes": 29.7,
   "status": "ACTIVE",
-  "season_avg": 4.7,
-  "l10_avg": 5.3,
+  "season_avg": 2.2,
+  "l10_avg": 2.9,
   "reasons": [
-   "Over hit 6/10 of last 10 at 4.5",
-   "Last game: 5 (over the line)",
-   "Last 3 vs CHI: 1, 3, 4"
+   "Assists: grade lowered one level (17-17 on real lines)",
+   "WSH allows assists to Gs (+8% vs expected)",
+   "Implied team total 118.5 (high vs slate avg 111.9)",
+   "Over hit 7/10 of last 10 at 1.5",
+   "Last game: 4 (over the line)",
+   "Last 2 vs WSH: 1, 1"
   ],
   "actual": null,
   "result": null,
-  "last_game": 5.0,
-  "open_line": 3.5,
-  "open_price": -155,
+  "last_game": 4.0,
+  "open_line": 1.5,
+  "open_price": -179,
   "books": {
    "DraftKings": [
-    4.5,
-    121
+    1.5,
+    -138
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 2.233
+   "sd": 1.624
   }
  },
  {
@@ -514,49 +515,96 @@
   }
  },
  {
-  "game_id": "401938765",
-  "game": "POR @ DAL",
-  "player": "Deni Avdija",
-  "player_id": "4683021",
-  "team": "POR",
-  "opp": "DAL",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 33.5,
+  "game_id": "401937109",
+  "game": "IND @ WSH",
+  "player": "Tyrese Haliburton",
+  "player_id": "4396993",
+  "team": "IND",
+  "opp": "WSH",
+  "stat": "PRA",
+  "side": "OVER",
+  "line": 26.5,
   "line_source": "DraftKings",
-  "price": -113,
-  "projection": 30.4,
-  "prob": 0.599,
-  "edge": 0.069,
-  "score": 6.33,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "4/10",
-  "hit_season": "15/21",
-  "vs_opp": "1/3",
-  "minutes": 34.1,
+  "price": -122,
+  "projection": 34.0,
+  "prob": 0.725,
+  "edge": 0.176,
+  "score": 6.1,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "5/6",
+  "hit_season": "5/6",
+  "vs_opp": "0/0",
+  "minutes": 27.5,
   "status": "ACTIVE",
-  "season_avg": 30.8,
-  "l10_avg": 33.2,
+  "season_avg": 33.8,
+  "l10_avg": 33.8,
   "reasons": [
-   "Under hit 4/10 of last 10 at 33.5",
-   "Last game: 32 (under the line)",
-   "Last 3 vs DAL: 29, 36, 35"
+   "Implied team total 118.5 (high vs slate avg 111.9)",
+   "WSH allows assists to Gs (+8% vs expected)",
+   "Over hit 5/6 of last 6 at 26.5",
+   "Last game: 40 (over the line)"
   ],
   "actual": null,
   "result": null,
-  "last_game": 32.0,
-  "open_line": 33.5,
-  "open_price": -124,
+  "last_game": 40.0,
+  "open_line": 25.5,
+  "open_price": -121,
   "books": {
    "DraftKings": [
-    33.5,
-    -113
+    26.5,
+    -122
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 7.048
+   "sd": 6.786
+  }
+ },
+ {
+  "game_id": "401937108",
+  "game": "CHI @ ORL",
+  "player": "Tristan da Silva",
+  "player_id": "4702382",
+  "team": "ORL",
+  "opp": "CHI",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 11.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 14.0,
+  "prob": 0.578,
+  "edge": 0.061,
+  "score": 6.09,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "14/19",
+  "vs_opp": "0/4",
+  "minutes": 27.8,
+  "status": "ACTIVE",
+  "season_avg": 12.9,
+  "l10_avg": 14.5,
+  "reasons": [
+   "Over hit 8/10 of last 10 at 11.5",
+   "Last game: 14 (over the line)",
+   "Last 4 vs CHI: 2, 7, 0, 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 11.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    11.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.196
   }
  },
  {
@@ -570,12 +618,12 @@
   "side": "OVER",
   "line": 5.5,
   "line_source": "DraftKings",
-  "price": -142,
+  "price": -143,
   "projection": 7.3,
-  "prob": 0.65,
-  "edge": 0.063,
-  "score": 6.09,
-  "grade": "B",
+  "prob": 0.651,
+  "edge": 0.062,
+  "score": 6.0,
+  "grade": "A",
   "hit_l5": "4/5",
   "hit_l10": "7/10",
   "hit_season": "16/22",
@@ -598,12 +646,59 @@
   "books": {
    "DraftKings": [
     5.5,
-    -142
+    -143
    ]
   },
   "dist": {
    "k": "normal",
    "sd": 3.054
+  }
+ },
+ {
+  "game_id": "401938680",
+  "game": "DET @ PHI",
+  "player": "John Collins",
+  "player_id": "3908845",
+  "team": "DET",
+  "opp": "PHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 21.5,
+  "line_source": "DraftKings",
+  "price": -118,
+  "projection": 17.8,
+  "prob": 0.601,
+  "edge": 0.06,
+  "score": 5.97,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "16/22",
+  "vs_opp": "2/4",
+  "minutes": 28.5,
+  "status": "ACTIVE",
+  "season_avg": 18.5,
+  "l10_avg": 18.8,
+  "reasons": [
+   "Implied team total 104.0 (low vs slate avg 111.9)",
+   "Under hit 7/10 of last 10 at 21.5",
+   "Last game: 17 (under the line)",
+   "Last 4 vs PHI: 17, 27, 24, 18"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 17.0,
+  "open_line": 20.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    21.5,
+    -118
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.719
   }
  },
  {
@@ -653,95 +748,49 @@
   }
  },
  {
-  "game_id": "401938765",
-  "game": "POR @ DAL",
-  "player": "Robert Williams III",
-  "player_id": "4066211",
-  "team": "POR",
-  "opp": "DAL",
-  "stat": "PTS",
-  "side": "UNDER",
-  "line": 7.5,
-  "line_source": "DraftKings",
-  "price": -122,
-  "projection": 5.9,
-  "prob": 0.604,
-  "edge": 0.054,
-  "score": 5.4,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "11/17",
-  "vs_opp": "2/3",
-  "minutes": 18.2,
-  "status": "ACTIVE",
-  "season_avg": 6.4,
-  "l10_avg": 5.2,
-  "reasons": [
-   "Under hit 8/10 of last 10 at 7.5",
-   "Last game: 0 (under the line)",
-   "Last 3 vs DAL: 4, 8, 6"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 0.0,
-  "open_line": 7.5,
-  "open_price": -123,
-  "books": {
-   "DraftKings": [
-    7.5,
-    -122
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 3.789
-  }
- },
- {
   "game_id": "401937108",
   "game": "CHI @ ORL",
-  "player": "Tristan da Silva",
-  "player_id": "4702382",
+  "player": "Jalen Suggs",
+  "player_id": "4432165",
   "team": "ORL",
   "opp": "CHI",
-  "stat": "PTS",
+  "stat": "REB",
   "side": "OVER",
-  "line": 11.5,
+  "line": 4.5,
   "line_source": "DraftKings",
-  "price": -112,
-  "projection": 14.0,
-  "prob": 0.582,
-  "edge": 0.054,
-  "score": 5.36,
+  "price": 113,
+  "projection": 5.0,
+  "prob": 0.528,
+  "edge": 0.058,
+  "score": 5.65,
   "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "14/19",
-  "vs_opp": "0/4",
-  "minutes": 27.8,
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "8/13",
+  "vs_opp": "0/3",
+  "minutes": 27.5,
   "status": "ACTIVE",
-  "season_avg": 12.9,
-  "l10_avg": 14.5,
+  "season_avg": 4.7,
+  "l10_avg": 5.3,
   "reasons": [
-   "Over hit 8/10 of last 10 at 11.5",
-   "Last game: 14 (over the line)",
-   "Last 4 vs CHI: 2, 7, 0, 8"
+   "Over hit 6/10 of last 10 at 4.5",
+   "Last game: 5 (over the line)",
+   "Last 3 vs CHI: 1, 3, 4"
   ],
   "actual": null,
   "result": null,
-  "last_game": 14.0,
-  "open_line": 11.5,
-  "open_price": -117,
+  "last_game": 5.0,
+  "open_line": 3.5,
+  "open_price": -155,
   "books": {
    "DraftKings": [
-    11.5,
-    -112
+    4.5,
+    113
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 7.196
+   "sd": 2.233
   }
  },
  {
@@ -801,11 +850,11 @@
   "side": "UNDER",
   "line": 27.5,
   "line_source": "DraftKings",
-  "price": -115,
+  "price": -112,
   "projection": 25.3,
-  "prob": 0.588,
-  "edge": 0.054,
-  "score": 5.3,
+  "prob": 0.586,
+  "edge": 0.058,
+  "score": 5.71,
   "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "5/10",
@@ -830,7 +879,7 @@
   "books": {
    "DraftKings": [
     27.5,
-    -115
+    -112
    ]
   },
   "dist": {
@@ -849,11 +898,11 @@
   "side": "UNDER",
   "line": 20.5,
   "line_source": "DraftKings",
-  "price": -114,
+  "price": -110,
   "projection": 16.5,
-  "prob": 0.611,
-  "edge": 0.078,
-  "score": 4.43,
+  "prob": 0.607,
+  "edge": 0.083,
+  "score": 4.72,
   "grade": "B",
   "hit_l5": "4/5",
   "hit_l10": "9/10",
@@ -877,7 +926,7 @@
   "books": {
    "DraftKings": [
     20.5,
-    -114
+    -110
    ]
   },
   "dist": {

@@ -52,10 +52,10 @@
    "pick": "IND ML",
    "side": "away",
    "line": null,
-   "price": -205,
-   "prob": 0.69,
+   "price": -197,
+   "prob": 0.684,
    "model_prob": 0.774,
-   "edge": 0.018,
+   "edge": 0.021,
    "grade": "C",
    "proj": "WSH 117.0 \u2013 IND 126.4",
    "mu_h": 117.02,
@@ -66,19 +66,19 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "IND injuries (Jackson): -1.2 pts"
    ],
-   "score": 1.82
+   "score": 2.12
   },
   {
    "game_id": "401937109",
    "game": "IND @ WSH",
    "market": "Spread",
-   "pick": "IND -5.5",
+   "pick": "IND -4.5",
    "side": "away",
-   "line": 5.5,
-   "price": -105,
-   "prob": 0.536,
-   "model_prob": 0.622,
-   "edge": 0.023,
+   "line": 4.5,
+   "price": -115,
+   "prob": 0.56,
+   "model_prob": 0.652,
+   "edge": 0.025,
    "grade": "C",
    "proj": "WSH 117.0 \u2013 IND 126.4",
    "mu_h": 117.02,
@@ -89,7 +89,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "IND injuries (Jackson): -1.2 pts"
    ],
-   "score": 2.35
+   "score": 2.54
   },
   {
    "game_id": "401938765",
@@ -144,10 +144,10 @@
    "pick": "OKC ML",
    "side": "away",
    "line": null,
-   "price": -169,
-   "prob": 0.659,
+   "price": -155,
+   "prob": 0.648,
    "model_prob": 0.765,
-   "edge": 0.031,
+   "edge": 0.04,
    "grade": "B",
    "proj": "PHX 104.2 \u2013 OKC 113.2",
    "mu_h": 104.2,
@@ -157,7 +157,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.11
+   "score": 3.97
   },
   {
    "game_id": "401937113",

@@ -2,108 +2,43 @@
  {
   "legs": [
    {
-    "game_id": "401937109",
-    "game": "IND @ WSH",
-    "player": "Tyrese Haliburton",
-    "player_id": "4396993",
-    "team": "IND",
-    "opp": "WSH",
-    "stat": "PA",
-    "side": "OVER",
-    "line": 22.5,
-    "price": -113,
-    "prob": 0.728,
-    "edge": 0.198,
+    "game_id": "401937115",
+    "game": "UTAH @ LAL",
+    "player": "Austin Reaves",
+    "player_id": "4066457",
+    "team": "LAL",
+    "opp": "UTAH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 41.5,
+    "price": -112,
+    "prob": 0.7,
+    "edge": 0.172,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      22.5,
-      -113
+      41.5,
+      -112
      ]
     },
-    "projection": 30.4,
+    "projection": 34.2,
     "dist": {
      "k": "normal",
-     "sd": 6.621
+     "sd": 7.413
     }
    }
   ],
-  "hit": 0.728,
-  "payout": 1.88,
-  "odds": -113,
-  "ev": 0.372,
+  "hit": 0.7,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.325,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-10T01:27:56.005289-05:00"
+  "made": "2026-12-10T04:46:44.208099-05:00"
  },
  {
   "legs": [
-   {
-    "game_id": "401937116",
-    "game": "MIN @ SAC",
-    "player": "Terrence Shannon Jr.",
-    "player_id": "4432847",
-    "team": "MIN",
-    "opp": "SAC",
-    "stat": "PR",
-    "side": "UNDER",
-    "line": 20.5,
-    "price": -114,
-    "prob": 0.611,
-    "edge": 0.078,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      20.5,
-      -114
-     ]
-    },
-    "projection": 16.5,
-    "dist": {
-     "k": "normal",
-     "sd": 8.26
-    }
-   }
-  ],
-  "hit": 0.611,
-  "payout": 1.88,
-  "odds": -114,
-  "ev": 0.147,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-10T01:27:56.005289-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401937109",
-    "game": "IND @ WSH",
-    "player": "Tyrese Haliburton",
-    "player_id": "4396993",
-    "team": "IND",
-    "opp": "WSH",
-    "stat": "PA",
-    "side": "OVER",
-    "line": 22.5,
-    "price": -113,
-    "prob": 0.728,
-    "edge": 0.198,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      22.5,
-      -113
-     ]
-    },
-    "projection": 30.4,
-    "dist": {
-     "k": "normal",
-     "sd": 6.621
-    }
-   },
    {
     "game_id": "401937115",
     "game": "UTAH @ LAL",
@@ -111,60 +46,217 @@
     "player_id": "4277811",
     "team": "LAL",
     "opp": "UTAH",
-    "stat": "PRA",
+    "stat": "PA",
     "side": "UNDER",
-    "line": 19.5,
-    "price": -127,
-    "prob": 0.711,
-    "edge": 0.151,
+    "line": 16.5,
+    "price": -115,
+    "prob": 0.691,
+    "edge": 0.156,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      19.5,
-      -127
+      16.5,
+      -115
      ]
     },
-    "projection": 12.7,
+    "projection": 11.0,
     "dist": {
      "k": "normal",
-     "sd": 7.011
+     "sd": 6.073
+    }
+   }
+  ],
+  "hit": 0.691,
+  "payout": 1.87,
+  "odds": -115,
+  "ev": 0.292,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-10T04:46:44.208099-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937109",
+    "game": "IND @ WSH",
+    "player": "Tyrese Haliburton",
+    "player_id": "4396993",
+    "team": "IND",
+    "opp": "WSH",
+    "stat": "PRA",
+    "side": "OVER",
+    "line": 26.5,
+    "price": -122,
+    "prob": 0.725,
+    "edge": 0.176,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -122
+     ]
+    },
+    "projection": 34.0,
+    "dist": {
+     "k": "normal",
+     "sd": 6.786
     }
    },
    {
-    "game_id": "401938680",
-    "game": "DET @ PHI",
-    "player": "John Collins",
-    "player_id": "3908845",
-    "team": "DET",
-    "opp": "PHI",
-    "stat": "AST",
+    "game_id": "401937115",
+    "game": "UTAH @ LAL",
+    "player": "Austin Reaves",
+    "player_id": "4066457",
+    "team": "LAL",
+    "opp": "UTAH",
+    "stat": "PRA",
     "side": "UNDER",
+    "line": 41.5,
+    "price": -112,
+    "prob": 0.7,
+    "edge": 0.172,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      41.5,
+      -112
+     ]
+    },
+    "projection": 34.2,
+    "dist": {
+     "k": "normal",
+     "sd": 7.413
+    }
+   },
+   {
+    "game_id": "401937114",
+    "game": "DEN @ GS",
+    "player": "De'Anthony Melton",
+    "player_id": "4066436",
+    "team": "GS",
+    "opp": "DEN",
+    "stat": "RA",
+    "side": "OVER",
+    "line": 5.5,
+    "price": -143,
+    "prob": 0.651,
+    "edge": 0.062,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      5.5,
+      -143
+     ]
+    },
+    "projection": 7.3,
+    "dist": {
+     "k": "normal",
+     "sd": 3.054
+    }
+   }
+  ],
+  "hit": 0.3304,
+  "payout": 5.85,
+  "odds": 485,
+  "ev": 0.934,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-10T04:46:44.208099-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401937115",
+    "game": "UTAH @ LAL",
+    "player": "Collin Sexton",
+    "player_id": "4277811",
+    "team": "LAL",
+    "opp": "UTAH",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 16.5,
+    "price": -115,
+    "prob": 0.691,
+    "edge": 0.156,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      16.5,
+      -115
+     ]
+    },
+    "projection": 11.0,
+    "dist": {
+     "k": "normal",
+     "sd": 6.073
+    }
+   },
+   {
+    "game_id": "401937109",
+    "game": "IND @ WSH",
+    "player": "Aaron Nesmith",
+    "player_id": "4396909",
+    "team": "IND",
+    "opp": "WSH",
+    "stat": "AST",
+    "side": "OVER",
     "line": 1.5,
-    "price": -177,
-    "prob": 0.732,
-    "edge": 0.093,
+    "price": -138,
+    "prob": 0.668,
+    "edge": 0.088,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       1.5,
-      -177
+      -138
      ]
     },
-    "projection": 0.7,
+    "projection": 2.6,
     "dist": {
      "k": "normal",
-     "sd": 0.849
+     "sd": 1.624
+    }
+   },
+   {
+    "game_id": "401937110",
+    "game": "NO @ BKN",
+    "player": "Saddiq Bey",
+    "player_id": "4397136",
+    "team": "NO",
+    "opp": "BKN",
+    "stat": "RA",
+    "side": "OVER",
+    "line": 5.5,
+    "price": -134,
+    "prob": 0.65,
+    "edge": 0.078,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      5.5,
+      -134
+     ]
+    },
+    "projection": 7.1,
+    "dist": {
+     "k": "normal",
+     "sd": 2.666
     }
    }
   ],
-  "hit": 0.3789,
-  "payout": 5.27,
-  "odds": 427,
-  "ev": 0.998,
-  "type": "safe",
-  "label": "Safest",
-  "made": "2026-12-10T01:27:56.005289-05:00"
+  "hit": 0.3,
+  "payout": 5.63,
+  "odds": 463,
+  "ev": 0.689,
+  "type": "value",
+  "label": "Best value",
+  "made": "2026-12-10T04:46:44.208099-05:00"
  }
 ]
