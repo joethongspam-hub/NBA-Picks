@@ -1,0 +1,51 @@
+{
+ "made": "2026-12-11T03:14:56.753366-05:00",
+ "picks": [
+  {
+   "game_id": "401909456",
+   "game": "SA @ BOS",
+   "market": "Moneyline",
+   "pick": "SA ML",
+   "side": "away",
+   "line": null,
+   "price": -130,
+   "prob": 0.624,
+   "model_prob": 0.776,
+   "edge": 0.059,
+   "grade": "A",
+   "proj": "BOS 103.4 \u2013 SA 112.9",
+   "mu_h": 103.38,
+   "mu_a": 112.87,
+   "home": "BOS",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Johnson, Kornet): -2.9 pts"
+   ],
+   "score": 5.92
+  },
+  {
+   "game_id": "401909456",
+   "game": "SA @ BOS",
+   "market": "Spread",
+   "pick": "SA -1.5",
+   "side": "away",
+   "line": 1.5,
+   "price": -110,
+   "prob": 0.584,
+   "model_prob": 0.739,
+   "edge": 0.06,
+   "grade": "A",
+   "proj": "BOS 103.4 \u2013 SA 112.9",
+   "mu_h": 103.38,
+   "mu_a": 112.87,
+   "home": "BOS",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Johnson, Kornet): -2.9 pts"
+   ],
+   "score": 5.97
+  }
+ ]
+}

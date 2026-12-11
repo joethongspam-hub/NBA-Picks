@@ -1,0 +1,40 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401909456",
+    "game": "SA @ BOS",
+    "player": "Dylan Harper",
+    "player_id": "5037871",
+    "team": "SA",
+    "opp": "BOS",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -112,
+    "prob": 0.642,
+    "edge": 0.114,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -112
+     ]
+    },
+    "projection": 22.4,
+    "dist": {
+     "k": "normal",
+     "sd": 7.836
+    }
+   }
+  ],
+  "hit": 0.642,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.215,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-11T03:14:56.753366-05:00"
+ }
+]
