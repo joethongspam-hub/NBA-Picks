@@ -8,10 +8,10 @@
    "pick": "SA ML",
    "side": "away",
    "line": null,
-   "price": -130,
-   "prob": 0.624,
+   "price": -135,
+   "prob": 0.63,
    "model_prob": 0.776,
-   "edge": 0.059,
+   "edge": 0.056,
    "grade": "A",
    "proj": "BOS 103.4 \u2013 SA 112.9",
    "mu_h": 103.38,
@@ -22,19 +22,19 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "SA injuries (Johnson, Kornet): -2.9 pts"
    ],
-   "score": 5.92
+   "score": 5.56
   },
   {
    "game_id": "401909456",
    "game": "SA @ BOS",
    "market": "Spread",
-   "pick": "SA -1.5",
+   "pick": "SA -2.5",
    "side": "away",
-   "line": 1.5,
-   "price": -110,
-   "prob": 0.584,
-   "model_prob": 0.739,
-   "edge": 0.06,
+   "line": 2.5,
+   "price": -105,
+   "prob": 0.567,
+   "model_prob": 0.712,
+   "edge": 0.055,
    "grade": "A",
    "proj": "BOS 103.4 \u2013 SA 112.9",
    "mu_h": 103.38,
@@ -45,7 +45,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "SA injuries (Johnson, Kornet): -2.9 pts"
    ],
-   "score": 5.97
+   "score": 5.49
   }
  ]
 }

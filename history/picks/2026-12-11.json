@@ -8,14 +8,14 @@
   "opp": "BOS",
   "stat": "PRA",
   "side": "UNDER",
-  "line": 27.5,
+  "line": 28.5,
   "line_source": "DraftKings",
-  "price": -112,
-  "projection": 22.4,
-  "prob": 0.642,
-  "edge": 0.114,
-  "score": 5.7,
-  "grade": "B",
+  "price": -123,
+  "projection": 22.5,
+  "prob": 0.674,
+  "edge": 0.122,
+  "score": 6.12,
+  "grade": "A",
   "hit_l5": "2/5",
   "hit_l10": "5/10",
   "hit_season": "11/20",
@@ -26,7 +26,7 @@
   "l10_avg": 28.2,
   "reasons": [
    "Listed Day-To-Day: Ankle  - Harper (ankle) is listed as questionable for Friday's game against Boston.",
-   "Under hit 5/10 of last 10 at 27.5",
+   "Under hit 5/10 of last 10 at 28.5",
    "Last game: 6 (under the line)",
    "Last 3 vs BOS: 32, 18, 10"
   ],
@@ -37,13 +37,13 @@
   "open_price": -111,
   "books": {
    "DraftKings": [
-    27.5,
-    -112
+    28.5,
+    -123
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 7.836
+   "sd": 7.842
   }
  }
 ]
