@@ -19,7 +19,8 @@
    "home": "NE",
    "away": "MIN",
    "notes": [],
-   "score": 6.25
+   "score": 6.25,
+   "locked": true
   },
   {
    "game_id": "401873109",
@@ -39,7 +40,28 @@
    "home": "NE",
    "away": "MIN",
    "notes": [],
-   "score": 4.43
+   "score": 4.43,
+   "locked": true
+  },
+  {
+   "game_id": "401873119",
+   "game": "KC @ CIN",
+   "market": "Total",
+   "pick": "Under 47.5",
+   "side": "under",
+   "line": 47.5,
+   "price": -109,
+   "prob": 0.539,
+   "model_prob": 0.61,
+   "edge": 0.017,
+   "grade": "C",
+   "proj": "CIN 20.5 \u2013 KC 23.2",
+   "mu_h": 20.53,
+   "mu_a": 23.18,
+   "home": "CIN",
+   "away": "KC",
+   "notes": [],
+   "score": 1.71
   },
   {
    "game_id": "401873111",
@@ -48,10 +70,10 @@
    "pick": "MIA ML",
    "side": "home",
    "line": null,
-   "price": 800,
-   "prob": 0.151,
+   "price": 780,
+   "prob": 0.153,
    "model_prob": 0.235,
-   "edge": 0.04,
+   "edge": 0.039,
    "grade": "B",
    "proj": "MIA 17.8 \u2013 CHI 27.5",
    "mu_h": 17.76,
@@ -59,9 +81,9 @@
    "home": "MIA",
    "away": "CHI",
    "notes": [
-    "Wind 19 mph (total already reflects weather in the market)"
+    "Wind 20 mph (total already reflects weather in the market)"
    ],
-   "score": 4.04
+   "score": 3.95
   },
   {
    "game_id": "401873111",
@@ -81,7 +103,7 @@
    "home": "MIA",
    "away": "CHI",
    "notes": [
-    "Wind 19 mph (total already reflects weather in the market)"
+    "Wind 20 mph (total already reflects weather in the market)"
    ],
    "score": 3.53
   },
@@ -103,7 +125,7 @@
    "home": "MIA",
    "away": "CHI",
    "notes": [
-    "Wind 19 mph (total already reflects weather in the market)"
+    "Wind 20 mph (total already reflects weather in the market)"
    ],
    "score": 2.3
   },
@@ -114,10 +136,10 @@
    "pick": "DEN -3",
    "side": "away",
    "line": 3.0,
-   "price": -102,
-   "prob": 0.525,
+   "price": -105,
+   "prob": 0.53,
    "model_prob": 0.603,
-   "edge": 0.02,
+   "edge": 0.017,
    "grade": "C",
    "proj": "NYJ 19.8 \u2013 DEN 26.2",
    "mu_h": 19.75,
@@ -125,7 +147,7 @@
    "home": "NYJ",
    "away": "DEN",
    "notes": [],
-   "score": 2.03
+   "score": 1.73
   },
   {
    "game_id": "401873114",
@@ -134,8 +156,8 @@
    "pick": "Over 42.5",
    "side": "over",
    "line": 42.5,
-   "price": -105,
-   "prob": 0.548,
+   "price": -106,
+   "prob": 0.55,
    "model_prob": 0.657,
    "edge": 0.036,
    "grade": "B",
@@ -145,7 +167,7 @@
    "home": "PHI",
    "away": "IND",
    "notes": [],
-   "score": 3.58
+   "score": 3.55
   },
   {
    "game_id": "401873120",
@@ -154,10 +176,10 @@
    "pick": "LAR ML",
    "side": "away",
    "line": null,
-   "price": 214,
-   "prob": 0.352,
+   "price": 219,
+   "prob": 0.349,
    "model_prob": 0.439,
-   "edge": 0.034,
+   "edge": 0.036,
    "grade": "B",
    "proj": "SF 24.9 \u2013 LAR 22.8",
    "mu_h": 24.88,
@@ -165,7 +187,47 @@
    "home": "SF",
    "away": "LAR",
    "notes": [],
-   "score": 3.39
+   "score": 3.58
+  },
+  {
+   "game_id": "401873120",
+   "game": "LAR @ SF",
+   "market": "Spread",
+   "pick": "LAR +5.5",
+   "side": "away",
+   "line": -5.5,
+   "price": -103,
+   "prob": 0.526,
+   "model_prob": 0.6,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "SF 24.9 \u2013 LAR 22.8",
+   "mu_h": 24.88,
+   "mu_a": 22.79,
+   "home": "SF",
+   "away": "LAR",
+   "notes": [],
+   "score": 1.83
+  },
+  {
+   "game_id": "401873122",
+   "game": "BUF @ GB",
+   "market": "Total",
+   "pick": "Under 50.5",
+   "side": "under",
+   "line": 50.5,
+   "price": -105,
+   "prob": 0.534,
+   "model_prob": 0.618,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "GB 22.0 \u2013 BUF 24.5",
+   "mu_h": 21.98,
+   "mu_a": 24.47,
+   "home": "GB",
+   "away": "BUF",
+   "notes": [],
+   "score": 2.2
   },
   {
    "game_id": "401873123",
@@ -174,10 +236,10 @@
    "pick": "PIT ML",
    "side": "away",
    "line": null,
-   "price": 243,
-   "prob": 0.313,
+   "price": 249,
+   "prob": 0.31,
    "model_prob": 0.373,
-   "edge": 0.021,
+   "edge": 0.023,
    "grade": "C",
    "proj": "JAX 23.3 \u2013 PIT 18.9",
    "mu_h": 23.27,
@@ -185,7 +247,7 @@
    "home": "JAX",
    "away": "PIT",
    "notes": [],
-   "score": 2.11
+   "score": 2.3
   },
   {
    "game_id": "401873123",
