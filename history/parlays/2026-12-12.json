@@ -2,6 +2,44 @@
  {
   "legs": [
    {
+    "game_id": "401910090",
+    "game": "MIL @ MEM",
+    "player": "Cam Spencer",
+    "player_id": "4433083",
+    "team": "MEM",
+    "opp": "MIL",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 28.5,
+    "price": -107,
+    "prob": 0.641,
+    "edge": 0.125,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      28.5,
+      -107
+     ]
+    },
+    "projection": 23.8,
+    "dist": {
+     "k": "normal",
+     "sd": 7.145
+    }
+   }
+  ],
+  "hit": 0.641,
+  "payout": 1.93,
+  "odds": -107,
+  "ev": 0.24,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-12T06:13:50.036832-05:00"
+ },
+ {
+  "legs": [
+   {
     "game_id": "401910097",
     "game": "ATL @ POR",
     "player": "Deni Avdija",
@@ -33,46 +71,8 @@
   "payout": 1.95,
   "odds": -105,
   "ev": 0.193,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-12T03:27:43.106595-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910094",
-    "game": "NY @ MIA",
-    "player": "Giannis Antetokounmpo",
-    "player_id": "3032977",
-    "team": "MIA",
-    "opp": "NY",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 45.5,
-    "price": -110,
-    "prob": 0.611,
-    "edge": 0.087,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      45.5,
-      -110
-     ]
-    },
-    "projection": 41.6,
-    "dist": {
-     "k": "normal",
-     "sd": 7.736
-    }
-   }
-  ],
-  "hit": 0.611,
-  "payout": 1.91,
-  "odds": -110,
-  "ev": 0.166,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-12T03:27:43.106595-05:00"
+  "made": "2026-12-12T06:13:50.036832-05:00"
  }
 ]

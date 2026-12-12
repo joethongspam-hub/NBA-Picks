@@ -10,11 +10,11 @@
   "side": "UNDER",
   "line": 28.5,
   "line_source": "DraftKings",
-  "price": -117,
+  "price": -107,
   "projection": 23.8,
-  "prob": 0.649,
-  "edge": 0.11,
-  "score": 10.66,
+  "prob": 0.641,
+  "edge": 0.125,
+  "score": 12.1,
   "grade": "B",
   "hit_l5": "4/5",
   "hit_l10": "8/10",
@@ -25,7 +25,7 @@
   "season_avg": 21.1,
   "l10_avg": 24.6,
   "reasons": [
-   "Implied team total 118.0 (high vs slate avg 112.4)",
+   "Implied team total 117.5 (high vs slate avg 112.4)",
    "MIL allows assists to Gs (+6% vs expected)",
    "Under hit 8/10 of last 10 at 28.5",
    "Last game: 27 (under the line)",
@@ -39,12 +39,12 @@
   "books": {
    "DraftKings": [
     28.5,
-    -117
+    -107
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 7.15
+   "sd": 7.145
   }
  },
  {
@@ -56,24 +56,24 @@
   "opp": "NY",
   "stat": "PRA",
   "side": "UNDER",
-  "line": 45.5,
+  "line": 46.5,
   "line_source": "DraftKings",
-  "price": -110,
+  "price": -118,
   "projection": 41.6,
-  "prob": 0.611,
-  "edge": 0.087,
-  "score": 8.75,
+  "prob": 0.646,
+  "edge": 0.105,
+  "score": 10.46,
   "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "4/10",
-  "hit_season": "9/21",
+  "hit_season": "10/21",
   "vs_opp": "0/3",
   "minutes": 29.7,
   "status": "ACTIVE",
   "season_avg": 44.7,
   "l10_avg": 45.8,
   "reasons": [
-   "Under hit 4/10 of last 10 at 45.5",
+   "Under hit 4/10 of last 10 at 46.5",
    "Last game: 32 (under the line)",
    "Last 3 vs NY: 48, 53, 52"
   ],
@@ -84,13 +84,13 @@
   "open_price": -116,
   "books": {
    "DraftKings": [
-    45.5,
-    -110
+    46.5,
+    -118
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 7.736
+   "sd": 7.73
   }
  },
  {
@@ -104,11 +104,11 @@
   "side": "UNDER",
   "line": 13.5,
   "line_source": "DraftKings",
-  "price": -132,
+  "price": -133,
   "projection": 10.4,
-  "prob": 0.653,
-  "edge": 0.084,
-  "score": 8.21,
+  "prob": 0.654,
+  "edge": 0.083,
+  "score": 8.11,
   "grade": "A",
   "hit_l5": "2/5",
   "hit_l10": "7/10",
@@ -132,12 +132,59 @@
   "books": {
    "DraftKings": [
     13.5,
-    -132
+    -133
    ]
   },
   "dist": {
    "k": "normal",
    "sd": 4.964
+  }
+ },
+ {
+  "game_id": "401910095",
+  "game": "MIN @ PHX",
+  "player": "Khaman Maluach",
+  "player_id": "5203685",
+  "team": "PHX",
+  "opp": "MIN",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 15.5,
+  "line_source": "DraftKings",
+  "price": -103,
+  "projection": 12.6,
+  "prob": 0.591,
+  "edge": 0.084,
+  "score": 7.41,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/23",
+  "vs_opp": "1/1",
+  "minutes": 18.7,
+  "status": "ACTIVE",
+  "season_avg": 11.5,
+  "l10_avg": 14.9,
+  "reasons": [
+   "Implied team total 106.5 (low vs slate avg 112.4)",
+   "Under hit 7/10 of last 10 at 15.5",
+   "Last game: 13 (under the line)",
+   "Last 1 vs MIN: 4"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 13.0,
+  "open_line": 16.5,
+  "open_price": -129,
+  "books": {
+   "DraftKings": [
+    15.5,
+    -103
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.666
   }
  },
  {
@@ -184,53 +231,6 @@
   "dist": {
    "k": "normal",
    "sd": 8.027
-  }
- },
- {
-  "game_id": "401910095",
-  "game": "MIN @ PHX",
-  "player": "Khaman Maluach",
-  "player_id": "5203685",
-  "team": "PHX",
-  "opp": "MIN",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 16.5,
-  "line_source": "DraftKings",
-  "price": -128,
-  "projection": 12.6,
-  "prob": 0.643,
-  "edge": 0.082,
-  "score": 7.25,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "16/23",
-  "vs_opp": "1/1",
-  "minutes": 18.7,
-  "status": "ACTIVE",
-  "season_avg": 11.5,
-  "l10_avg": 14.9,
-  "reasons": [
-   "Implied team total 106.5 (low vs slate avg 112.4)",
-   "Under hit 7/10 of last 10 at 16.5",
-   "Last game: 13 (under the line)",
-   "Last 1 vs MIN: 4"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 13.0,
-  "open_line": 16.5,
-  "open_price": -129,
-  "books": {
-   "DraftKings": [
-    16.5,
-    -128
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.666
   }
  },
  {
@@ -283,52 +283,6 @@
  {
   "game_id": "401910097",
   "game": "ATL @ POR",
-  "player": "Kingston Flemings",
-  "player_id": "5149077",
-  "team": "ATL",
-  "opp": "POR",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 15.5,
-  "line_source": "DraftKings",
-  "price": -101,
-  "projection": 12.9,
-  "prob": 0.575,
-  "edge": 0.072,
-  "score": 7.0,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "11/19",
-  "vs_opp": "0/0",
-  "minutes": 25.6,
-  "status": "ACTIVE",
-  "season_avg": 14.2,
-  "l10_avg": 12.7,
-  "reasons": [
-   "POR limits assists to Gs (-6% vs expected)",
-   "Under hit 7/10 of last 10 at 15.5",
-   "Last game: 8 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 16.5,
-  "open_price": -126,
-  "books": {
-   "DraftKings": [
-    15.5,
-    -101
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.02
-  }
- },
- {
-  "game_id": "401910097",
-  "game": "ATL @ POR",
   "player": "Aaron Wiggins",
   "player_id": "4397183",
   "team": "ATL",
@@ -374,50 +328,49 @@
   }
  },
  {
-  "game_id": "401910095",
-  "game": "MIN @ PHX",
-  "player": "Jonathan Kuminga",
-  "player_id": "4433247",
-  "team": "MIN",
-  "opp": "PHX",
+  "game_id": "401910097",
+  "game": "ATL @ POR",
+  "player": "Kingston Flemings",
+  "player_id": "5149077",
+  "team": "ATL",
+  "opp": "POR",
   "stat": "PRA",
   "side": "UNDER",
-  "line": 24.5,
+  "line": 15.5,
   "line_source": "DraftKings",
-  "price": -124,
-  "projection": 21.1,
-  "prob": 0.62,
-  "edge": 0.066,
-  "score": 6.59,
+  "price": -104,
+  "projection": 12.9,
+  "prob": 0.578,
+  "edge": 0.068,
+  "score": 6.6,
   "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "5/10",
-  "hit_season": "14/24",
-  "vs_opp": "2/2",
-  "minutes": 29.9,
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "11/19",
+  "vs_opp": "0/0",
+  "minutes": 25.6,
   "status": "ACTIVE",
-  "season_avg": 21.5,
-  "l10_avg": 24.0,
+  "season_avg": 14.2,
+  "l10_avg": 12.7,
   "reasons": [
-   "Implied team total 109.0 (low vs slate avg 112.4)",
-   "Under hit 5/10 of last 10 at 24.5",
-   "Last game: 15 (under the line)",
-   "Last 2 vs PHX: 7, 16"
+   "POR limits assists to Gs (-6% vs expected)",
+   "Under hit 7/10 of last 10 at 15.5",
+   "Last game: 8 (under the line)"
   ],
   "actual": null,
   "result": null,
-  "last_game": 15.0,
-  "open_line": 24.5,
-  "open_price": -110,
+  "last_game": 8.0,
+  "open_line": 16.5,
+  "open_price": -126,
   "books": {
    "DraftKings": [
-    24.5,
-    -124
+    15.5,
+    -104
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.97
+   "sd": 7.02
   }
  },
  {
@@ -514,49 +467,50 @@
   }
  },
  {
-  "game_id": "401910090",
-  "game": "MIL @ MEM",
-  "player": "Zach Edey",
-  "player_id": "4600663",
-  "team": "MEM",
-  "opp": "MIL",
-  "stat": "PA",
+  "game_id": "401910095",
+  "game": "MIN @ PHX",
+  "player": "Jonathan Kuminga",
+  "player_id": "4433247",
+  "team": "MIN",
+  "opp": "PHX",
+  "stat": "PRA",
   "side": "UNDER",
-  "line": 11.5,
+  "line": 23.5,
   "line_source": "DraftKings",
-  "price": -102,
-  "projection": 9.4,
-  "prob": 0.572,
-  "edge": 0.067,
-  "score": 5.9,
+  "price": -106,
+  "projection": 21.1,
+  "prob": 0.574,
+  "edge": 0.059,
+  "score": 5.88,
   "grade": "B",
-  "hit_l5": "5/5",
-  "hit_l10": "8/10",
-  "hit_season": "14/19",
-  "vs_opp": "0/0",
-  "minutes": 20.2,
+  "hit_l5": "2/5",
+  "hit_l10": "4/10",
+  "hit_season": "12/24",
+  "vs_opp": "2/2",
+  "minutes": 29.9,
   "status": "ACTIVE",
-  "season_avg": 11.1,
-  "l10_avg": 9.3,
+  "season_avg": 21.5,
+  "l10_avg": 24.0,
   "reasons": [
-   "Implied team total 118.0 (high vs slate avg 112.4)",
-   "Under hit 8/10 of last 10 at 11.5",
-   "Last game: 6 (under the line)"
+   "Implied team total 109.0 (low vs slate avg 112.4)",
+   "Under hit 4/10 of last 10 at 23.5",
+   "Last game: 15 (under the line)",
+   "Last 2 vs PHX: 7, 16"
   ],
   "actual": null,
   "result": null,
-  "last_game": 6.0,
-  "open_line": 11.5,
-  "open_price": -114,
+  "last_game": 15.0,
+  "open_line": 24.5,
+  "open_price": -110,
   "books": {
    "DraftKings": [
-    11.5,
-    -102
+    23.5,
+    -106
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.947
+   "sd": 6.97
   }
  },
  {
