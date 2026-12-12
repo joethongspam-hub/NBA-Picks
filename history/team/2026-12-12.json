@@ -1,0 +1,165 @@
+{
+ "made": "2026-12-12T03:27:43.106595-05:00",
+ "picks": [
+  {
+   "game_id": "401910093",
+   "game": "GS @ CLE",
+   "market": "Spread",
+   "pick": "GS +3.5",
+   "side": "away",
+   "line": -3.5,
+   "price": -115,
+   "prob": 0.574,
+   "model_prob": 0.692,
+   "edge": 0.039,
+   "grade": "B",
+   "proj": "CLE 116.7 \u2013 GS 119.5",
+   "mu_h": 116.74,
+   "mu_a": 119.51,
+   "home": "CLE",
+   "away": "GS",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.94
+  },
+  {
+   "game_id": "401910094",
+   "game": "NY @ MIA",
+   "market": "Moneyline",
+   "pick": "MIA ML",
+   "side": "home",
+   "line": null,
+   "price": -136,
+   "prob": 0.615,
+   "model_prob": 0.729,
+   "edge": 0.039,
+   "grade": "B",
+   "proj": "MIA 115.3 \u2013 NY 107.7",
+   "mu_h": 115.32,
+   "mu_a": 107.69,
+   "home": "MIA",
+   "away": "NY",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "NY injuries (McBride): -1.8 pts"
+   ],
+   "score": 3.86
+  },
+  {
+   "game_id": "401910094",
+   "game": "NY @ MIA",
+   "market": "Spread",
+   "pick": "MIA -2.5",
+   "side": "home",
+   "line": -2.5,
+   "price": -110,
+   "prob": 0.556,
+   "model_prob": 0.659,
+   "edge": 0.032,
+   "grade": "B",
+   "proj": "MIA 115.3 \u2013 NY 107.7",
+   "mu_h": 115.32,
+   "mu_a": 107.69,
+   "home": "MIA",
+   "away": "NY",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "NY injuries (McBride): -1.8 pts"
+   ],
+   "score": 3.19
+  },
+  {
+   "game_id": "401910096",
+   "game": "DEN @ UTAH",
+   "market": "Moneyline",
+   "pick": "DEN ML",
+   "side": "away",
+   "line": null,
+   "price": -217,
+   "prob": 0.708,
+   "model_prob": 0.803,
+   "edge": 0.024,
+   "grade": "C",
+   "proj": "UTAH 110.1 \u2013 DEN 120.8",
+   "mu_h": 110.12,
+   "mu_a": 120.79,
+   "home": "UTAH",
+   "away": "DEN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.38
+  },
+  {
+   "game_id": "401910096",
+   "game": "DEN @ UTAH",
+   "market": "Spread",
+   "pick": "DEN -5.5",
+   "side": "away",
+   "line": 5.5,
+   "price": -110,
+   "prob": 0.556,
+   "model_prob": 0.661,
+   "edge": 0.032,
+   "grade": "B",
+   "proj": "UTAH 110.1 \u2013 DEN 120.8",
+   "mu_h": 110.12,
+   "mu_a": 120.79,
+   "home": "UTAH",
+   "away": "DEN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.24
+  },
+  {
+   "game_id": "401910097",
+   "game": "ATL @ POR",
+   "market": "Moneyline",
+   "pick": "POR ML",
+   "side": "home",
+   "line": null,
+   "price": -117,
+   "prob": 0.571,
+   "model_prob": 0.67,
+   "edge": 0.032,
+   "grade": "B",
+   "proj": "POR 107.9 \u2013 ATL 102.5",
+   "mu_h": 107.94,
+   "mu_a": 102.46,
+   "home": "POR",
+   "away": "ATL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "POR injuries (Holiday): -2.3 pts",
+    "ATL injuries (Dort): -1.9 pts"
+   ],
+   "score": 3.16
+  },
+  {
+   "game_id": "401910097",
+   "game": "ATL @ POR",
+   "market": "Spread",
+   "pick": "POR -1.5",
+   "side": "home",
+   "line": -1.5,
+   "price": -106,
+   "prob": 0.537,
+   "model_prob": 0.625,
+   "edge": 0.023,
+   "grade": "C",
+   "proj": "POR 107.9 \u2013 ATL 102.5",
+   "mu_h": 107.94,
+   "mu_a": 102.46,
+   "home": "POR",
+   "away": "ATL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "POR injuries (Holiday): -2.3 pts",
+    "ATL injuries (Dort): -1.9 pts"
+   ],
+   "score": 2.29
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910097",
+    "game": "ATL @ POR",
+    "player": "Deni Avdija",
+    "player_id": "4683021",
+    "team": "POR",
+    "opp": "ATL",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 32.5,
+    "price": -105,
+    "prob": 0.611,
+    "edge": 0.099,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      32.5,
+      -105
+     ]
+    },
+    "projection": 28.3,
+    "dist": {
+     "k": "normal",
+     "sd": 8.027
+    }
+   }
+  ],
+  "hit": 0.611,
+  "payout": 1.95,
+  "odds": -105,
+  "ev": 0.193,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-12T03:27:43.106595-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910094",
+    "game": "NY @ MIA",
+    "player": "Giannis Antetokounmpo",
+    "player_id": "3032977",
+    "team": "MIA",
+    "opp": "NY",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 45.5,
+    "price": -110,
+    "prob": 0.611,
+    "edge": 0.087,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      45.5,
+      -110
+     ]
+    },
+    "projection": 41.6,
+    "dist": {
+     "k": "normal",
+     "sd": 7.736
+    }
+   }
+  ],
+  "hit": 0.611,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.166,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-12T03:27:43.106595-05:00"
+ }
+]
