@@ -13,7 +13,7 @@
     "line": 28.5,
     "price": -107,
     "prob": 0.641,
-    "edge": 0.125,
+    "edge": 0.124,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
@@ -25,7 +25,7 @@
     "projection": 23.8,
     "dist": {
      "k": "normal",
-     "sd": 7.145
+     "sd": 7.146
     }
    }
   ],
@@ -35,7 +35,7 @@
   "ev": 0.24,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-12T06:13:50.036832-05:00"
+  "made": "2026-12-12T07:29:08.247736-05:00"
  },
  {
   "legs": [
@@ -49,30 +49,30 @@
     "stat": "PA",
     "side": "UNDER",
     "line": 32.5,
-    "price": -105,
-    "prob": 0.611,
-    "edge": 0.099,
+    "price": -107,
+    "prob": 0.612,
+    "edge": 0.096,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       32.5,
-      -105
+      -107
      ]
     },
     "projection": 28.3,
     "dist": {
      "k": "normal",
-     "sd": 8.027
+     "sd": 8.029
     }
    }
   ],
-  "hit": 0.611,
-  "payout": 1.95,
-  "odds": -105,
-  "ev": 0.193,
+  "hit": 0.612,
+  "payout": 1.93,
+  "odds": -107,
+  "ev": 0.184,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-12T06:13:50.036832-05:00"
+  "made": "2026-12-12T07:29:08.247736-05:00"
  }
 ]

@@ -5,13 +5,13 @@
    "game_id": "401910093",
    "game": "GS @ CLE",
    "market": "Spread",
-   "pick": "GS +3.5",
+   "pick": "GS +2.5",
    "side": "away",
-   "line": -3.5,
-   "price": -115,
-   "prob": 0.574,
-   "model_prob": 0.692,
-   "edge": 0.039,
+   "line": -2.5,
+   "price": -102,
+   "prob": 0.546,
+   "model_prob": 0.663,
+   "edge": 0.041,
    "grade": "B",
    "proj": "CLE 116.7 \u2013 GS 119.5",
    "mu_h": 116.74,
@@ -21,7 +21,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.94
+   "score": 4.09
   },
   {
    "game_id": "401910094",
