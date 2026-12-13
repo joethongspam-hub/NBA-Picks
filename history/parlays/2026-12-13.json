@@ -1,0 +1,40 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910101",
+    "game": "HOU @ CHI",
+    "player": "Kevin Durant",
+    "player_id": "3202",
+    "team": "HOU",
+    "opp": "CHI",
+    "stat": "PTS",
+    "side": "OVER",
+    "line": 19.5,
+    "price": -111,
+    "prob": 0.622,
+    "edge": 0.096,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -111
+     ]
+    },
+    "projection": 22.6,
+    "dist": {
+     "k": "normal",
+     "sd": 5.656
+    }
+   }
+  ],
+  "hit": 0.622,
+  "payout": 1.9,
+  "odds": -111,
+  "ev": 0.182,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-13T01:38:55.942218-05:00"
+ }
+]

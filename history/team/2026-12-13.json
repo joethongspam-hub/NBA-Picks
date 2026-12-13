@@ -1,0 +1,141 @@
+{
+ "made": "2026-12-13T01:38:55.942218-05:00",
+ "picks": [
+  {
+   "game_id": "401910099",
+   "game": "TOR @ OKC",
+   "market": "Moneyline",
+   "pick": "OKC ML",
+   "side": "home",
+   "line": null,
+   "price": -184,
+   "prob": 0.692,
+   "model_prob": 0.821,
+   "edge": 0.044,
+   "grade": "B",
+   "proj": "OKC 114.7 \u2013 TOR 103.2",
+   "mu_h": 114.68,
+   "mu_a": 103.18,
+   "home": "OKC",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 4.39
+  },
+  {
+   "game_id": "401910099",
+   "game": "TOR @ OKC",
+   "market": "Spread",
+   "pick": "OKC -4.5",
+   "side": "home",
+   "line": -4.5,
+   "price": -110,
+   "prob": 0.574,
+   "model_prob": 0.712,
+   "edge": 0.05,
+   "grade": "A",
+   "proj": "OKC 114.7 \u2013 TOR 103.2",
+   "mu_h": 114.68,
+   "mu_a": 103.18,
+   "home": "OKC",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 5.05
+  },
+  {
+   "game_id": "401910101",
+   "game": "HOU @ CHI",
+   "market": "Spread",
+   "pick": "HOU -10.5",
+   "side": "away",
+   "line": 10.5,
+   "price": -106,
+   "prob": 0.565,
+   "model_prob": 0.705,
+   "edge": 0.051,
+   "grade": "A",
+   "proj": "CHI 101.8 \u2013 HOU 119.1",
+   "mu_h": 101.84,
+   "mu_a": 119.06,
+   "home": "CHI",
+   "away": "HOU",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Powell): -1.0 pts"
+   ],
+   "score": 5.07
+  },
+  {
+   "game_id": "401910102",
+   "game": "LAC @ SA",
+   "market": "Moneyline",
+   "pick": "SA ML",
+   "side": "home",
+   "line": null,
+   "price": -237,
+   "prob": 0.721,
+   "model_prob": 0.805,
+   "edge": 0.017,
+   "grade": "C",
+   "proj": "SA 113.2 \u2013 LAC 102.5",
+   "mu_h": 113.24,
+   "mu_a": 102.52,
+   "home": "SA",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Fox, Johnson): -4.8 pts"
+   ],
+   "score": 1.74
+  },
+  {
+   "game_id": "401910102",
+   "game": "LAC @ SA",
+   "market": "Spread",
+   "pick": "SA -6.5",
+   "side": "home",
+   "line": -6.5,
+   "price": -115,
+   "prob": 0.553,
+   "model_prob": 0.632,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "SA 113.2 \u2013 LAC 102.5",
+   "mu_h": 113.24,
+   "mu_a": 102.52,
+   "home": "SA",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Fox, Johnson): -4.8 pts"
+   ],
+   "score": 1.85
+  },
+  {
+   "game_id": "401910103",
+   "game": "NO @ SAC",
+   "market": "Spread",
+   "pick": "SAC +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -115,
+   "prob": 0.585,
+   "model_prob": 0.723,
+   "edge": 0.05,
+   "grade": "A",
+   "proj": "SAC 111.3 \u2013 NO 108.4",
+   "mu_h": 111.34,
+   "mu_a": 108.43,
+   "home": "SAC",
+   "away": "NO",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "NO injuries (Mathurin, Matkovic): -0.7 pts"
+   ],
+   "score": 5.03
+  }
+ ]
+}
