@@ -2,39 +2,77 @@
  {
   "legs": [
    {
-    "game_id": "401910101",
-    "game": "HOU @ CHI",
-    "player": "Kevin Durant",
-    "player_id": "3202",
-    "team": "HOU",
-    "opp": "CHI",
-    "stat": "PTS",
-    "side": "OVER",
-    "line": 19.5,
-    "price": -111,
-    "prob": 0.622,
-    "edge": 0.096,
-    "grade": "B",
+    "game_id": "401910102",
+    "game": "LAC @ SA",
+    "player": "Luke Kornet",
+    "player_id": "3064560",
+    "team": "SA",
+    "opp": "LAC",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 14.5,
+    "price": -106,
+    "prob": 0.74,
+    "edge": 0.226,
+    "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      19.5,
-      -111
+      14.5,
+      -106
      ]
     },
-    "projection": 22.6,
+    "projection": 7.7,
     "dist": {
      "k": "normal",
-     "sd": 5.656
+     "sd": 5.008
     }
    }
   ],
-  "hit": 0.622,
-  "payout": 1.9,
-  "odds": -111,
-  "ev": 0.182,
+  "hit": 0.74,
+  "payout": 1.94,
+  "odds": -106,
+  "ev": 0.438,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-13T01:38:55.942218-05:00"
+  "made": "2026-12-13T04:09:43.552705-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910102",
+    "game": "LAC @ SA",
+    "player": "Stephon Castle",
+    "player_id": "4845367",
+    "team": "SA",
+    "opp": "LAC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 36.5,
+    "price": -111,
+    "prob": 0.656,
+    "edge": 0.13,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      36.5,
+      -111
+     ]
+    },
+    "projection": 30.1,
+    "dist": {
+     "k": "normal",
+     "sd": 8.774
+    }
+   }
+  ],
+  "hit": 0.656,
+  "payout": 1.9,
+  "odds": -111,
+  "ev": 0.247,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-13T04:09:43.552705-05:00"
  }
 ]

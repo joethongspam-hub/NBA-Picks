@@ -8,10 +8,10 @@
    "pick": "OKC ML",
    "side": "home",
    "line": null,
-   "price": -184,
-   "prob": 0.692,
+   "price": -191,
+   "prob": 0.697,
    "model_prob": 0.821,
-   "edge": 0.044,
+   "edge": 0.041,
    "grade": "B",
    "proj": "OKC 114.7 \u2013 TOR 103.2",
    "mu_h": 114.68,
@@ -21,7 +21,7 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 4.39
+   "score": 4.09
   },
   {
    "game_id": "401910099",
@@ -52,11 +52,11 @@
    "pick": "HOU -10.5",
    "side": "away",
    "line": 10.5,
-   "price": -106,
-   "prob": 0.565,
+   "price": -110,
+   "prob": 0.572,
    "model_prob": 0.705,
-   "edge": 0.051,
-   "grade": "A",
+   "edge": 0.048,
+   "grade": "B",
    "proj": "CHI 101.8 \u2013 HOU 119.1",
    "mu_h": 101.84,
    "mu_a": 119.06,
@@ -66,7 +66,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "CHI injuries (Powell): -1.0 pts"
    ],
-   "score": 5.07
+   "score": 4.78
   },
   {
    "game_id": "401910102",

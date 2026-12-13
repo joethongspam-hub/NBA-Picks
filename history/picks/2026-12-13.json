@@ -1,5 +1,148 @@
 [
  {
+  "game_id": "401910102",
+  "game": "LAC @ SA",
+  "player": "Luke Kornet",
+  "player_id": "3064560",
+  "team": "SA",
+  "opp": "LAC",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 7.7,
+  "prob": 0.74,
+  "edge": 0.226,
+  "score": 16.91,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "9/10",
+  "hit_season": "23/24",
+  "vs_opp": "2/3",
+  "minutes": 17.6,
+  "status": "ACTIVE",
+  "season_avg": 8.8,
+  "l10_avg": 7.6,
+  "reasons": [
+   "Implied team total 114.5 (high vs slate avg 111.2)",
+   "Under hit 9/10 of last 10 at 14.5",
+   "Last game: 6 (under the line)",
+   "Last 3 vs LAC: 4, 14, 17"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 14.5,
+  "open_price": -106,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.008
+  }
+ },
+ {
+  "game_id": "401910102",
+  "game": "LAC @ SA",
+  "player": "Stephon Castle",
+  "player_id": "4845367",
+  "team": "SA",
+  "opp": "LAC",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 36.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 30.1,
+  "prob": 0.656,
+  "edge": 0.13,
+  "score": 10.43,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "20/25",
+  "vs_opp": "2/4",
+  "minutes": 37.4,
+  "status": "ACTIVE",
+  "season_avg": 29.4,
+  "l10_avg": 34.4,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Implied team total 114.5 (high vs slate avg 111.2)",
+   "Under hit 6/10 of last 10 at 36.5",
+   "Last game: 25 (under the line)",
+   "Last 4 vs LAC: 39, 29, 38, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 25.0,
+  "open_line": 36.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    36.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.774
+  }
+ },
+ {
+  "game_id": "401910102",
+  "game": "LAC @ SA",
+  "player": "Devin Vassell",
+  "player_id": "4395630",
+  "team": "SA",
+  "opp": "LAC",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 18.5,
+  "line_source": "DraftKings",
+  "price": -114,
+  "projection": 15.1,
+  "prob": 0.645,
+  "edge": 0.112,
+  "score": 8.86,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "6/10",
+  "hit_season": "16/24",
+  "vs_opp": "2/4",
+  "minutes": 37.3,
+  "status": "ACTIVE",
+  "season_avg": 15.4,
+  "l10_avg": 16.0,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Implied team total 114.5 (high vs slate avg 111.2)",
+   "Under hit 6/10 of last 10 at 18.5",
+   "Last game: 16 (under the line)",
+   "Last 4 vs LAC: 19, 16, 24, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 18.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    18.5,
+    -114
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.274
+  }
+ },
+ {
   "game_id": "401910101",
   "game": "HOU @ CHI",
   "player": "Reed Sheppard",
@@ -10,11 +153,11 @@
   "side": "OVER",
   "line": 7.5,
   "line_source": "DraftKings",
-  "price": -122,
+  "price": -121,
   "projection": 10.6,
-  "prob": 0.632,
+  "prob": 0.631,
   "edge": 0.083,
-  "score": 7.72,
+  "score": 7.82,
   "grade": "B",
   "hit_l5": "5/5",
   "hit_l10": "6/10",
@@ -25,7 +168,7 @@
   "season_avg": 10.9,
   "l10_avg": 10.3,
   "reasons": [
-   "Implied team total 118.5 (high vs slate avg 111.1)",
+   "Implied team total 118.5 (high vs slate avg 111.2)",
    "Over hit 6/10 of last 10 at 7.5",
    "Last game: 14 (over the line)",
    "Last 2 vs CHI: 13, 8"
@@ -38,60 +181,154 @@
   "books": {
    "DraftKings": [
     7.5,
-    -122
+    -121
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.667
+   "sd": 5.665
+  }
+ },
+ {
+  "game_id": "401910102",
+  "game": "LAC @ SA",
+  "player": "Brandon Ingram",
+  "player_id": "3913176",
+  "team": "LAC",
+  "opp": "SA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 31.5,
+  "line_source": "DraftKings",
+  "price": -116,
+  "projection": 26.5,
+  "prob": 0.622,
+  "edge": 0.085,
+  "score": 5.98,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "8/10",
+  "hit_season": "5/7",
+  "vs_opp": "1/2",
+  "minutes": 31.6,
+  "status": "ACTIVE",
+  "season_avg": 29.1,
+  "l10_avg": 25.2,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 108.0 (low vs slate avg 111.2)",
+   "Under hit 8/10 of last 10 at 31.5",
+   "Last game: 30 (under the line)",
+   "Last 2 vs SA: 35, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 30.0,
+  "open_line": 31.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    31.5,
+    -116
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 9.383
   }
  },
  {
   "game_id": "401910101",
   "game": "HOU @ CHI",
-  "player": "Kevin Durant",
-  "player_id": "3202",
+  "player": "Marcus Smart",
+  "player_id": "2990992",
   "team": "HOU",
   "opp": "CHI",
-  "stat": "PTS",
+  "stat": "RA",
   "side": "OVER",
-  "line": 19.5,
+  "line": 4.5,
   "line_source": "DraftKings",
-  "price": -111,
-  "projection": 22.6,
-  "prob": 0.622,
-  "edge": 0.096,
-  "score": 7.68,
+  "price": -135,
+  "projection": 5.9,
+  "prob": 0.625,
+  "edge": 0.05,
+  "score": 4.81,
   "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "6/10",
-  "hit_season": "17/24",
-  "vs_opp": "2/2",
-  "minutes": 31.6,
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "11/18",
+  "vs_opp": "0/1",
+  "minutes": 23.0,
   "status": "ACTIVE",
-  "season_avg": 22.4,
-  "l10_avg": 21.3,
+  "season_avg": 5.6,
+  "l10_avg": 5.8,
   "reasons": [
-   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Implied team total 118.5 (high vs slate avg 111.1)",
-   "Over hit 6/10 of last 10 at 19.5",
-   "Last game: 33 (over the line)",
-   "Last 2 vs CHI: 40, 28"
+   "Implied team total 118.5 (high vs slate avg 111.2)",
+   "Over hit 8/10 of last 10 at 4.5",
+   "Last game: 6 (over the line)",
+   "Last 1 vs CHI: 3"
   ],
   "actual": null,
   "result": null,
-  "last_game": 33.0,
-  "open_line": 19.5,
-  "open_price": -115,
+  "last_game": 6.0,
+  "open_line": 4.5,
+  "open_price": -134,
   "books": {
    "DraftKings": [
-    19.5,
-    -111
+    4.5,
+    -135
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.656
+   "sd": 2.98
+  }
+ },
+ {
+  "game_id": "401910103",
+  "game": "NO @ SAC",
+  "player": "Derik Queen",
+  "player_id": "4869780",
+  "team": "NO",
+  "opp": "SAC",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 10.5,
+  "line_source": "DraftKings",
+  "price": 102,
+  "projection": 12.1,
+  "prob": 0.548,
+  "edge": 0.053,
+  "score": 4.48,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "14/25",
+  "vs_opp": "1/5",
+  "minutes": 22.0,
+  "status": "ACTIVE",
+  "season_avg": 12.0,
+  "l10_avg": 11.9,
+  "reasons": [
+   "Implied team total 118.0 (high vs slate avg 111.2)",
+   "Over hit 7/10 of last 10 at 10.5",
+   "Last game: 14 (over the line)",
+   "Last 5 vs SAC: 7, 9, 8, 12, 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 10.5,
+  "open_price": 101,
+  "books": {
+   "DraftKings": [
+    10.5,
+    102
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.033
   }
  }
 ]
