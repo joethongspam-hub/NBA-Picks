@@ -5,13 +5,13 @@
    "game_id": "401910108",
    "game": "MIA @ CHI",
    "market": "Spread",
-   "pick": "MIA -8.5",
+   "pick": "MIA -7.5",
    "side": "away",
-   "line": 8.5,
-   "price": -104,
-   "prob": 0.535,
-   "model_prob": 0.624,
-   "edge": 0.025,
+   "line": 7.5,
+   "price": -112,
+   "prob": 0.557,
+   "model_prob": 0.654,
+   "edge": 0.028,
    "grade": "C",
    "proj": "CHI 105.5 \u2013 MIA 118.0",
    "mu_h": 105.54,
@@ -22,7 +22,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "CHI injuries (Powell): -1.0 pts"
    ],
-   "score": 2.52
+   "score": 2.85
   },
   {
    "game_id": "401910109",

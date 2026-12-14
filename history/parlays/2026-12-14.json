@@ -35,7 +35,7 @@
   "ev": 0.347,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-14T04:33:15.489811-05:00"
+  "made": "2026-12-14T05:59:38.119075-05:00"
  },
  {
   "legs": [
@@ -63,7 +63,7 @@
     "projection": 22.2,
     "dist": {
      "k": "normal",
-     "sd": 7.117
+     "sd": 7.116
     }
    }
   ],
@@ -73,7 +73,7 @@
   "ev": 0.212,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-14T04:33:15.489811-05:00"
+  "made": "2026-12-14T05:59:38.119075-05:00"
  },
  {
   "legs": [
@@ -105,6 +105,33 @@
     }
    },
    {
+    "game_id": "401910111",
+    "game": "NY @ HOU",
+    "player": "Marcus Smart",
+    "player_id": "2990992",
+    "team": "HOU",
+    "opp": "NY",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 16.5,
+    "price": -125,
+    "prob": 0.666,
+    "edge": 0.111,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      16.5,
+      -125
+     ]
+    },
+    "projection": 11.3,
+    "dist": {
+     "k": "normal",
+     "sd": 7.238
+    }
+   },
+   {
     "game_id": "401910112",
     "game": "ATL @ PHX",
     "player": "Aaron Wiggins",
@@ -116,7 +143,7 @@
     "line": 17.5,
     "price": -124,
     "prob": 0.66,
-    "edge": 0.106,
+    "edge": 0.107,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
@@ -128,43 +155,16 @@
     "projection": 13.2,
     "dist": {
      "k": "normal",
-     "sd": 6.247
-    }
-   },
-   {
-    "game_id": "401910111",
-    "game": "NY @ HOU",
-    "player": "Marcus Smart",
-    "player_id": "2990992",
-    "team": "HOU",
-    "opp": "NY",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 16.5,
-    "price": -130,
-    "prob": 0.67,
-    "edge": 0.105,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      16.5,
-      -130
-     ]
-    },
-    "projection": 11.3,
-    "dist": {
-     "k": "normal",
-     "sd": 7.239
+     "sd": 6.246
     }
    }
   ],
-  "hit": 0.3007,
-  "payout": 6.33,
-  "odds": 533,
-  "ev": 0.903,
+  "hit": 0.2989,
+  "payout": 6.44,
+  "odds": 544,
+  "ev": 0.925,
   "type": "safe",
   "label": "Safest",
-  "made": "2026-12-14T04:33:15.489811-05:00"
+  "made": "2026-12-14T05:59:38.119075-05:00"
  }
 ]
