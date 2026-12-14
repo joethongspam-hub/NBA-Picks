@@ -61,7 +61,8 @@
    "home": "CIN",
    "away": "KC",
    "notes": [],
-   "score": 1.71
+   "score": 1.71,
+   "locked": true
   },
   {
    "game_id": "401873111",
@@ -83,7 +84,8 @@
    "notes": [
     "Wind 20 mph (total already reflects weather in the market)"
    ],
-   "score": 3.95
+   "score": 3.95,
+   "locked": true
   },
   {
    "game_id": "401873111",
@@ -105,7 +107,8 @@
    "notes": [
     "Wind 20 mph (total already reflects weather in the market)"
    ],
-   "score": 3.53
+   "score": 3.53,
+   "locked": true
   },
   {
    "game_id": "401873111",
@@ -127,7 +130,8 @@
    "notes": [
     "Wind 20 mph (total already reflects weather in the market)"
    ],
-   "score": 2.3
+   "score": 2.3,
+   "locked": true
   },
   {
    "game_id": "401873112",
@@ -147,7 +151,8 @@
    "home": "NYJ",
    "away": "DEN",
    "notes": [],
-   "score": 1.73
+   "score": 1.73,
+   "locked": true
   },
   {
    "game_id": "401873114",
@@ -167,7 +172,8 @@
    "home": "PHI",
    "away": "IND",
    "notes": [],
-   "score": 3.55
+   "score": 3.55,
+   "locked": true
   },
   {
    "game_id": "401873120",
@@ -187,7 +193,8 @@
    "home": "SF",
    "away": "LAR",
    "notes": [],
-   "score": 3.58
+   "score": 3.58,
+   "locked": true
   },
   {
    "game_id": "401873120",
@@ -207,7 +214,8 @@
    "home": "SF",
    "away": "LAR",
    "notes": [],
-   "score": 1.83
+   "score": 1.83,
+   "locked": true
   },
   {
    "game_id": "401873122",
@@ -227,39 +235,20 @@
    "home": "GB",
    "away": "BUF",
    "notes": [],
-   "score": 2.2
-  },
-  {
-   "game_id": "401873123",
-   "game": "PIT @ JAX",
-   "market": "Moneyline",
-   "pick": "PIT ML",
-   "side": "away",
-   "line": null,
-   "price": 249,
-   "prob": 0.31,
-   "model_prob": 0.373,
-   "edge": 0.023,
-   "grade": "C",
-   "proj": "JAX 23.3 \u2013 PIT 18.9",
-   "mu_h": 23.27,
-   "mu_a": 18.89,
-   "home": "JAX",
-   "away": "PIT",
-   "notes": [],
-   "score": 2.3
+   "score": 2.2,
+   "locked": true
   },
   {
    "game_id": "401873123",
    "game": "PIT @ JAX",
    "market": "Total",
-   "pick": "Over 38.5",
+   "pick": "Over 37.5",
    "side": "over",
-   "line": 38.5,
-   "price": -109,
-   "prob": 0.537,
-   "model_prob": 0.607,
-   "edge": 0.015,
+   "line": 37.5,
+   "price": -107,
+   "prob": 0.543,
+   "model_prob": 0.635,
+   "edge": 0.026,
    "grade": "C",
    "proj": "JAX 23.3 \u2013 PIT 18.9",
    "mu_h": 23.27,
@@ -267,7 +256,7 @@
    "home": "JAX",
    "away": "PIT",
    "notes": [],
-   "score": 1.52
+   "score": 2.61
   }
  ]
 }
