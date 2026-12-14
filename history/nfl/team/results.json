@@ -1703,6 +1703,28 @@
    "date": "2026-W14",
    "final": "GB 37 \u2013 BUF 40",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401873123",
+   "game": "PIT @ JAX",
+   "market": "Total",
+   "pick": "Over 37.5",
+   "side": "over",
+   "line": 37.5,
+   "price": -107,
+   "prob": 0.543,
+   "model_prob": 0.635,
+   "edge": 0.026,
+   "grade": "C",
+   "proj": "JAX 23.3 \u2013 PIT 18.9",
+   "mu_h": 23.27,
+   "mu_a": 18.89,
+   "home": "JAX",
+   "away": "PIT",
+   "notes": [],
+   "score": 2.61,
+   "date": "2026-W14",
+   "result": "VOID"
   }
  ]
 }
