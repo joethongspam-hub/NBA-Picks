@@ -1,0 +1,50 @@
+{
+ "made": "2026-12-14T01:47:23.399129-05:00",
+ "picks": [
+  {
+   "game_id": "401910108",
+   "game": "MIA @ CHI",
+   "market": "Spread",
+   "pick": "MIA -7.5",
+   "side": "away",
+   "line": 7.5,
+   "price": -112,
+   "prob": 0.557,
+   "model_prob": 0.654,
+   "edge": 0.028,
+   "grade": "C",
+   "proj": "CHI 105.5 \u2013 MIA 118.0",
+   "mu_h": 105.54,
+   "mu_a": 118.0,
+   "home": "CHI",
+   "away": "MIA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Powell): -1.0 pts"
+   ],
+   "score": 2.85
+  },
+  {
+   "game_id": "401910109",
+   "game": "MIL @ DAL",
+   "market": "Spread",
+   "pick": "DAL -7.5",
+   "side": "home",
+   "line": -7.5,
+   "price": -103,
+   "prob": 0.533,
+   "model_prob": 0.623,
+   "edge": 0.025,
+   "grade": "C",
+   "proj": "DAL 123.0 \u2013 MIL 111.6",
+   "mu_h": 123.0,
+   "mu_a": 111.58,
+   "home": "DAL",
+   "away": "MIL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 2.52
+  }
+ ]
+}
