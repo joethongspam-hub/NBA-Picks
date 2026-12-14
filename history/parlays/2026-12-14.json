@@ -25,7 +25,7 @@
     "projection": 6.6,
     "dist": {
      "k": "normal",
-     "sd": 3.207
+     "sd": 3.206
     }
    }
   ],
@@ -35,45 +35,45 @@
   "ev": 0.347,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-14T01:47:23.399129-05:00"
+  "made": "2026-12-14T04:33:15.489811-05:00"
  },
  {
   "legs": [
    {
-    "game_id": "401910112",
-    "game": "ATL @ PHX",
-    "player": "Aaron Wiggins",
-    "player_id": "4397183",
-    "team": "ATL",
-    "opp": "PHX",
-    "stat": "PTS",
+    "game_id": "401910105",
+    "game": "BKN @ DET",
+    "player": "Ausar Thompson",
+    "player_id": "4684742",
+    "team": "DET",
+    "opp": "BKN",
+    "stat": "PRA",
     "side": "UNDER",
-    "line": 16.5,
-    "price": -104,
-    "prob": 0.612,
-    "edge": 0.102,
+    "line": 26.5,
+    "price": -109,
+    "prob": 0.632,
+    "edge": 0.111,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      16.5,
-      -104
+      26.5,
+      -109
      ]
     },
-    "projection": 13.2,
+    "projection": 22.2,
     "dist": {
      "k": "normal",
-     "sd": 6.243
+     "sd": 7.117
     }
    }
   ],
-  "hit": 0.612,
-  "payout": 1.96,
-  "odds": -104,
-  "ev": 0.2,
+  "hit": 0.632,
+  "payout": 1.92,
+  "odds": -109,
+  "ev": 0.212,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-14T01:47:23.399129-05:00"
+  "made": "2026-12-14T04:33:15.489811-05:00"
  },
  {
   "legs": [
@@ -101,7 +101,34 @@
     "projection": 6.6,
     "dist": {
      "k": "normal",
-     "sd": 3.207
+     "sd": 3.206
+    }
+   },
+   {
+    "game_id": "401910112",
+    "game": "ATL @ PHX",
+    "player": "Aaron Wiggins",
+    "player_id": "4397183",
+    "team": "ATL",
+    "opp": "PHX",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -124,
+    "prob": 0.66,
+    "edge": 0.106,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -124
+     ]
+    },
+    "projection": 13.2,
+    "dist": {
+     "k": "normal",
+     "sd": 6.247
     }
    },
    {
@@ -114,57 +141,30 @@
     "stat": "PRA",
     "side": "UNDER",
     "line": 16.5,
-    "price": -125,
-    "prob": 0.666,
-    "edge": 0.11,
+    "price": -130,
+    "prob": 0.67,
+    "edge": 0.105,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       16.5,
-      -125
+      -130
      ]
     },
     "projection": 11.3,
     "dist": {
      "k": "normal",
-     "sd": 7.241
-    }
-   },
-   {
-    "game_id": "401910112",
-    "game": "ATL @ PHX",
-    "player": "Dyson Daniels",
-    "player_id": "4869342",
-    "team": "ATL",
-    "opp": "PHX",
-    "stat": "PA",
-    "side": "UNDER",
-    "line": 18.5,
-    "price": -127,
-    "prob": 0.667,
-    "edge": 0.108,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      18.5,
-      -127
-     ]
-    },
-    "projection": 14.5,
-    "dist": {
-     "k": "normal",
-     "sd": 5.585
+     "sd": 7.239
     }
    }
   ],
-  "hit": 0.3021,
-  "payout": 6.37,
-  "odds": 537,
-  "ev": 0.925,
+  "hit": 0.3007,
+  "payout": 6.33,
+  "odds": 533,
+  "ev": 0.903,
   "type": "safe",
   "label": "Safest",
-  "made": "2026-12-14T01:47:23.399129-05:00"
+  "made": "2026-12-14T04:33:15.489811-05:00"
  }
 ]
