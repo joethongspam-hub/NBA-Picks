@@ -1,51 +1,5 @@
 [
  {
-  "game_id": "401910116",
-  "game": "DEN @ POR",
-  "player": "Donovan Clingan",
-  "player_id": "5105565",
-  "team": "POR",
-  "opp": "DEN",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 25.5,
-  "line_source": "DraftKings",
-  "price": -119,
-  "projection": 22.6,
-  "prob": 0.599,
-  "edge": 0.056,
-  "score": 5.53,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "6/10",
-  "hit_season": "18/25",
-  "vs_opp": "2/5",
-  "minutes": 29.1,
-  "status": "ACTIVE",
-  "season_avg": 22.6,
-  "l10_avg": 24.0,
-  "reasons": [
-   "Under hit 6/10 of last 10 at 25.5",
-   "Last game: 22 (under the line)",
-   "Last 5 vs DEN: 35, 30, 31, 24, 20"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 22.0,
-  "open_line": 25.5,
-  "open_price": -126,
-  "books": {
-   "DraftKings": [
-    25.5,
-    -119
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.01
-  }
- },
- {
   "game_id": "401910115",
   "game": "SA @ CLE",
   "player": "Dylan Harper",
@@ -56,11 +10,11 @@
   "side": "UNDER",
   "line": 27.5,
   "line_source": "DraftKings",
-  "price": -113,
+  "price": -118,
   "projection": 23.5,
-  "prob": 0.618,
-  "edge": 0.088,
-  "score": 3.53,
+  "prob": 0.622,
+  "edge": 0.081,
+  "score": 3.24,
   "grade": "B",
   "hit_l5": "2/5",
   "hit_l10": "5/10",
@@ -85,7 +39,7 @@
   "books": {
    "DraftKings": [
     27.5,
-    -113
+    -118
    ]
   },
   "dist": {
