@@ -13,7 +13,7 @@
     "line": 27.5,
     "price": -113,
     "prob": 0.618,
-    "edge": 0.087,
+    "edge": 0.088,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
@@ -25,7 +25,7 @@
     "projection": 23.5,
     "dist": {
      "k": "normal",
-     "sd": 7.612
+     "sd": 7.609
     }
    }
   ],
@@ -35,6 +35,6 @@
   "ev": 0.165,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-15T08:02:03.779316-05:00"
+  "made": "2026-12-15T10:29:06.004546-05:00"
  }
 ]
