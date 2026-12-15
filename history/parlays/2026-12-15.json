@@ -1,0 +1,40 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910115",
+    "game": "SA @ CLE",
+    "player": "Dylan Harper",
+    "player_id": "5037871",
+    "team": "SA",
+    "opp": "CLE",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -113,
+    "prob": 0.618,
+    "edge": 0.087,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -113
+     ]
+    },
+    "projection": 23.5,
+    "dist": {
+     "k": "normal",
+     "sd": 7.612
+    }
+   }
+  ],
+  "hit": 0.618,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.165,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-15T08:02:03.779316-05:00"
+ }
+]
