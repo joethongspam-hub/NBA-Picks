@@ -11813,6 +11813,71 @@
    "actual_min": 5.0,
    "week": "2026-W13",
    "date": "2026-W13"
+  },
+  {
+   "game_id": "401873123",
+   "game": "PIT @ JAX",
+   "player": "Josh Cameron",
+   "player_id": "4879194",
+   "team": "JAX",
+   "opp": "PIT",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 3.5,
+   "line_source": "6 books",
+   "price": -162,
+   "projection": 2.1,
+   "prob": 0.737,
+   "edge": 0.119,
+   "score": 11.91,
+   "grade": "A",
+   "hit_l5": "4/5",
+   "hit_l10": "9/10",
+   "hit_season": "11/12",
+   "vs_opp": "0/0",
+   "minutes": 3.2,
+   "status": "ACTIVE",
+   "season_avg": 1.8,
+   "l10_avg": 3.2,
+   "reasons": [
+    "Favorite by 6: expect more rushing",
+    "Under hit 4/5 last 5, 9/10 last 10 at 3.5",
+    "Last game: 2 (under the line)"
+   ],
+   "actual": 5.0,
+   "result": "LOSS",
+   "last_game": 2.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     3.5,
+     -162
+    ],
+    "FanDuel": [
+     3.5,
+     -174
+    ],
+    "BetOnline.ag": [
+     3.5,
+     -169
+    ],
+    "BetMGM": [
+     2.5,
+     145
+    ],
+    "Bovada": [
+     3.5,
+     -165
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 2.2
+   },
+   "actual_min": 6.0,
+   "week": "2026-W14",
+   "date": "2026-W14"
   }
  ]
 }
