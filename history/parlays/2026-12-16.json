@@ -2,6 +2,44 @@
  {
   "legs": [
    {
+    "game_id": "401910117",
+    "game": "WSH @ BOS",
+    "player": "Payton Pritchard",
+    "player_id": "4066354",
+    "team": "BOS",
+    "opp": "WSH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 25.5,
+    "price": -114,
+    "prob": 0.657,
+    "edge": 0.125,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      25.5,
+      -114
+     ]
+    },
+    "projection": 20.3,
+    "dist": {
+     "k": "normal",
+     "sd": 7.329
+    }
+   }
+  ],
+  "hit": 0.657,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.233,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-16T04:31:36.803733-05:00"
+ },
+ {
+  "legs": [
+   {
     "game_id": "401910125",
     "game": "MIA @ MEM",
     "player": "Cam Spencer",
@@ -11,15 +49,15 @@
     "stat": "PRA",
     "side": "UNDER",
     "line": 28.5,
-    "price": -107,
-    "prob": 0.613,
-    "edge": 0.096,
+    "price": -114,
+    "prob": 0.619,
+    "edge": 0.086,
     "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       28.5,
-      -107
+      -114
      ]
     },
     "projection": 24.6,
@@ -29,50 +67,12 @@
     }
    }
   ],
-  "hit": 0.613,
-  "payout": 1.93,
-  "odds": -107,
-  "ev": 0.186,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-16T02:47:38.515327-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910118",
-    "game": "LAC @ CHA",
-    "player": "Derrick Jones Jr.",
-    "player_id": "3936099",
-    "team": "LAC",
-    "opp": "CHA",
-    "stat": "PTS",
-    "side": "OVER",
-    "line": 8.5,
-    "price": -115,
-    "prob": 0.594,
-    "edge": 0.059,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      8.5,
-      -115
-     ]
-    },
-    "projection": 10.5,
-    "dist": {
-     "k": "normal",
-     "sd": 4.96
-    }
-   }
-  ],
-  "hit": 0.594,
-  "payout": 1.87,
-  "odds": -115,
-  "ev": 0.111,
+  "hit": 0.619,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.162,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-16T02:47:38.515327-05:00"
+  "made": "2026-12-16T04:31:36.803733-05:00"
  }
 ]

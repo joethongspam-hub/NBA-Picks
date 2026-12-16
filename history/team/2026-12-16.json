@@ -8,10 +8,10 @@
    "pick": "PHX +4.5",
    "side": "away",
    "line": -4.5,
-   "price": -107,
-   "prob": 0.553,
+   "price": -104,
+   "prob": 0.548,
    "model_prob": 0.663,
-   "edge": 0.036,
+   "edge": 0.038,
    "grade": "B",
    "proj": "DET 100.6 \u2013 PHX 101.3",
    "mu_h": 100.58,
@@ -23,7 +23,7 @@
     "DET injuries (Green, Reed): -1.7 pts",
     "PHX injuries (Gillespie, Kennard): -3.6 pts"
    ],
-   "score": 3.6
+   "score": 3.82
   },
   {
    "game_id": "401910123",
@@ -55,10 +55,10 @@
    "pick": "MIA ML",
    "side": "away",
    "line": null,
-   "price": -134,
-   "prob": 0.607,
+   "price": -129,
+   "prob": 0.601,
    "model_prob": 0.713,
-   "edge": 0.034,
+   "edge": 0.038,
    "grade": "B",
    "proj": "MEM 107.7 \u2013 MIA 114.7",
    "mu_h": 107.69,
@@ -69,7 +69,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 3.42
+   "score": 3.78
   },
   {
    "game_id": "401910125",
@@ -93,6 +93,28 @@
     "MEM injuries (Jerome): -2.0 pts"
    ],
    "score": 3.97
+  },
+  {
+   "game_id": "401910127",
+   "game": "SAC @ OKC",
+   "market": "Spread",
+   "pick": "OKC -14.5",
+   "side": "home",
+   "line": -14.5,
+   "price": -104,
+   "prob": 0.528,
+   "model_prob": 0.604,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "OKC 118.7 \u2013 SAC 100.9",
+   "mu_h": 118.69,
+   "mu_a": 100.89,
+   "home": "OKC",
+   "away": "SAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 1.82
   }
  ]
 }
