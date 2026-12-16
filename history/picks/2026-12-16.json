@@ -1,5 +1,53 @@
 [
  {
+  "game_id": "401910123",
+  "game": "SA @ TOR",
+  "player": "RJ Barrett",
+  "player_id": "4395625",
+  "team": "TOR",
+  "opp": "SA",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 18.0,
+  "prob": 0.652,
+  "edge": 0.138,
+  "score": 10.83,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "13/16",
+  "vs_opp": "1/2",
+  "minutes": 31.1,
+  "status": "ACTIVE",
+  "season_avg": 20.1,
+  "l10_avg": 20.6,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 108.5 (low vs slate avg 112.0)",
+   "Over hit 8/10 of last 10 at 14.5",
+   "Last game: 16 (over the line)",
+   "Last 2 vs SA: 12, 25"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 14.5,
+  "open_price": -109,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.904
+  }
+ },
+ {
   "game_id": "401910119",
   "game": "PHX @ DET",
   "player": "Dejounte Murray",
@@ -105,11 +153,11 @@
   "side": "OVER",
   "line": 8.5,
   "line_source": "DraftKings",
-  "price": -118,
+  "price": -120,
   "projection": 11.7,
-  "prob": 0.64,
-  "edge": 0.099,
-  "score": 7.93,
+  "prob": 0.641,
+  "edge": 0.096,
+  "score": 7.73,
   "grade": "B",
   "hit_l5": "4/5",
   "hit_l10": "7/10",
@@ -133,7 +181,7 @@
   "books": {
    "DraftKings": [
     8.5,
-    -118
+    -120
    ]
   },
   "dist": {
@@ -201,11 +249,11 @@
   "side": "UNDER",
   "line": 25.5,
   "line_source": "DraftKings",
-  "price": -114,
+  "price": -115,
   "projection": 20.3,
-  "prob": 0.657,
-  "edge": 0.125,
-  "score": 7.48,
+  "prob": 0.658,
+  "edge": 0.123,
+  "score": 7.37,
   "grade": "A",
   "hit_l5": "3/5",
   "hit_l10": "8/10",
@@ -231,12 +279,60 @@
   "books": {
    "DraftKings": [
     25.5,
-    -114
+    -115
    ]
   },
   "dist": {
    "k": "normal",
    "sd": 7.329
+  }
+ },
+ {
+  "game_id": "401910124",
+  "game": "UTAH @ CHI",
+  "player": "Norman Powell",
+  "player_id": "2595516",
+  "team": "CHI",
+  "opp": "UTAH",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 19.5,
+  "line_source": "DraftKings",
+  "price": -108,
+  "projection": 22.5,
+  "prob": 0.589,
+  "edge": 0.07,
+  "score": 6.96,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "4/10",
+  "hit_season": "7/15",
+  "vs_opp": "0/1",
+  "minutes": 28.4,
+  "status": "ACTIVE",
+  "season_avg": 21.1,
+  "l10_avg": 21.1,
+  "reasons": [
+   "UTAH allows points to Gs (+6% vs expected)",
+   "Implied team total 118.5 (high vs slate avg 112.0)",
+   "Over hit 4/10 of last 10 at 19.5",
+   "Last game: 34 (over the line)",
+   "Last 1 vs UTAH: 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 34.0,
+  "open_line": 19.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    19.5,
+    -108
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.607
   }
  },
  {

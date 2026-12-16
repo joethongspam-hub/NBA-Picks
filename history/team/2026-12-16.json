@@ -78,10 +78,10 @@
    "pick": "MIA -1.5",
    "side": "away",
    "line": 1.5,
-   "price": -106,
-   "prob": 0.554,
+   "price": -116,
+   "prob": 0.568,
    "model_prob": 0.671,
-   "edge": 0.04,
+   "edge": 0.031,
    "grade": "B",
    "proj": "MEM 107.7 \u2013 MIA 114.7",
    "mu_h": 107.69,
@@ -92,7 +92,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 3.97
+   "score": 3.13
   },
   {
    "game_id": "401910127",
