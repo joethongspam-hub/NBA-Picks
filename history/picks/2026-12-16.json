@@ -1,0 +1,193 @@
+[
+ {
+  "game_id": "401910119",
+  "game": "PHX @ DET",
+  "player": "Dejounte Murray",
+  "player_id": "3907497",
+  "team": "PHX",
+  "opp": "DET",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 22.5,
+  "line_source": "DraftKings",
+  "price": -127,
+  "projection": 17.1,
+  "prob": 0.675,
+  "edge": 0.116,
+  "score": 9.29,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "7/10",
+  "hit_season": "7/12",
+  "vs_opp": "0/1",
+  "minutes": 26.3,
+  "status": "ACTIVE",
+  "season_avg": 24.3,
+  "l10_avg": 18.9,
+  "reasons": [
+   "Implied team total 106.0 (low vs slate avg 112.0)",
+   "DET limits rebounds to Gs (-6% vs expected)",
+   "DET limits assists to Gs (-8% vs expected)",
+   "Under hit 7/10 of last 10 at 22.5",
+   "Last game: 14 (under the line)",
+   "Last 1 vs DET: 23"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 22.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    22.5,
+    -127
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.092
+  }
+ },
+ {
+  "game_id": "401910125",
+  "game": "MIA @ MEM",
+  "player": "Cam Spencer",
+  "player_id": "4433083",
+  "team": "MEM",
+  "opp": "MIA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 28.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 24.6,
+  "prob": 0.613,
+  "edge": 0.096,
+  "score": 9.22,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "23/27",
+  "vs_opp": "2/2",
+  "minutes": 28.2,
+  "status": "ACTIVE",
+  "season_avg": 21.4,
+  "l10_avg": 26.0,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 28.5",
+   "Last game: 19 (under the line)",
+   "Last 2 vs MIA: 7, 7"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 19.0,
+  "open_line": 29.5,
+  "open_price": -113,
+  "books": {
+   "DraftKings": [
+    28.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.397
+  }
+ },
+ {
+  "game_id": "401910119",
+  "game": "PHX @ DET",
+  "player": "Jordan Goodwin",
+  "player_id": "4278402",
+  "team": "PHX",
+  "opp": "DET",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 15.5,
+  "line_source": "DraftKings",
+  "price": -103,
+  "projection": 12.8,
+  "prob": 0.588,
+  "edge": 0.08,
+  "score": 7.51,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "5/10",
+  "hit_season": "10/21",
+  "vs_opp": "1/2",
+  "minutes": 23.1,
+  "status": "ACTIVE",
+  "season_avg": 15.1,
+  "l10_avg": 13.2,
+  "reasons": [
+   "Implied team total 106.0 (low vs slate avg 112.0)",
+   "DET limits rebounds to Gs (-6% vs expected)",
+   "DET limits assists to Gs (-8% vs expected)",
+   "Under hit 5/10 of last 10 at 15.5",
+   "Last game: 6 (under the line)",
+   "Last 2 vs DET: 9, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 15.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    15.5,
+    -103
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.381
+  }
+ },
+ {
+  "game_id": "401910118",
+  "game": "LAC @ CHA",
+  "player": "Derrick Jones Jr.",
+  "player_id": "3936099",
+  "team": "LAC",
+  "opp": "CHA",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 8.5,
+  "line_source": "DraftKings",
+  "price": -115,
+  "projection": 10.5,
+  "prob": 0.594,
+  "edge": 0.059,
+  "score": 5.9,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "15/23",
+  "vs_opp": "1/1",
+  "minutes": 27.6,
+  "status": "ACTIVE",
+  "season_avg": 10.7,
+  "l10_avg": 11.2,
+  "reasons": [
+   "Implied team total 105.0 (low vs slate avg 112.0)",
+   "Over hit 6/10 of last 10 at 8.5",
+   "Last game: 16 (over the line)",
+   "Last 1 vs CHA: 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 8.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    8.5,
+    -115
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.96
+  }
+ }
+]

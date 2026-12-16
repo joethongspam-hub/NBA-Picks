@@ -1,0 +1,98 @@
+{
+ "made": "2026-12-16T02:47:38.515327-05:00",
+ "picks": [
+  {
+   "game_id": "401910119",
+   "game": "PHX @ DET",
+   "market": "Spread",
+   "pick": "PHX +4.5",
+   "side": "away",
+   "line": -4.5,
+   "price": -107,
+   "prob": 0.553,
+   "model_prob": 0.663,
+   "edge": 0.036,
+   "grade": "B",
+   "proj": "DET 100.6 \u2013 PHX 101.3",
+   "mu_h": 100.58,
+   "mu_a": 101.35,
+   "home": "DET",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DET injuries (Green, Reed): -1.7 pts",
+    "PHX injuries (Gillespie, Kennard): -3.6 pts"
+   ],
+   "score": 3.6
+  },
+  {
+   "game_id": "401910123",
+   "game": "SA @ TOR",
+   "market": "Spread",
+   "pick": "TOR +1.5",
+   "side": "home",
+   "line": 1.5,
+   "price": -111,
+   "prob": 0.575,
+   "model_prob": 0.709,
+   "edge": 0.048,
+   "grade": "B",
+   "proj": "TOR 113.1 \u2013 SA 107.7",
+   "mu_h": 113.09,
+   "mu_a": 107.71,
+   "home": "TOR",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Fox, Harper, Johnson): -5.7 pts"
+   ],
+   "score": 4.85
+  },
+  {
+   "game_id": "401910125",
+   "game": "MIA @ MEM",
+   "market": "Moneyline",
+   "pick": "MIA ML",
+   "side": "away",
+   "line": null,
+   "price": -134,
+   "prob": 0.607,
+   "model_prob": 0.713,
+   "edge": 0.034,
+   "grade": "B",
+   "proj": "MEM 107.7 \u2013 MIA 114.7",
+   "mu_h": 107.69,
+   "mu_a": 114.73,
+   "home": "MEM",
+   "away": "MIA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MEM injuries (Jerome): -2.0 pts"
+   ],
+   "score": 3.42
+  },
+  {
+   "game_id": "401910125",
+   "game": "MIA @ MEM",
+   "market": "Spread",
+   "pick": "MIA -1.5",
+   "side": "away",
+   "line": 1.5,
+   "price": -106,
+   "prob": 0.554,
+   "model_prob": 0.671,
+   "edge": 0.04,
+   "grade": "B",
+   "proj": "MEM 107.7 \u2013 MIA 114.7",
+   "mu_h": 107.69,
+   "mu_a": 114.73,
+   "home": "MEM",
+   "away": "MIA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MEM injuries (Jerome): -2.0 pts"
+   ],
+   "score": 3.97
+  }
+ ]
+}
