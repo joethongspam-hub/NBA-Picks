@@ -2,169 +2,77 @@
  {
   "legs": [
    {
-    "game_id": "401910117",
-    "game": "WSH @ BOS",
-    "player": "Payton Pritchard",
-    "player_id": "4066354",
-    "team": "BOS",
-    "opp": "WSH",
+    "game_id": "401910121",
+    "game": "CLE @ ORL",
+    "player": "Desmond Bane",
+    "player_id": "4066320",
+    "team": "ORL",
+    "opp": "CLE",
     "stat": "PRA",
     "side": "UNDER",
-    "line": 25.5,
+    "line": 29.5,
     "price": -115,
-    "prob": 0.658,
-    "edge": 0.123,
+    "prob": 0.682,
+    "edge": 0.147,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      25.5,
+      29.5,
       -115
      ]
     },
-    "projection": 20.3,
+    "projection": 24.6,
     "dist": {
      "k": "normal",
-     "sd": 7.329
+     "sd": 5.78
     }
    }
   ],
-  "hit": 0.658,
+  "hit": 0.682,
   "payout": 1.87,
   "odds": -115,
-  "ev": 0.23,
+  "ev": 0.275,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-16T05:18:22.667129-05:00"
+  "made": "2026-12-16T18:15:52.954546-05:00"
  },
  {
   "legs": [
    {
-    "game_id": "401910123",
-    "game": "SA @ TOR",
-    "player": "RJ Barrett",
-    "player_id": "4395625",
-    "team": "TOR",
-    "opp": "SA",
+    "game_id": "401910121",
+    "game": "CLE @ ORL",
+    "player": "Meleek Thomas",
+    "player_id": "5041951",
+    "team": "CLE",
+    "opp": "ORL",
     "stat": "PTS",
     "side": "OVER",
-    "line": 14.5,
-    "price": -106,
-    "prob": 0.652,
-    "edge": 0.138,
+    "line": 7.5,
+    "price": -102,
+    "prob": 0.651,
+    "edge": 0.147,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      14.5,
-      -106
+      7.5,
+      -102
      ]
     },
-    "projection": 18.0,
+    "projection": 10.4,
     "dist": {
      "k": "normal",
-     "sd": 4.904
+     "sd": 3.961
     }
    }
   ],
-  "hit": 0.652,
-  "payout": 1.94,
-  "odds": -106,
-  "ev": 0.267,
+  "hit": 0.651,
+  "payout": 1.98,
+  "odds": -102,
+  "ev": 0.289,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-16T05:18:22.667129-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910123",
-    "game": "SA @ TOR",
-    "player": "RJ Barrett",
-    "player_id": "4395625",
-    "team": "TOR",
-    "opp": "SA",
-    "stat": "PTS",
-    "side": "OVER",
-    "line": 14.5,
-    "price": -106,
-    "prob": 0.652,
-    "edge": 0.138,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      14.5,
-      -106
-     ]
-    },
-    "projection": 18.0,
-    "dist": {
-     "k": "normal",
-     "sd": 4.904
-    }
-   },
-   {
-    "game_id": "401910119",
-    "game": "PHX @ DET",
-    "player": "Dejounte Murray",
-    "player_id": "3907497",
-    "team": "PHX",
-    "opp": "DET",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 22.5,
-    "price": -120,
-    "prob": 0.67,
-    "edge": 0.125,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      22.5,
-      -120
-     ]
-    },
-    "projection": 17.1,
-    "dist": {
-     "k": "normal",
-     "sd": 7.092
-    }
-   },
-   {
-    "game_id": "401910117",
-    "game": "WSH @ BOS",
-    "player": "Payton Pritchard",
-    "player_id": "4066354",
-    "team": "BOS",
-    "opp": "WSH",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 25.5,
-    "price": -115,
-    "prob": 0.658,
-    "edge": 0.123,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      25.5,
-      -115
-     ]
-    },
-    "projection": 20.3,
-    "dist": {
-     "k": "normal",
-     "sd": 7.329
-    }
-   }
-  ],
-  "hit": 0.2874,
-  "payout": 6.66,
-  "odds": 566,
-  "ev": 0.915,
-  "type": "safe",
-  "label": "Safest",
-  "made": "2026-12-16T05:18:22.667129-05:00"
+  "made": "2026-12-16T18:15:52.954546-05:00"
  }
 ]

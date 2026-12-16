@@ -2,51 +2,75 @@
  "made": "2026-12-16T02:47:38.515327-05:00",
  "picks": [
   {
-   "game_id": "401910119",
-   "game": "PHX @ DET",
+   "game_id": "401910117",
+   "game": "WSH @ BOS",
    "market": "Spread",
-   "pick": "PHX +4.5",
+   "pick": "WSH +11.5",
    "side": "away",
-   "line": -4.5,
-   "price": -104,
-   "prob": 0.548,
-   "model_prob": 0.663,
-   "edge": 0.038,
+   "line": -11.5,
+   "price": -108,
+   "prob": 0.568,
+   "model_prob": 0.701,
+   "edge": 0.049,
    "grade": "B",
-   "proj": "DET 100.6 \u2013 PHX 101.3",
-   "mu_h": 100.58,
-   "mu_a": 101.35,
-   "home": "DET",
-   "away": "PHX",
+   "proj": "BOS 109.2 \u2013 WSH 104.2",
+   "mu_h": 109.16,
+   "mu_a": 104.24,
+   "home": "BOS",
+   "away": "WSH",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "DET injuries (Green, Reed): -1.7 pts",
-    "PHX injuries (Gillespie, Kennard): -3.6 pts"
+    "BOS injuries (White): -3.8 pts"
    ],
-   "score": 3.82
+   "score": 4.88
+  },
+  {
+   "game_id": "401910123",
+   "game": "SA @ TOR",
+   "market": "Moneyline",
+   "pick": "SA ML",
+   "side": "away",
+   "line": null,
+   "price": -107,
+   "prob": 0.536,
+   "model_prob": 0.609,
+   "edge": 0.019,
+   "grade": "C",
+   "proj": "TOR 107.4 \u2013 SA 110.9",
+   "mu_h": 107.39,
+   "mu_a": 110.86,
+   "home": "TOR",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "TOR injuries (Battle, Murray-Boyles): -3.4 pts",
+    "SA injuries (Fox, Harris, Johnson): -4.4 pts"
+   ],
+   "score": 1.92
   },
   {
    "game_id": "401910123",
    "game": "SA @ TOR",
    "market": "Spread",
-   "pick": "TOR +1.5",
-   "side": "home",
-   "line": 1.5,
-   "price": -111,
-   "prob": 0.575,
-   "model_prob": 0.709,
-   "edge": 0.048,
-   "grade": "B",
-   "proj": "TOR 113.1 \u2013 SA 107.7",
-   "mu_h": 113.09,
-   "mu_a": 107.71,
+   "pick": "SA +1.5",
+   "side": "away",
+   "line": -1.5,
+   "price": -120,
+   "prob": 0.567,
+   "model_prob": 0.654,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "TOR 107.4 \u2013 SA 110.9",
+   "mu_h": 107.39,
+   "mu_a": 110.86,
    "home": "TOR",
    "away": "SA",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "SA injuries (Fox, Harper, Johnson): -5.7 pts"
+    "TOR injuries (Battle, Murray-Boyles): -3.4 pts",
+    "SA injuries (Fox, Harris, Johnson): -4.4 pts"
    ],
-   "score": 4.85
+   "score": 2.19
   },
   {
    "game_id": "401910125",
@@ -55,21 +79,21 @@
    "pick": "MIA ML",
    "side": "away",
    "line": null,
-   "price": -129,
-   "prob": 0.601,
-   "model_prob": 0.713,
-   "edge": 0.038,
+   "price": -116,
+   "prob": 0.585,
+   "model_prob": 0.714,
+   "edge": 0.048,
    "grade": "B",
-   "proj": "MEM 107.7 \u2013 MIA 114.7",
+   "proj": "MEM 107.7 \u2013 MIA 114.8",
    "mu_h": 107.69,
-   "mu_a": 114.73,
+   "mu_a": 114.76,
    "home": "MEM",
    "away": "MIA",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 3.78
+   "score": 4.8
   },
   {
    "game_id": "401910125",
@@ -78,21 +102,21 @@
    "pick": "MIA -1.5",
    "side": "away",
    "line": 1.5,
-   "price": -116,
-   "prob": 0.568,
-   "model_prob": 0.671,
-   "edge": 0.031,
+   "price": -108,
+   "prob": 0.558,
+   "model_prob": 0.672,
+   "edge": 0.039,
    "grade": "B",
-   "proj": "MEM 107.7 \u2013 MIA 114.7",
+   "proj": "MEM 107.7 \u2013 MIA 114.8",
    "mu_h": 107.69,
-   "mu_a": 114.73,
+   "mu_a": 114.76,
    "home": "MEM",
    "away": "MIA",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 3.13
+   "score": 3.89
   },
   {
    "game_id": "401910127",
@@ -101,20 +125,20 @@
    "pick": "OKC -14.5",
    "side": "home",
    "line": -14.5,
-   "price": -104,
-   "prob": 0.528,
-   "model_prob": 0.604,
-   "edge": 0.018,
+   "price": -106,
+   "prob": 0.531,
+   "model_prob": 0.603,
+   "edge": 0.016,
    "grade": "C",
    "proj": "OKC 118.7 \u2013 SAC 100.9",
    "mu_h": 118.69,
-   "mu_a": 100.89,
+   "mu_a": 100.92,
    "home": "OKC",
    "away": "SAC",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 1.82
+   "score": 1.6
   }
  ]
 }
