@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910132",
+    "game": "ATL @ DEN",
+    "player": "Dyson Daniels",
+    "player_id": "4869342",
+    "team": "ATL",
+    "opp": "DEN",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 18.5,
+    "price": -113,
+    "prob": 0.653,
+    "edge": 0.122,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      18.5,
+      -113
+     ]
+    },
+    "projection": 14.6,
+    "dist": {
+     "k": "normal",
+     "sd": 5.624
+    }
+   }
+  ],
+  "hit": 0.653,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.231,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-17T15:49:05.486260-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910130",
+    "game": "POR @ IND",
+    "player": "Andrew Nembhard",
+    "player_id": "4395712",
+    "team": "IND",
+    "opp": "POR",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 23.5,
+    "price": -112,
+    "prob": 0.647,
+    "edge": 0.119,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      23.5,
+      -112
+     ]
+    },
+    "projection": 19.6,
+    "dist": {
+     "k": "normal",
+     "sd": 5.764
+    }
+   }
+  ],
+  "hit": 0.647,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.225,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-17T15:49:05.486260-05:00"
+ }
+]
