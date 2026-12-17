@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "BOS injuries (White): -3.8 pts"
    ],
-   "score": 4.88
+   "score": 4.88,
+   "locked": true
   },
   {
    "game_id": "401910123",
@@ -46,7 +47,8 @@
     "TOR injuries (Battle, Murray-Boyles): -3.4 pts",
     "SA injuries (Fox, Harris, Johnson): -4.4 pts"
    ],
-   "score": 1.92
+   "score": 1.92,
+   "locked": true
   },
   {
    "game_id": "401910123",
@@ -70,7 +72,8 @@
     "TOR injuries (Battle, Murray-Boyles): -3.4 pts",
     "SA injuries (Fox, Harris, Johnson): -4.4 pts"
    ],
-   "score": 2.19
+   "score": 2.19,
+   "locked": true
   },
   {
    "game_id": "401910125",
@@ -93,7 +96,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 4.8
+   "score": 4.8,
+   "locked": true
   },
   {
    "game_id": "401910125",
@@ -116,7 +120,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MEM injuries (Jerome): -2.0 pts"
    ],
-   "score": 3.89
+   "score": 3.89,
+   "locked": true
   },
   {
    "game_id": "401910127",
@@ -138,7 +143,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 1.6
+   "score": 1.6,
+   "locked": true
   }
  ]
 }
