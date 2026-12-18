@@ -8,18 +8,18 @@
    "pick": "LAC ML",
    "side": "home",
    "line": null,
-   "price": 482,
-   "prob": 0.209,
+   "price": 387,
+   "prob": 0.23,
    "model_prob": 0.29,
-   "edge": 0.037,
-   "grade": "B",
+   "edge": 0.024,
+   "grade": "C",
    "proj": "LAC 20.2 \u2013 SF 27.7",
    "mu_h": 20.18,
    "mu_a": 27.65,
    "home": "LAC",
    "away": "SF",
    "notes": [],
-   "score": 3.7
+   "score": 2.45
   },
   {
    "game_id": "401873125",
@@ -28,10 +28,10 @@
    "pick": "PHI ML",
    "side": "home",
    "line": null,
-   "price": 466,
-   "prob": 0.194,
+   "price": 473,
+   "prob": 0.192,
    "model_prob": 0.238,
-   "edge": 0.017,
+   "edge": 0.018,
    "grade": "C",
    "proj": "PHI 15.6 \u2013 SEA 25.2",
    "mu_h": 15.57,
@@ -39,7 +39,7 @@
    "home": "PHI",
    "away": "SEA",
    "notes": [],
-   "score": 1.69
+   "score": 1.77
   },
   {
    "game_id": "401873126",
@@ -48,10 +48,10 @@
    "pick": "Under 56.5",
    "side": "under",
    "line": 56.5,
-   "price": -102,
-   "prob": 0.539,
+   "price": -105,
+   "prob": 0.544,
    "model_prob": 0.643,
-   "edge": 0.034,
+   "edge": 0.031,
    "grade": "B",
    "proj": "BUF 27.1 \u2013 CHI 24.4",
    "mu_h": 27.14,
@@ -59,7 +59,7 @@
    "home": "BUF",
    "away": "CHI",
    "notes": [],
-   "score": 3.43
+   "score": 3.14
   },
   {
    "game_id": "401873133",
@@ -68,7 +68,7 @@
    "pick": "MIA ML",
    "side": "away",
    "line": null,
-   "price": 595,
+   "price": 596,
    "prob": 0.18,
    "model_prob": 0.257,
    "edge": 0.036,
@@ -79,7 +79,7 @@
    "home": "GB",
    "away": "MIA",
    "notes": [],
-   "score": 3.59
+   "score": 3.6
   },
   {
    "game_id": "401873133",
@@ -128,10 +128,10 @@
    "pick": "CAR ML",
    "side": "home",
    "line": null,
-   "price": 161,
-   "prob": 0.408,
+   "price": 158,
+   "prob": 0.411,
    "model_prob": 0.482,
-   "edge": 0.025,
+   "edge": 0.023,
    "grade": "C",
    "proj": "CAR 26.6 \u2013 CIN 27.2",
    "mu_h": 26.61,
@@ -139,7 +139,7 @@
    "home": "CAR",
    "away": "CIN",
    "notes": [],
-   "score": 2.49
+   "score": 2.3
   },
   {
    "game_id": "401873132",
@@ -148,18 +148,18 @@
    "pick": "JAX ML",
    "side": "away",
    "line": null,
-   "price": 126,
-   "prob": 0.467,
+   "price": 144,
+   "prob": 0.447,
    "model_prob": 0.546,
-   "edge": 0.025,
-   "grade": "C",
+   "edge": 0.037,
+   "grade": "B",
    "proj": "HOU 20.8 \u2013 JAX 22.4",
    "mu_h": 20.83,
    "mu_a": 22.39,
    "home": "HOU",
    "away": "JAX",
    "notes": [],
-   "score": 2.49
+   "score": 3.72
   },
   {
    "game_id": "401873132",
@@ -168,10 +168,10 @@
    "pick": "JAX +3",
    "side": "away",
    "line": -3.0,
-   "price": -121,
-   "prob": 0.563,
+   "price": -107,
+   "prob": 0.544,
    "model_prob": 0.636,
-   "edge": 0.016,
+   "edge": 0.027,
    "grade": "C",
    "proj": "HOU 20.8 \u2013 JAX 22.4",
    "mu_h": 20.83,
@@ -179,7 +179,7 @@
    "home": "HOU",
    "away": "JAX",
    "notes": [],
-   "score": 1.56
+   "score": 2.71
   },
   {
    "game_id": "401873135",
@@ -188,10 +188,10 @@
    "pick": "ARI ML",
    "side": "home",
    "line": null,
-   "price": 184,
-   "prob": 0.392,
+   "price": 196,
+   "prob": 0.383,
    "model_prob": 0.491,
-   "edge": 0.04,
+   "edge": 0.045,
    "grade": "B",
    "proj": "ARI 24.3 \u2013 NYJ 24.6",
    "mu_h": 24.27,
@@ -199,19 +199,19 @@
    "home": "ARI",
    "away": "NYJ",
    "notes": [],
-   "score": 3.97
+   "score": 4.51
   },
   {
    "game_id": "401873135",
    "game": "NYJ @ ARI",
    "market": "Spread",
-   "pick": "ARI +4.5",
+   "pick": "ARI +5.5",
    "side": "home",
-   "line": 4.5,
+   "line": 5.5,
    "price": -110,
-   "prob": 0.543,
-   "model_prob": 0.622,
-   "edge": 0.019,
+   "prob": 0.553,
+   "model_prob": 0.65,
+   "edge": 0.029,
    "grade": "C",
    "proj": "ARI 24.3 \u2013 NYJ 24.6",
    "mu_h": 24.27,
@@ -219,7 +219,7 @@
    "home": "ARI",
    "away": "NYJ",
    "notes": [],
-   "score": 1.89
+   "score": 2.94
   },
   {
    "game_id": "401873135",
@@ -228,10 +228,10 @@
    "pick": "Over 43.5",
    "side": "over",
    "line": 43.5,
-   "price": -110,
-   "prob": 0.554,
+   "price": -102,
+   "prob": 0.543,
    "model_prob": 0.654,
-   "edge": 0.031,
+   "edge": 0.038,
    "grade": "B",
    "proj": "ARI 24.3 \u2013 NYJ 24.6",
    "mu_h": 24.27,
@@ -239,27 +239,7 @@
    "home": "ARI",
    "away": "NYJ",
    "notes": [],
-   "score": 3.07
-  },
-  {
-   "game_id": "401873136",
-   "game": "DAL @ LAR",
-   "market": "Spread",
-   "pick": "LAR -3.5",
-   "side": "home",
-   "line": -3.5,
-   "price": -102,
-   "prob": 0.526,
-   "model_prob": 0.604,
-   "edge": 0.021,
-   "grade": "C",
-   "proj": "LAR 30.2 \u2013 DAL 23.1",
-   "mu_h": 30.17,
-   "mu_a": 23.12,
-   "home": "LAR",
-   "away": "DAL",
-   "notes": [],
-   "score": 2.07
+   "score": 3.82
   },
   {
    "game_id": "401873138",
@@ -268,10 +248,10 @@
    "pick": "DET ML",
    "side": "away",
    "line": null,
-   "price": 178,
-   "prob": 0.397,
+   "price": 175,
+   "prob": 0.399,
    "model_prob": 0.491,
-   "edge": 0.037,
+   "edge": 0.035,
    "grade": "B",
    "proj": "MIN 21.0 \u2013 DET 20.7",
    "mu_h": 20.99,
@@ -279,27 +259,7 @@
    "home": "MIN",
    "away": "DET",
    "notes": [],
-   "score": 3.68
-  },
-  {
-   "game_id": "401873138",
-   "game": "DET @ MIN",
-   "market": "Spread",
-   "pick": "DET +4.5",
-   "side": "away",
-   "line": -4.5,
-   "price": -112,
-   "prob": 0.546,
-   "model_prob": 0.622,
-   "edge": 0.018,
-   "grade": "C",
-   "proj": "MIN 21.0 \u2013 DET 20.7",
-   "mu_h": 20.99,
-   "mu_a": 20.68,
-   "home": "MIN",
-   "away": "DET",
-   "notes": [],
-   "score": 1.79
+   "score": 3.52
   },
   {
    "game_id": "401873139",
@@ -308,10 +268,10 @@
    "pick": "NE ML",
    "side": "away",
    "line": null,
-   "price": 460,
-   "prob": 0.254,
+   "price": 444,
+   "prob": 0.258,
    "model_prob": 0.409,
-   "edge": 0.076,
+   "edge": 0.074,
    "grade": "A",
    "proj": "KC 22.1 \u2013 NE 19.0",
    "mu_h": 22.08,
@@ -319,9 +279,9 @@
    "home": "KC",
    "away": "NE",
    "notes": [
-    "Wind 22 mph (total already reflects weather in the market)"
+    "Wind 23 mph (total already reflects weather in the market)"
    ],
-   "score": 7.59
+   "score": 7.41
   },
   {
    "game_id": "401873139",
@@ -341,7 +301,7 @@
    "home": "KC",
    "away": "NE",
    "notes": [
-    "Wind 22 mph (total already reflects weather in the market)"
+    "Wind 23 mph (total already reflects weather in the market)"
    ],
    "score": 5.05
   }
