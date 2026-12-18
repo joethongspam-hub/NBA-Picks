@@ -1,0 +1,167 @@
+{
+ "made": "2026-12-18T15:49:47.430952-05:00",
+ "picks": [
+  {
+   "game_id": "401910134",
+   "game": "LAC @ MIA",
+   "market": "Moneyline",
+   "pick": "MIA ML",
+   "side": "home",
+   "line": null,
+   "price": -420,
+   "prob": 0.823,
+   "model_prob": 0.911,
+   "edge": 0.016,
+   "grade": "C",
+   "proj": "MIA 117.5 \u2013 LAC 100.6",
+   "mu_h": 117.47,
+   "mu_a": 100.65,
+   "home": "MIA",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MIA injuries (Wiggins): -2.1 pts"
+   ],
+   "score": 1.55
+  },
+  {
+   "game_id": "401910134",
+   "game": "LAC @ MIA",
+   "market": "Spread",
+   "pick": "MIA -10.5",
+   "side": "home",
+   "line": -10.5,
+   "price": -105,
+   "prob": 0.561,
+   "model_prob": 0.694,
+   "edge": 0.049,
+   "grade": "B",
+   "proj": "MIA 117.5 \u2013 LAC 100.6",
+   "mu_h": 117.47,
+   "mu_a": 100.65,
+   "home": "MIA",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MIA injuries (Wiggins): -2.1 pts"
+   ],
+   "score": 4.85
+  },
+  {
+   "game_id": "401910140",
+   "game": "HOU @ MEM",
+   "market": "Moneyline",
+   "pick": "HOU ML",
+   "side": "away",
+   "line": null,
+   "price": -213,
+   "prob": 0.709,
+   "model_prob": 0.812,
+   "edge": 0.028,
+   "grade": "C",
+   "proj": "MEM 104.1 \u2013 HOU 115.1",
+   "mu_h": 104.05,
+   "mu_a": 115.12,
+   "home": "MEM",
+   "away": "HOU",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MEM injuries (Jerome): -1.0 pts"
+   ],
+   "score": 2.84
+  },
+  {
+   "game_id": "401910140",
+   "game": "HOU @ MEM",
+   "market": "Spread",
+   "pick": "HOU -5.5",
+   "side": "away",
+   "line": 5.5,
+   "price": -104,
+   "prob": 0.551,
+   "model_prob": 0.672,
+   "edge": 0.041,
+   "grade": "B",
+   "proj": "MEM 104.1 \u2013 HOU 115.1",
+   "mu_h": 104.05,
+   "mu_a": 115.12,
+   "home": "MEM",
+   "away": "HOU",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MEM injuries (Jerome): -1.0 pts"
+   ],
+   "score": 4.13
+  },
+  {
+   "game_id": "401910142",
+   "game": "LAL @ MIN",
+   "market": "Moneyline",
+   "pick": "LAL ML",
+   "side": "away",
+   "line": null,
+   "price": -108,
+   "prob": 0.558,
+   "model_prob": 0.668,
+   "edge": 0.038,
+   "grade": "B",
+   "proj": "MIN 111.3 \u2013 LAL 116.7",
+   "mu_h": 111.27,
+   "mu_a": 116.71,
+   "home": "MIN",
+   "away": "LAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MIN injuries (Beringer, Jr.): -2.0 pts"
+   ],
+   "score": 3.83
+  },
+  {
+   "game_id": "401910142",
+   "game": "LAL @ MIN",
+   "market": "Spread",
+   "pick": "LAL +1.5",
+   "side": "away",
+   "line": -1.5,
+   "price": -120,
+   "prob": 0.587,
+   "model_prob": 0.711,
+   "edge": 0.042,
+   "grade": "B",
+   "proj": "MIN 111.3 \u2013 LAL 116.7",
+   "mu_h": 111.27,
+   "mu_a": 116.71,
+   "home": "MIN",
+   "away": "LAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "MIN injuries (Beringer, Jr.): -2.0 pts"
+   ],
+   "score": 4.17
+  },
+  {
+   "game_id": "401910143",
+   "game": "SAC @ NO",
+   "market": "Spread",
+   "pick": "SAC +8.5",
+   "side": "away",
+   "line": -8.5,
+   "price": -115,
+   "prob": 0.553,
+   "model_prob": 0.63,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "NO 116.6 \u2013 SAC 112.3",
+   "mu_h": 116.63,
+   "mu_a": 112.28,
+   "home": "NO",
+   "away": "SAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "NO injuries (McGowens): -1.6 pts",
+    "SAC injuries (Murray): -2.2 pts"
+   ],
+   "score": 1.76
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910133",
+    "game": "OKC @ CHA",
+    "player": "Dennis Schroder",
+    "player_id": "3032979",
+    "team": "CHA",
+    "opp": "OKC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -102,
+    "prob": 0.708,
+    "edge": 0.203,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -102
+     ]
+    },
+    "projection": 10.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.967
+    }
+   }
+  ],
+  "hit": 0.708,
+  "payout": 1.98,
+  "odds": -102,
+  "ev": 0.402,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-18T15:49:47.430952-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910137",
+    "game": "ORL @ BKN",
+    "player": "Goga Bitadze",
+    "player_id": "4348700",
+    "team": "ORL",
+    "opp": "BKN",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -115,
+    "prob": 0.703,
+    "edge": 0.168,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -115
+     ]
+    },
+    "projection": 14.3,
+    "dist": {
+     "k": "normal",
+     "sd": 6.255
+    }
+   }
+  ],
+  "hit": 0.703,
+  "payout": 1.87,
+  "odds": -115,
+  "ev": 0.314,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-18T15:49:47.430952-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910133",
+    "game": "OKC @ CHA",
+    "player": "Dennis Schroder",
+    "player_id": "3032979",
+    "team": "CHA",
+    "opp": "OKC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -102,
+    "prob": 0.708,
+    "edge": 0.203,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -102
+     ]
+    },
+    "projection": 10.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.967
+    }
+   },
+   {
+    "game_id": "401910137",
+    "game": "ORL @ BKN",
+    "player": "Goga Bitadze",
+    "player_id": "4348700",
+    "team": "ORL",
+    "opp": "BKN",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -115,
+    "prob": 0.703,
+    "edge": 0.168,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -115
+     ]
+    },
+    "projection": 14.3,
+    "dist": {
+     "k": "normal",
+     "sd": 6.255
+    }
+   },
+   {
+    "game_id": "401910139",
+    "game": "GS @ TOR",
+    "player": "RJ Barrett",
+    "player_id": "4395625",
+    "team": "TOR",
+    "opp": "GS",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -119,
+    "prob": 0.7,
+    "edge": 0.156,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -119
+     ]
+    },
+    "projection": 22.5,
+    "dist": {
+     "k": "normal",
+     "sd": 5.258
+    }
+   }
+  ],
+  "hit": 0.3484,
+  "payout": 6.81,
+  "odds": 581,
+  "ev": 1.374,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-18T15:49:47.430952-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910136",
+    "game": "UTAH @ BOS",
+    "player": "Jaren Jackson Jr.",
+    "player_id": "4277961",
+    "team": "UTAH",
+    "opp": "BOS",
+    "stat": "PTS",
+    "side": "OVER",
+    "line": 10.5,
+    "price": -119,
+    "prob": 0.681,
+    "edge": 0.138,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      10.5,
+      -119
+     ]
+    },
+    "projection": 15.1,
+    "dist": {
+     "k": "normal",
+     "sd": 5.584
+    }
+   },
+   {
+    "game_id": "401910134",
+    "game": "LAC @ MIA",
+    "player": "Ryan Conwell",
+    "player_id": "5107157",
+    "team": "MIA",
+    "opp": "LAC",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -113,
+    "prob": 0.655,
+    "edge": 0.124,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -113
+     ]
+    },
+    "projection": 12.9,
+    "dist": {
+     "k": "normal",
+     "sd": 6.504
+    }
+   },
+   {
+    "game_id": "401910139",
+    "game": "GS @ TOR",
+    "player": "Immanuel Quickley",
+    "player_id": "4395724",
+    "team": "TOR",
+    "opp": "GS",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 18.5,
+    "price": -113,
+    "prob": 0.65,
+    "edge": 0.12,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      18.5,
+      -113
+     ]
+    },
+    "projection": 14.7,
+    "dist": {
+     "k": "normal",
+     "sd": 5.646
+    }
+   }
+  ],
+  "hit": 0.2899,
+  "payout": 6.54,
+  "odds": 554,
+  "ev": 0.896,
+  "type": "value",
+  "label": "Best value",
+  "made": "2026-12-18T15:49:47.430952-05:00"
+ }
+]
