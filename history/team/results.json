@@ -5269,6 +5269,60 @@
    "date": "2026-12-16",
    "final": "OKC 113 \u2013 SAC 102",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910131",
+   "game": "DAL @ PHI",
+   "market": "Moneyline",
+   "pick": "PHI ML",
+   "side": "home",
+   "line": null,
+   "price": -323,
+   "prob": 0.786,
+   "model_prob": 0.883,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "PHI 113.8 \u2013 DAL 98.9",
+   "mu_h": 113.76,
+   "mu_a": 98.87,
+   "home": "PHI",
+   "away": "DAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DAL injuries (Irving, Washington): -6.6 pts"
+   ],
+   "score": 2.21,
+   "locked": true,
+   "date": "2026-12-17",
+   "final": "PHI 111 \u2013 DAL 108",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910131",
+   "game": "DAL @ PHI",
+   "market": "Spread",
+   "pick": "PHI -8.5",
+   "side": "home",
+   "line": -8.5,
+   "price": -108,
+   "prob": 0.566,
+   "model_prob": 0.695,
+   "edge": 0.046,
+   "grade": "B",
+   "proj": "PHI 113.8 \u2013 DAL 98.9",
+   "mu_h": 113.76,
+   "mu_a": 98.87,
+   "home": "PHI",
+   "away": "DAL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DAL injuries (Irving, Washington): -6.6 pts"
+   ],
+   "score": 4.63,
+   "locked": true,
+   "date": "2026-12-17",
+   "final": "PHI 111 \u2013 DAL 108",
+   "result": "LOSS"
   }
  ]
 }
