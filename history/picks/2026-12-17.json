@@ -10,12 +10,12 @@
   "side": "UNDER",
   "line": 18.5,
   "line_source": "DraftKings",
-  "price": -113,
+  "price": -107,
   "projection": 14.6,
-  "prob": 0.653,
-  "edge": 0.122,
-  "score": 12.23,
-  "grade": "A",
+  "prob": 0.649,
+  "edge": 0.132,
+  "score": 13.16,
+  "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "6/10",
   "hit_season": "18/25",
@@ -37,12 +37,12 @@
   "books": {
    "DraftKings": [
     18.5,
-    -113
+    -107
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.624
+   "sd": 5.621
   }
  },
  {
@@ -56,11 +56,11 @@
   "side": "UNDER",
   "line": 28.5,
   "line_source": "DraftKings",
-  "price": -112,
+  "price": -111,
   "projection": 24.8,
   "prob": 0.63,
-  "edge": 0.102,
-  "score": 10.15,
+  "edge": 0.104,
+  "score": 10.39,
   "grade": "B",
   "hit_l5": "3/5",
   "hit_l10": "7/10",
@@ -83,12 +83,197 @@
   "books": {
    "DraftKings": [
     28.5,
-    -112
+    -111
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.386
+   "sd": 6.383
+  }
+ },
+ {
+  "game_id": "401910132",
+  "game": "ATL @ DEN",
+  "player": "Trevon Brazile",
+  "player_id": "4698719",
+  "team": "DEN",
+  "opp": "ATL",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -105,
+  "projection": 10.4,
+  "prob": 0.654,
+  "edge": 0.142,
+  "score": 10.07,
+  "grade": "A",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "18/24",
+  "vs_opp": "0/0",
+  "minutes": 17.4,
+  "status": "ACTIVE",
+  "season_avg": 10.6,
+  "l10_avg": 8.7,
+  "reasons": [
+   "Implied team total 119.5 (high vs slate avg 114.8)",
+   "Under hit 7/10 of last 10 at 14.5",
+   "Last game: 7 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 14.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -105
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.579
+  }
+ },
+ {
+  "game_id": "401910132",
+  "game": "ATL @ DEN",
+  "player": "Luguentz Dort",
+  "player_id": "4397020",
+  "team": "ATL",
+  "opp": "DEN",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 12.4,
+  "prob": 0.64,
+  "edge": 0.101,
+  "score": 8.01,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "5/10",
+  "hit_season": "17/23",
+  "vs_opp": "4/4",
+  "minutes": 25.4,
+  "status": "ACTIVE",
+  "season_avg": 13.5,
+  "l10_avg": 13.5,
+  "reasons": [
+   "Under hit 5/10 of last 10 at 16.5",
+   "Last game: 9 (under the line)",
+   "Last 4 vs DEN: 9, 10, 15, 11"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 16.5,
+  "open_price": -113,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.658
+  }
+ },
+ {
+  "game_id": "401910132",
+  "game": "ATL @ DEN",
+  "player": "Aaron Wiggins",
+  "player_id": "4397183",
+  "team": "ATL",
+  "opp": "DEN",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 22.5,
+  "line_source": "DraftKings",
+  "price": -105,
+  "projection": 18.9,
+  "prob": 0.591,
+  "edge": 0.079,
+  "score": 7.13,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "19/25",
+  "vs_opp": "4/4",
+  "minutes": 29.2,
+  "status": "ACTIVE",
+  "season_avg": 17.7,
+  "l10_avg": 19.6,
+  "reasons": [
+   "Under hit 8/10 of last 10 at 22.5",
+   "Last game: 21 (under the line)",
+   "Last 4 vs DEN: 19, 5, 4, 20"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 21.0,
+  "open_line": 22.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    22.5,
+    -105
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.325
+  }
+ },
+ {
+  "game_id": "401910132",
+  "game": "ATL @ DEN",
+  "player": "Cameron Johnson",
+  "player_id": "3138196",
+  "team": "DEN",
+  "opp": "ATL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -116,
+  "projection": 14.0,
+  "prob": 0.594,
+  "edge": 0.057,
+  "score": 5.15,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "12/21",
+  "vs_opp": "0/1",
+  "minutes": 25.0,
+  "status": "ACTIVE",
+  "season_avg": 15.8,
+  "l10_avg": 15.4,
+  "reasons": [
+   "Implied team total 119.5 (high vs slate avg 114.8)",
+   "Under hit 6/10 of last 10 at 16.5",
+   "Last game: 12 (under the line)",
+   "Last 1 vs ATL: 20"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 12.0,
+  "open_line": 15.5,
+  "open_price": -104,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -116
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.176
   }
  },
  {
@@ -138,7 +323,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.764
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910131",
@@ -186,7 +372,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.853
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910131",
@@ -232,53 +419,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.895
-  }
- },
- {
-  "game_id": "401910132",
-  "game": "ATL @ DEN",
-  "player": "Trevon Brazile",
-  "player_id": "4698719",
-  "team": "DEN",
-  "opp": "ATL",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 13.5,
-  "line_source": "DraftKings",
-  "price": -102,
-  "projection": 10.1,
-  "prob": 0.626,
-  "edge": 0.121,
-  "score": 8.62,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "19/24",
-  "vs_opp": "0/0",
-  "minutes": 17.4,
-  "status": "ACTIVE",
-  "season_avg": 10.3,
-  "l10_avg": 8.5,
-  "reasons": [
-   "Implied team total 119.5 (high vs slate avg 114.4)",
-   "Under hit 8/10 of last 10 at 13.5",
-   "Last game: 7 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 7.0,
-  "open_line": 13.5,
-  "open_price": -125,
-  "books": {
-   "DraftKings": [
-    13.5,
-    -102
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 5.548
-  }
+  "locked": true
  },
  {
   "game_id": "401910130",
@@ -325,53 +467,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.795
-  }
- },
- {
-  "game_id": "401910132",
-  "game": "ATL @ DEN",
-  "player": "Luguentz Dort",
-  "player_id": "4397020",
-  "team": "ATL",
-  "opp": "DEN",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 14.5,
-  "line_source": "DraftKings",
-  "price": -103,
-  "projection": 11.5,
-  "prob": 0.599,
-  "edge": 0.091,
-  "score": 7.26,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "5/10",
-  "hit_season": "16/23",
-  "vs_opp": "4/4",
-  "minutes": 25.4,
-  "status": "ACTIVE",
-  "season_avg": 12.2,
-  "l10_avg": 12.9,
-  "reasons": [
-   "Under hit 5/10 of last 10 at 14.5",
-   "Last game: 8 (under the line)",
-   "Last 4 vs DEN: 8, 10, 14, 10"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 15.5,
-  "open_price": -129,
-  "books": {
-   "DraftKings": [
-    14.5,
-    -103
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.416
-  }
+  "locked": true
  },
  {
   "game_id": "401910130",
@@ -419,99 +516,7 @@
   "dist": {
    "k": "normal",
    "sd": 5.661
-  }
- },
- {
-  "game_id": "401910132",
-  "game": "ATL @ DEN",
-  "player": "Aaron Wiggins",
-  "player_id": "4397183",
-  "team": "ATL",
-  "opp": "DEN",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 22.5,
-  "line_source": "DraftKings",
-  "price": -109,
-  "projection": 19.0,
-  "prob": 0.594,
-  "edge": 0.073,
-  "score": 6.56,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "19/25",
-  "vs_opp": "4/4",
-  "minutes": 29.2,
-  "status": "ACTIVE",
-  "season_avg": 17.7,
-  "l10_avg": 19.6,
-  "reasons": [
-   "Under hit 8/10 of last 10 at 22.5",
-   "Last game: 21 (under the line)",
-   "Last 4 vs DEN: 19, 5, 4, 20"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 21.0,
-  "open_line": 22.5,
-  "open_price": -111,
-  "books": {
-   "DraftKings": [
-    22.5,
-    -109
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 8.33
-  }
- },
- {
-  "game_id": "401910132",
-  "game": "ATL @ DEN",
-  "player": "Cameron Johnson",
-  "player_id": "3138196",
-  "team": "DEN",
-  "opp": "ATL",
-  "stat": "PTS",
-  "side": "UNDER",
-  "line": 12.5,
-  "line_source": "DraftKings",
-  "price": 101,
-  "projection": 11.1,
-  "prob": 0.553,
-  "edge": 0.056,
-  "score": 5.07,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "4/10",
-  "hit_season": "12/21",
-  "vs_opp": "0/1",
-  "minutes": 25.0,
-  "status": "ACTIVE",
-  "season_avg": 12.3,
-  "l10_avg": 12.4,
-  "reasons": [
-   "Implied team total 119.5 (high vs slate avg 114.4)",
-   "Under hit 4/10 of last 10 at 12.5",
-   "Last game: 9 (under the line)",
-   "Last 1 vs ATL: 16"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 9.0,
-  "open_line": 12.5,
-  "open_price": -126,
-  "books": {
-   "DraftKings": [
-    12.5,
-    101
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 5.067
-  }
+  "locked": true
  }
 ]

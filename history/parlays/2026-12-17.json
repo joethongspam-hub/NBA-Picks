@@ -4,38 +4,38 @@
    {
     "game_id": "401910132",
     "game": "ATL @ DEN",
-    "player": "Dyson Daniels",
-    "player_id": "4869342",
-    "team": "ATL",
-    "opp": "DEN",
-    "stat": "PA",
+    "player": "Trevon Brazile",
+    "player_id": "4698719",
+    "team": "DEN",
+    "opp": "ATL",
+    "stat": "PRA",
     "side": "UNDER",
-    "line": 18.5,
-    "price": -113,
-    "prob": 0.653,
-    "edge": 0.122,
+    "line": 14.5,
+    "price": -105,
+    "prob": 0.654,
+    "edge": 0.142,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      18.5,
-      -113
+      14.5,
+      -105
      ]
     },
-    "projection": 14.6,
+    "projection": 10.4,
     "dist": {
      "k": "normal",
-     "sd": 5.624
+     "sd": 5.579
     }
    }
   ],
-  "hit": 0.653,
-  "payout": 1.88,
-  "odds": -113,
-  "ev": 0.231,
+  "hit": 0.654,
+  "payout": 1.95,
+  "odds": -105,
+  "ev": 0.277,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-17T15:49:05.486260-05:00"
+  "made": "2026-12-17T19:45:35.403370-05:00"
  },
  {
   "legs": [
@@ -73,6 +73,7 @@
   "ev": 0.225,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-17T15:49:05.486260-05:00"
+  "made": "2026-12-17T15:49:05.486260-05:00",
+  "locked": true
  }
 ]
