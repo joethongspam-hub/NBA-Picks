@@ -4,48 +4,25 @@
   {
    "game_id": "401910134",
    "game": "LAC @ MIA",
-   "market": "Moneyline",
-   "pick": "MIA ML",
-   "side": "home",
-   "line": null,
-   "price": -420,
-   "prob": 0.823,
-   "model_prob": 0.911,
-   "edge": 0.016,
-   "grade": "C",
-   "proj": "MIA 117.5 \u2013 LAC 100.6",
-   "mu_h": 117.47,
-   "mu_a": 100.65,
-   "home": "MIA",
-   "away": "LAC",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MIA injuries (Wiggins): -2.1 pts"
-   ],
-   "score": 1.55
-  },
-  {
-   "game_id": "401910134",
-   "game": "LAC @ MIA",
    "market": "Spread",
-   "pick": "MIA -10.5",
+   "pick": "MIA -9.5",
    "side": "home",
-   "line": -10.5,
-   "price": -105,
-   "prob": 0.561,
-   "model_prob": 0.694,
-   "edge": 0.049,
-   "grade": "B",
-   "proj": "MIA 117.5 \u2013 LAC 100.6",
-   "mu_h": 117.47,
+   "line": -9.5,
+   "price": -117,
+   "prob": 0.562,
+   "model_prob": 0.652,
+   "edge": 0.023,
+   "grade": "C",
+   "proj": "MIA 115.0 \u2013 LAC 100.6",
+   "mu_h": 115.04,
    "mu_a": 100.65,
    "home": "MIA",
    "away": "LAC",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MIA injuries (Wiggins): -2.1 pts"
+    "MIA injuries (Mitchell, Wiggins): -5.5 pts"
    ],
-   "score": 4.85
+   "score": 2.32
   },
   {
    "game_id": "401910140",
@@ -55,20 +32,21 @@
    "side": "away",
    "line": null,
    "price": -213,
-   "prob": 0.709,
-   "model_prob": 0.812,
-   "edge": 0.028,
-   "grade": "C",
-   "proj": "MEM 104.1 \u2013 HOU 115.1",
+   "prob": 0.714,
+   "model_prob": 0.826,
+   "edge": 0.033,
+   "grade": "B",
+   "proj": "MEM 104.1 \u2013 HOU 115.8",
    "mu_h": 104.05,
-   "mu_a": 115.12,
+   "mu_a": 115.76,
    "home": "MEM",
    "away": "HOU",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MEM injuries (Jerome): -1.0 pts"
+    "MEM injuries (Jerome): -1.0 pts",
+    "HOU injuries (Adams): -0.9 pts"
    ],
-   "score": 2.84
+   "score": 3.31
   },
   {
    "game_id": "401910140",
@@ -78,20 +56,21 @@
    "side": "away",
    "line": 5.5,
    "price": -104,
-   "prob": 0.551,
-   "model_prob": 0.672,
-   "edge": 0.041,
+   "prob": 0.558,
+   "model_prob": 0.69,
+   "edge": 0.048,
    "grade": "B",
-   "proj": "MEM 104.1 \u2013 HOU 115.1",
+   "proj": "MEM 104.1 \u2013 HOU 115.8",
    "mu_h": 104.05,
-   "mu_a": 115.12,
+   "mu_a": 115.76,
    "home": "MEM",
    "away": "HOU",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MEM injuries (Jerome): -1.0 pts"
+    "MEM injuries (Jerome): -1.0 pts",
+    "HOU injuries (Adams): -0.9 pts"
    ],
-   "score": 4.13
+   "score": 4.77
   },
   {
    "game_id": "401910142",
@@ -100,21 +79,21 @@
    "pick": "LAL ML",
    "side": "away",
    "line": null,
-   "price": -108,
+   "price": -104,
    "prob": 0.558,
-   "model_prob": 0.668,
-   "edge": 0.038,
+   "model_prob": 0.686,
+   "edge": 0.048,
    "grade": "B",
-   "proj": "MIN 111.3 \u2013 LAL 116.7",
+   "proj": "MIN 111.3 \u2013 LAL 117.3",
    "mu_h": 111.27,
-   "mu_a": 116.71,
+   "mu_a": 117.33,
    "home": "MIN",
    "away": "LAL",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MIN injuries (Beringer, Jr.): -2.0 pts"
    ],
-   "score": 3.83
+   "score": 4.82
   },
   {
    "game_id": "401910142",
@@ -123,21 +102,21 @@
    "pick": "LAL +1.5",
    "side": "away",
    "line": -1.5,
-   "price": -120,
-   "prob": 0.587,
-   "model_prob": 0.711,
-   "edge": 0.042,
-   "grade": "B",
-   "proj": "MIN 111.3 \u2013 LAL 116.7",
+   "price": -116,
+   "prob": 0.588,
+   "model_prob": 0.727,
+   "edge": 0.051,
+   "grade": "A",
+   "proj": "MIN 111.3 \u2013 LAL 117.3",
    "mu_h": 111.27,
-   "mu_a": 116.71,
+   "mu_a": 117.33,
    "home": "MIN",
    "away": "LAL",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MIN injuries (Beringer, Jr.): -2.0 pts"
    ],
-   "score": 4.17
+   "score": 5.1
   },
   {
    "game_id": "401910143",

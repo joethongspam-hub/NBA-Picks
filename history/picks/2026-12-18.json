@@ -1,5 +1,424 @@
 [
  {
+  "game_id": "401910134",
+  "game": "LAC @ MIA",
+  "player": "Ryan Conwell",
+  "player_id": "5107157",
+  "team": "MIA",
+  "opp": "LAC",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -102,
+  "projection": 12.9,
+  "prob": 0.615,
+  "edge": 0.11,
+  "score": 10.48,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "18/24",
+  "vs_opp": "1/1",
+  "minutes": 26.0,
+  "status": "ACTIVE",
+  "season_avg": 12.0,
+  "l10_avg": 13.9,
+  "reasons": [
+   "Implied team total 120.5 (high vs slate avg 111.9)",
+   "Under hit 7/10 of last 10 at 16.5",
+   "Last game: 15 (under the line)",
+   "Last 1 vs LAC: 4"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 15.0,
+  "open_line": 12.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -102
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.503
+  }
+ },
+ {
+  "game_id": "401910140",
+  "game": "HOU @ MEM",
+  "player": "Marcus Smart",
+  "player_id": "2990992",
+  "team": "HOU",
+  "opp": "MEM",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": -112,
+  "projection": 5.8,
+  "prob": 0.616,
+  "edge": 0.088,
+  "score": 8.18,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "10/10",
+  "hit_season": "14/21",
+  "vs_opp": "3/3",
+  "minutes": 23.9,
+  "status": "ACTIVE",
+  "season_avg": 5.8,
+  "l10_avg": 6.6,
+  "reasons": [
+   "Over hit 10/10 of last 10 at 4.5",
+   "Last game: 6 (over the line)",
+   "Last 3 vs MEM: 5, 15, 7"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 4.5,
+  "open_price": -127,
+  "books": {
+   "DraftKings": [
+    4.5,
+    -112
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 2.537
+  }
+ },
+ {
+  "game_id": "401910134",
+  "game": "LAC @ MIA",
+  "player": "Kobe Sanders",
+  "player_id": "4702352",
+  "team": "LAC",
+  "opp": "MIA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 9.7,
+  "prob": 0.65,
+  "edge": 0.124,
+  "score": 6.82,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "10/10",
+  "hit_season": "20/24",
+  "vs_opp": "1/2",
+  "minutes": 17.4,
+  "status": "ACTIVE",
+  "season_avg": 10.7,
+  "l10_avg": 6.9,
+  "reasons": [
+   "Under hit 10/10 of last 10 at 14.5",
+   "Last game: 14 (under the line)",
+   "Last 2 vs MIA: 7, 16"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 15.5,
+  "open_price": -126,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.889
+  }
+ },
+ {
+  "game_id": "401910144",
+  "game": "CHI @ SA",
+  "player": "Tobias Harris",
+  "player_id": "6440",
+  "team": "SA",
+  "opp": "CHI",
+  "stat": "REB",
+  "side": "OVER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": 114,
+  "projection": 5.2,
+  "prob": 0.543,
+  "edge": 0.076,
+  "score": 6.43,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "1/2",
+  "vs_opp": "2/2",
+  "minutes": 26.2,
+  "status": "ACTIVE",
+  "season_avg": 5.4,
+  "l10_avg": 6.3,
+  "reasons": [
+   "Over hit 9/10 of last 10 at 4.5",
+   "Last game: 6 (over the line)",
+   "Last 2 vs CHI: 6, 9"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 4.5,
+  "open_price": 104,
+  "books": {
+   "DraftKings": [
+    4.5,
+    114
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 2.271
+  }
+ },
+ {
+  "game_id": "401910144",
+  "game": "CHI @ SA",
+  "player": "Dylan Harper",
+  "player_id": "5037871",
+  "team": "SA",
+  "opp": "CHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 29.5,
+  "line_source": "DraftKings",
+  "price": -125,
+  "projection": 25.4,
+  "prob": 0.632,
+  "edge": 0.076,
+  "score": 6.42,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "14/22",
+  "vs_opp": "1/2",
+  "minutes": 28.2,
+  "status": "ACTIVE",
+  "season_avg": 25.3,
+  "l10_avg": 27.2,
+  "reasons": [
+   "Implied team total 119.0 (high vs slate avg 111.9)",
+   "Under hit 6/10 of last 10 at 29.5",
+   "Last game: 28 (under the line)",
+   "Last 2 vs CHI: 34, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 28.0,
+  "open_line": 30.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    29.5,
+    -125
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.54
+  }
+ },
+ {
+  "game_id": "401910141",
+  "game": "PHX @ MIL",
+  "player": "Jordan Goodwin",
+  "player_id": "4278402",
+  "team": "PHX",
+  "opp": "MIL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -110,
+  "projection": 12.2,
+  "prob": 0.584,
+  "edge": 0.06,
+  "score": 5.43,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "14/22",
+  "vs_opp": "1/2",
+  "minutes": 22.8,
+  "status": "ACTIVE",
+  "season_avg": 12.7,
+  "l10_avg": 11.4,
+  "reasons": [
+   "MIL allows points to Gs (+5% vs expected)",
+   "Implied team total 115.5 (high vs slate avg 111.9)",
+   "Under hit 7/10 of last 10 at 14.5",
+   "Last game: 14 (under the line)",
+   "Last 2 vs MIL: 18, 7"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 14.5,
+  "open_price": -120,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -110
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.207
+  }
+ },
+ {
+  "game_id": "401910144",
+  "game": "CHI @ SA",
+  "player": "Tre Jones",
+  "player_id": "4395626",
+  "team": "CHI",
+  "opp": "SA",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 5.5,
+  "line_source": "DraftKings",
+  "price": -141,
+  "projection": 7.2,
+  "prob": 0.646,
+  "edge": 0.061,
+  "score": 5.38,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "16/26",
+  "vs_opp": "1/3",
+  "minutes": 21.3,
+  "status": "ACTIVE",
+  "season_avg": 7.4,
+  "l10_avg": 8.8,
+  "reasons": [
+   "Implied team total 106.5 (low vs slate avg 111.9)",
+   "Over hit 7/10 of last 10 at 5.5",
+   "Last game: 11 (over the line)",
+   "Last 3 vs SA: 4, 5, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 11.0,
+  "open_line": 6.5,
+  "open_price": 108,
+  "books": {
+   "DraftKings": [
+    5.5,
+    -141
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.033
+  }
+ },
+ {
+  "game_id": "401910140",
+  "game": "HOU @ MEM",
+  "player": "Tari Eason",
+  "player_id": "4433192",
+  "team": "HOU",
+  "opp": "MEM",
+  "stat": "PR",
+  "side": "OVER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 16.2,
+  "prob": 0.599,
+  "edge": 0.06,
+  "score": 5.06,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "20/27",
+  "vs_opp": "4/4",
+  "minutes": 24.3,
+  "status": "ACTIVE",
+  "season_avg": 16.5,
+  "l10_avg": 16.0,
+  "reasons": [
+   "Over hit 8/10 of last 10 at 13.5",
+   "Last game: 20 (over the line)",
+   "Last 4 vs MEM: 28, 23, 24, 21"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 20.0,
+  "open_line": 14.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.424
+  }
+ },
+ {
+  "game_id": "401910134",
+  "game": "LAC @ MIA",
+  "player": "Darius Garland",
+  "player_id": "4396907",
+  "team": "LAC",
+  "opp": "MIA",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 28.5,
+  "line_source": "DraftKings",
+  "price": -110,
+  "projection": 26.4,
+  "prob": 0.575,
+  "edge": 0.051,
+  "score": 4.84,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "5/10",
+  "hit_season": "11/25",
+  "vs_opp": "1/2",
+  "minutes": 28.9,
+  "status": "ACTIVE",
+  "season_avg": 28.4,
+  "l10_avg": 27.0,
+  "reasons": [
+   "Under hit 5/10 of last 10 at 28.5",
+   "Last game: 17 (under the line)",
+   "Last 2 vs MIA: 34, 18"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 17.0,
+  "open_line": 27.5,
+  "open_price": -112,
+  "books": {
+   "DraftKings": [
+    28.5,
+    -110
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.26
+  }
+ },
+ {
   "game_id": "401910133",
   "game": "OKC @ CHA",
   "player": "Dennis Schroder",
@@ -44,7 +463,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.967
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910137",
@@ -90,7 +510,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.255
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910139",
@@ -138,54 +559,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.258
-  }
- },
- {
-  "game_id": "401910134",
-  "game": "LAC @ MIA",
-  "player": "Ryan Conwell",
-  "player_id": "5107157",
-  "team": "MIA",
-  "opp": "LAC",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 17.5,
-  "line_source": "DraftKings",
-  "price": -113,
-  "projection": 12.9,
-  "prob": 0.655,
-  "edge": 0.124,
-  "score": 11.84,
-  "grade": "A",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "19/24",
-  "vs_opp": "1/1",
-  "minutes": 22.2,
-  "status": "ACTIVE",
-  "season_avg": 12.0,
-  "l10_avg": 13.9,
-  "reasons": [
-   "Implied team total 120.0 (high vs slate avg 111.4)",
-   "Under hit 7/10 of last 10 at 17.5",
-   "Last game: 15 (under the line)",
-   "Last 1 vs LAC: 4"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 15.0,
-  "open_line": 12.5,
-  "open_price": -116,
-  "books": {
-   "DraftKings": [
-    17.5,
-    -113
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.504
-  }
+  "locked": true
  },
  {
   "game_id": "401910137",
@@ -232,7 +607,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.489
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910138",
@@ -277,7 +653,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.91
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910136",
@@ -324,53 +701,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.584
-  }
- },
- {
-  "game_id": "401910134",
-  "game": "LAC @ MIA",
-  "player": "Max Strus",
-  "player_id": "4065778",
-  "team": "LAC",
-  "opp": "MIA",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 17.5,
-  "line_source": "DraftKings",
-  "price": -120,
-  "projection": 13.5,
-  "prob": 0.654,
-  "edge": 0.108,
-  "score": 10.79,
-  "grade": "A",
-  "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "11/19",
-  "vs_opp": "0/2",
-  "minutes": 22.8,
-  "status": "ACTIVE",
-  "season_avg": 15.3,
-  "l10_avg": 12.4,
-  "reasons": [
-   "Under hit 7/10 of last 10 at 17.5",
-   "Last game: 6 (under the line)",
-   "Last 2 vs MIA: 19, 38"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 6.0,
-  "open_line": 17.5,
-  "open_price": -127,
-  "books": {
-   "DraftKings": [
-    17.5,
-    -120
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.022
-  }
+  "locked": true
  },
  {
   "game_id": "401910139",
@@ -416,7 +748,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.078
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910139",
@@ -463,7 +796,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.646
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910136",
@@ -510,7 +844,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.956
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910133",
@@ -557,53 +892,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.644
-  }
- },
- {
-  "game_id": "401910140",
-  "game": "HOU @ MEM",
-  "player": "Marcus Smart",
-  "player_id": "2990992",
-  "team": "HOU",
-  "opp": "MEM",
-  "stat": "RA",
-  "side": "OVER",
-  "line": 4.5,
-  "line_source": "DraftKings",
-  "price": -112,
-  "projection": 5.8,
-  "prob": 0.615,
-  "edge": 0.087,
-  "score": 8.14,
-  "grade": "B",
-  "hit_l5": "5/5",
-  "hit_l10": "10/10",
-  "hit_season": "14/21",
-  "vs_opp": "3/3",
-  "minutes": 22.9,
-  "status": "ACTIVE",
-  "season_avg": 5.8,
-  "l10_avg": 6.6,
-  "reasons": [
-   "Over hit 10/10 of last 10 at 4.5",
-   "Last game: 6 (over the line)",
-   "Last 3 vs MEM: 5, 15, 7"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 6.0,
-  "open_line": 4.5,
-  "open_price": -127,
-  "books": {
-   "DraftKings": [
-    4.5,
-    -112
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 2.536
-  }
+  "locked": true
  },
  {
   "game_id": "401910137",
@@ -650,7 +940,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.045
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910139",
@@ -695,7 +986,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.442
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910133",
@@ -741,7 +1033,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.729
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910137",
@@ -787,7 +1080,8 @@
   "dist": {
    "k": "normal",
    "sd": 2.006
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910137",
@@ -834,146 +1128,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.061
-  }
- },
- {
-  "game_id": "401910134",
-  "game": "LAC @ MIA",
-  "player": "Kobe Sanders",
-  "player_id": "4702352",
-  "team": "LAC",
-  "opp": "MIA",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 14.5,
-  "line_source": "DraftKings",
-  "price": -117,
-  "projection": 9.7,
-  "prob": 0.656,
-  "edge": 0.117,
-  "score": 6.43,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "10/10",
-  "hit_season": "20/24",
-  "vs_opp": "1/2",
-  "minutes": 17.4,
-  "status": "ACTIVE",
-  "season_avg": 10.7,
-  "l10_avg": 6.9,
-  "reasons": [
-   "Under hit 10/10 of last 10 at 14.5",
-   "Last game: 14 (under the line)",
-   "Last 2 vs MIA: 7, 16"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 14.0,
-  "open_line": 15.5,
-  "open_price": -126,
-  "books": {
-   "DraftKings": [
-    14.5,
-    -117
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.877
-  }
- },
- {
-  "game_id": "401910134",
-  "game": "LAC @ MIA",
-  "player": "Darius Garland",
-  "player_id": "4396907",
-  "team": "LAC",
-  "opp": "MIA",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 22.5,
-  "line_source": "DraftKings",
-  "price": -125,
-  "projection": 19.8,
-  "prob": 0.614,
-  "edge": 0.058,
-  "score": 5.54,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "6/10",
-  "hit_season": "12/25",
-  "vs_opp": "1/2",
-  "minutes": 28.9,
-  "status": "ACTIVE",
-  "season_avg": 21.6,
-  "l10_avg": 19.9,
-  "reasons": [
-   "Under hit 6/10 of last 10 at 22.5",
-   "Last game: 11 (under the line)",
-   "Last 2 vs MIA: 27, 16"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 11.0,
-  "open_line": 21.5,
-  "open_price": -117,
-  "books": {
-   "DraftKings": [
-    22.5,
-    -125
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 5.867
-  }
- },
- {
-  "game_id": "401910134",
-  "game": "LAC @ MIA",
-  "player": "Klay Thompson",
-  "player_id": "6475",
-  "team": "MIA",
-  "opp": "LAC",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 19.5,
-  "line_source": "DraftKings",
-  "price": -112,
-  "projection": 16.8,
-  "prob": 0.584,
-  "edge": 0.055,
-  "score": 5.3,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "5/10",
-  "hit_season": "15/25",
-  "vs_opp": "3/5",
-  "minutes": 24.2,
-  "status": "ACTIVE",
-  "season_avg": 17.5,
-  "l10_avg": 18.1,
-  "reasons": [
-   "Implied team total 120.0 (high vs slate avg 111.4)",
-   "Under hit 5/10 of last 10 at 19.5",
-   "Last game: 15 (under the line)",
-   "Last 5 vs LAC: 38, 16, 14, 27, 17"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 15.0,
-  "open_line": 17.5,
-  "open_price": -105,
-  "books": {
-   "DraftKings": [
-    19.5,
-    -112
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.429
-  }
+  "locked": true
  },
  {
   "game_id": "401910138",
@@ -1019,7 +1175,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.413
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910136",
@@ -1067,100 +1224,7 @@
   "dist": {
    "k": "normal",
    "sd": 4.31
-  }
- },
- {
-  "game_id": "401910144",
-  "game": "CHI @ SA",
-  "player": "Tobias Harris",
-  "player_id": "6440",
-  "team": "SA",
-  "opp": "CHI",
-  "stat": "PA",
-  "side": "OVER",
-  "line": 11.5,
-  "line_source": "DraftKings",
-  "price": -112,
-  "projection": 14.4,
-  "prob": 0.606,
-  "edge": 0.077,
-  "score": 6.56,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "7/10",
-  "hit_season": "1/2",
-  "vs_opp": "2/2",
-  "minutes": 26.2,
-  "status": "ACTIVE",
-  "season_avg": 15.4,
-  "l10_avg": 16.8,
-  "reasons": [
-   "Implied team total 118.0 (high vs slate avg 111.4)",
-   "Over hit 7/10 of last 10 at 11.5",
-   "Last game: 13 (over the line)",
-   "Last 2 vs CHI: 19, 14"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 13.0,
-  "open_line": 11.5,
-  "open_price": -117,
-  "books": {
-   "DraftKings": [
-    11.5,
-    -112
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.188
-  }
- },
- {
-  "game_id": "401910144",
-  "game": "CHI @ SA",
-  "player": "Dylan Harper",
-  "player_id": "5037871",
-  "team": "SA",
-  "opp": "CHI",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 28.5,
-  "line_source": "DraftKings",
-  "price": -108,
-  "projection": 25.4,
-  "prob": 0.591,
-  "edge": 0.071,
-  "score": 6.03,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "6/10",
-  "hit_season": "13/22",
-  "vs_opp": "1/2",
-  "minutes": 28.2,
-  "status": "ACTIVE",
-  "season_avg": 25.3,
-  "l10_avg": 27.2,
-  "reasons": [
-   "Implied team total 118.0 (high vs slate avg 111.4)",
-   "Under hit 6/10 of last 10 at 28.5",
-   "Last game: 28 (under the line)",
-   "Last 2 vs CHI: 34, 22"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 28.0,
-  "open_line": 30.5,
-  "open_price": -119,
-  "books": {
-   "DraftKings": [
-    28.5,
-    -108
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.535
-  }
+  "locked": true
  }
 ]
