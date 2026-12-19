@@ -2,6 +2,136 @@
  {
   "legs": [
    {
+    "game_id": "401910148",
+    "game": "LAL @ DEN",
+    "player": "Walker Kessler",
+    "player_id": "4433136",
+    "team": "LAL",
+    "opp": "DEN",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -108,
+    "prob": 0.637,
+    "edge": 0.117,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -108
+     ]
+    },
+    "projection": 20.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.654
+    }
+   }
+  ],
+  "hit": 0.637,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.227,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-19T18:55:09.033526-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910146",
+    "game": "ORL @ ATL",
+    "player": "Anthony Black",
+    "player_id": "4712849",
+    "team": "ORL",
+    "opp": "ATL",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 13.5,
+    "price": -104,
+    "prob": 0.591,
+    "edge": 0.081,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      13.5,
+      -104
+     ]
+    },
+    "projection": 11.0,
+    "dist": {
+     "k": "normal",
+     "sd": 5.925
+    }
+   }
+  ],
+  "hit": 0.591,
+  "payout": 1.96,
+  "odds": -104,
+  "ev": 0.159,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-19T18:55:09.033526-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910147",
+    "game": "CHI @ DAL",
+    "player": "Nic Claxton",
+    "player_id": "4278067",
+    "team": "CHI",
+    "opp": "DAL",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -118,
+    "prob": 0.71,
+    "edge": 0.169,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -118
+     ]
+    },
+    "projection": 12.7,
+    "dist": {
+     "k": "normal",
+     "sd": 4.66
+    }
+   },
+   {
+    "game_id": "401910148",
+    "game": "LAL @ DEN",
+    "player": "Collin Sexton",
+    "player_id": "4277811",
+    "team": "LAL",
+    "opp": "DEN",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -127,
+    "prob": 0.714,
+    "edge": 0.154,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -127
+     ]
+    },
+    "projection": 11.5,
+    "dist": {
+     "k": "normal",
+     "sd": 5.997
+    }
+   },
+   {
     "game_id": "401910146",
     "game": "ORL @ ATL",
     "player": "Desmond Bane",
@@ -11,68 +141,30 @@
     "stat": "PRA",
     "side": "UNDER",
     "line": 27.5,
-    "price": -113,
-    "prob": 0.672,
-    "edge": 0.142,
+    "price": -119,
+    "prob": 0.673,
+    "edge": 0.13,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
       27.5,
-      -113
+      -119
      ]
     },
-    "projection": 23.1,
+    "projection": 23.2,
     "dist": {
      "k": "normal",
-     "sd": 5.517
+     "sd": 5.53
     }
    }
   ],
-  "hit": 0.672,
-  "payout": 1.88,
-  "odds": -113,
-  "ev": 0.267,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-19T14:57:56.199780-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910146",
-    "game": "ORL @ ATL",
-    "player": "Luguentz Dort",
-    "player_id": "4397020",
-    "team": "ATL",
-    "opp": "ORL",
-    "stat": "PTS",
-    "side": "UNDER",
-    "line": 12.5,
-    "price": -112,
-    "prob": 0.647,
-    "edge": 0.118,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      12.5,
-      -112
-     ]
-    },
-    "projection": 8.9,
-    "dist": {
-     "k": "normal",
-     "sd": 5.506
-    }
-   }
-  ],
-  "hit": 0.647,
-  "payout": 1.89,
-  "odds": -112,
-  "ev": 0.225,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-19T14:57:56.199780-05:00"
+  "hit": 0.3412,
+  "payout": 6.08,
+  "odds": 508,
+  "ev": 1.073,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-19T18:55:09.033526-05:00"
  }
 ]

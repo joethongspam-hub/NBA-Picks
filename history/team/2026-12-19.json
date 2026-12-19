@@ -21,54 +21,32 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.72
+   "score": 3.72,
+   "locked": true
   },
   {
-   "game_id": "401910146",
-   "game": "ORL @ ATL",
+   "game_id": "401910147",
+   "game": "CHI @ DAL",
    "market": "Spread",
-   "pick": "ORL +4.5",
-   "side": "away",
-   "line": -4.5,
-   "price": -117,
-   "prob": 0.554,
-   "model_prob": 0.627,
-   "edge": 0.015,
-   "grade": "C",
-   "proj": "ATL 98.2 \u2013 ORL 97.7",
-   "mu_h": 98.2,
-   "mu_a": 97.74,
-   "home": "ATL",
-   "away": "ORL",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "ATL injuries (Johnson, Wiggins): -6.2 pts",
-    "ORL injuries (Wagner): -2.4 pts"
-   ],
-   "score": 1.5
-  },
-  {
-   "game_id": "401910148",
-   "game": "LAL @ DEN",
-   "market": "Spread",
-   "pick": "LAL +5.5",
+   "pick": "CHI +5.5",
    "side": "away",
    "line": -5.5,
-   "price": -106,
-   "prob": 0.565,
-   "model_prob": 0.703,
-   "edge": 0.051,
-   "grade": "A",
-   "proj": "DEN 115.5 \u2013 LAL 116.7",
-   "mu_h": 115.49,
-   "mu_a": 116.66,
-   "home": "DEN",
-   "away": "LAL",
+   "price": -107,
+   "prob": 0.555,
+   "model_prob": 0.668,
+   "edge": 0.038,
+   "grade": "B",
+   "proj": "DAL 108.4 \u2013 CHI 108.3",
+   "mu_h": 108.42,
+   "mu_a": 108.35,
+   "home": "DAL",
+   "away": "CHI",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "DEN injuries (Brazile): -1.7 pts"
+    "DAL injuries (Irving, Washington): -4.9 pts",
+    "CHI injuries (Essengue, Smith): -3.9 pts"
    ],
-   "score": 5.09
+   "score": 3.77
   }
  ]
 }

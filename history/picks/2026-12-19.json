@@ -8,25 +8,25 @@
   "opp": "DAL",
   "stat": "PR",
   "side": "UNDER",
-  "line": 18.5,
+  "line": 17.5,
   "line_source": "DraftKings",
-  "price": -121,
+  "price": -118,
   "projection": 12.7,
-  "prob": 0.741,
-  "edge": 0.194,
-  "score": 18.01,
+  "prob": 0.71,
+  "edge": 0.169,
+  "score": 15.71,
   "grade": "A",
   "hit_l5": "4/5",
   "hit_l10": "9/10",
-  "hit_season": "15/17",
+  "hit_season": "13/17",
   "vs_opp": "0/3",
-  "minutes": 21.4,
+  "minutes": 24.4,
   "status": "ACTIVE",
   "season_avg": 14.8,
   "l10_avg": 11.6,
   "reasons": [
    "Back-to-back",
-   "Under hit 9/10 of last 10 at 18.5",
+   "Under hit 9/10 of last 10 at 17.5",
    "Last game: 12 (under the line)",
    "Last 3 vs DAL: 20, 19, 24"
   ],
@@ -37,13 +37,60 @@
   "open_price": -121,
   "books": {
    "DraftKings": [
-    18.5,
-    -121
+    17.5,
+    -118
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 4.654
+   "sd": 4.66
+  }
+ },
+ {
+  "game_id": "401910148",
+  "game": "LAL @ DEN",
+  "player": "Collin Sexton",
+  "player_id": "4277811",
+  "team": "LAL",
+  "opp": "DEN",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -127,
+  "projection": 11.5,
+  "prob": 0.714,
+  "edge": 0.154,
+  "score": 13.12,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "21/26",
+  "vs_opp": "0/2",
+  "minutes": 17.6,
+  "status": "ACTIVE",
+  "season_avg": 14.0,
+  "l10_avg": 10.3,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 9/10 of last 10 at 17.5",
+   "Last game: 10 (under the line)",
+   "Last 2 vs DEN: 21, 19"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 17.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -127
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.997
   }
  },
  {
@@ -57,11 +104,11 @@
   "side": "UNDER",
   "line": 27.5,
   "line_source": "DraftKings",
-  "price": -113,
-  "projection": 23.1,
-  "prob": 0.672,
-  "edge": 0.142,
-  "score": 11.32,
+  "price": -119,
+  "projection": 23.2,
+  "prob": 0.673,
+  "edge": 0.13,
+  "score": 10.39,
   "grade": "A",
   "hit_l5": "3/5",
   "hit_l10": "7/10",
@@ -73,7 +120,7 @@
   "l10_avg": 25.4,
   "reasons": [
    "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Implied team total 106.0 (low vs slate avg 111.1)",
+   "Implied team total 107.5 (low vs slate avg 111.4)",
    "Back-to-back",
    "Under hit 7/10 of last 10 at 27.5",
    "Last game: 21 (under the line)",
@@ -87,12 +134,12 @@
   "books": {
    "DraftKings": [
     27.5,
-    -113
+    -119
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.517
+   "sd": 5.53
   }
  },
  {
@@ -102,138 +149,43 @@
   "player_id": "4397020",
   "team": "ATL",
   "opp": "ORL",
-  "stat": "PTS",
+  "stat": "PR",
   "side": "UNDER",
-  "line": 12.5,
+  "line": 16.5,
   "line_source": "DraftKings",
-  "price": -112,
-  "projection": 8.9,
-  "prob": 0.647,
-  "edge": 0.118,
-  "score": 9.64,
-  "grade": "B",
+  "price": -120,
+  "projection": 11.7,
+  "prob": 0.665,
+  "edge": 0.12,
+  "score": 9.76,
+  "grade": "A",
   "hit_l5": "4/5",
-  "hit_l10": "5/10",
-  "hit_season": "17/24",
+  "hit_l10": "6/10",
+  "hit_season": "19/24",
   "vs_opp": "2/3",
   "minutes": 28.0,
   "status": "ACTIVE",
-  "season_avg": 9.1,
-  "l10_avg": 10.7,
+  "season_avg": 12.3,
+  "l10_avg": 13.8,
   "reasons": [
-   "Under hit 5/10 of last 10 at 12.5",
-   "Last game: 11 (under the line)",
-   "Last 3 vs ORL: 8, 5, 18"
+   "Under hit 6/10 of last 10 at 16.5",
+   "Last game: 16 (under the line)",
+   "Last 3 vs ORL: 12, 7, 23"
   ],
   "actual": null,
   "result": null,
-  "last_game": 11.0,
-  "open_line": 11.5,
-  "open_price": 100,
+  "last_game": 16.0,
+  "open_line": 15.5,
+  "open_price": -109,
   "books": {
    "DraftKings": [
-    12.5,
-    -112
+    16.5,
+    -120
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.506
-  }
- },
- {
-  "game_id": "401910146",
-  "game": "ORL @ ATL",
-  "player": "Anthony Black",
-  "player_id": "4712849",
-  "team": "ORL",
-  "opp": "ATL",
-  "stat": "PTS",
-  "side": "UNDER",
-  "line": 14.5,
-  "line_source": "DraftKings",
-  "price": -118,
-  "projection": 10.9,
-  "prob": 0.64,
-  "edge": 0.099,
-  "score": 9.64,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "9/10",
-  "hit_season": "13/22",
-  "vs_opp": "2/2",
-  "minutes": 29.3,
-  "status": "ACTIVE",
-  "season_avg": 13.7,
-  "l10_avg": 10.2,
-  "reasons": [
-   "Implied team total 106.0 (low vs slate avg 111.1)",
-   "Back-to-back",
-   "Under hit 9/10 of last 10 at 14.5",
-   "Last game: 9 (under the line)",
-   "Last 2 vs ATL: 7, 8"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 9.0,
-  "open_line": 14.5,
-  "open_price": -105,
-  "books": {
-   "DraftKings": [
-    14.5,
-    -118
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 5.909
-  }
- },
- {
-  "game_id": "401910147",
-  "game": "CHI @ DAL",
-  "player": "Matas Buzelis",
-  "player_id": "4711294",
-  "team": "CHI",
-  "opp": "DAL",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 22.5,
-  "line_source": "DraftKings",
-  "price": -108,
-  "projection": 19.5,
-  "prob": 0.606,
-  "edge": 0.087,
-  "score": 8.13,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "6/10",
-  "hit_season": "16/27",
-  "vs_opp": "1/1",
-  "minutes": 26.4,
-  "status": "ACTIVE",
-  "season_avg": 20.9,
-  "l10_avg": 21.2,
-  "reasons": [
-   "Back-to-back",
-   "Under hit 6/10 of last 10 at 22.5",
-   "Last game: 14 (under the line)",
-   "Last 1 vs DAL: 21"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 14.0,
-  "open_line": 20.5,
-  "open_price": -122,
-  "books": {
-   "DraftKings": [
-    22.5,
-    -108
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.101
+   "sd": 6.479
   }
  },
  {
@@ -245,25 +197,26 @@
   "opp": "DEN",
   "stat": "PR",
   "side": "UNDER",
-  "line": 23.5,
+  "line": 24.5,
   "line_source": "DraftKings",
-  "price": -126,
-  "projection": 21.0,
-  "prob": 0.611,
-  "edge": 0.053,
-  "score": 5.32,
+  "price": -108,
+  "projection": 20.9,
+  "prob": 0.637,
+  "edge": 0.117,
+  "score": 9.38,
   "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "16/26",
+  "hit_l5": "5/5",
+  "hit_l10": "9/10",
+  "hit_season": "17/26",
   "vs_opp": "0/0",
-  "minutes": 29.6,
+  "minutes": 32.4,
   "status": "ACTIVE",
   "season_avg": 24.1,
   "l10_avg": 21.5,
   "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
    "Back-to-back",
-   "Under hit 8/10 of last 10 at 23.5",
+   "Under hit 9/10 of last 10 at 24.5",
    "Last game: 20 (under the line)"
   ],
   "actual": null,
@@ -273,13 +226,109 @@
   "open_price": -115,
   "books": {
    "DraftKings": [
-    23.5,
-    -126
+    24.5,
+    -108
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 5.667
+   "sd": 5.654
+  }
+ },
+ {
+  "game_id": "401910148",
+  "game": "LAL @ DEN",
+  "player": "Quentin Grimes",
+  "player_id": "4397014",
+  "team": "LAL",
+  "opp": "DEN",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 25.5,
+  "line_source": "DraftKings",
+  "price": -120,
+  "projection": 17.5,
+  "prob": 0.668,
+  "edge": 0.123,
+  "score": 8.93,
+  "grade": "A",
+  "hit_l5": "3/5",
+  "hit_l10": "8/10",
+  "hit_season": "19/25",
+  "vs_opp": "2/2",
+  "minutes": 30.8,
+  "status": "ACTIVE",
+  "season_avg": 18.7,
+  "l10_avg": 18.0,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 25.5",
+   "Last game: 14 (under the line)",
+   "Last 2 vs DEN: 15, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 24.5,
+  "open_price": -107,
+  "books": {
+   "DraftKings": [
+    25.5,
+    -120
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 10.712
+  }
+ },
+ {
+  "game_id": "401910146",
+  "game": "ORL @ ATL",
+  "player": "Anthony Black",
+  "player_id": "4712849",
+  "team": "ORL",
+  "opp": "ATL",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -104,
+  "projection": 11.0,
+  "prob": 0.591,
+  "edge": 0.081,
+  "score": 7.85,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "12/22",
+  "vs_opp": "2/2",
+  "minutes": 29.3,
+  "status": "ACTIVE",
+  "season_avg": 13.7,
+  "l10_avg": 10.2,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 111.4)",
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 13.5",
+   "Last game: 9 (under the line)",
+   "Last 2 vs ATL: 7, 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 14.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -104
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.925
   }
  },
  {
@@ -329,7 +378,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.012
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910145",
@@ -378,53 +428,7 @@
   "dist": {
    "k": "normal",
    "sd": 10.146
-  }
- },
- {
-  "game_id": "401910147",
-  "game": "CHI @ DAL",
-  "player": "Josh Giddey",
-  "player_id": "4871145",
-  "team": "CHI",
-  "opp": "DAL",
-  "stat": "PTS",
-  "side": "UNDER",
-  "line": 13.5,
-  "line_source": "DraftKings",
-  "price": -123,
-  "projection": 11.3,
-  "prob": 0.604,
-  "edge": 0.052,
-  "score": 2.96,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "19/25",
-  "vs_opp": "0/0",
-  "minutes": 26.9,
-  "status": "QUESTIONABLE",
-  "season_avg": 12.5,
-  "l10_avg": 12.0,
-  "reasons": [
-   "Listed Day-To-Day: Shoulder Soreness - Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
-   "Back-to-back",
-   "Under hit 7/10 of last 10 at 13.5",
-   "Last game: 13 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 13.0,
-  "open_line": 12.5,
-  "open_price": -103,
-  "books": {
-   "DraftKings": [
-    13.5,
-    -123
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 5.316
-  }
+  "locked": true
  }
 ]
