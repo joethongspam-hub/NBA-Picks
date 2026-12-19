@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MIA injuries (Mitchell, Wiggins): -5.5 pts"
    ],
-   "score": 2.32
+   "score": 2.32,
+   "locked": true
   },
   {
    "game_id": "401910140",
@@ -46,7 +47,8 @@
     "MEM injuries (Jerome): -1.0 pts",
     "HOU injuries (Adams): -0.9 pts"
    ],
-   "score": 3.31
+   "score": 3.31,
+   "locked": true
   },
   {
    "game_id": "401910140",
@@ -70,7 +72,8 @@
     "MEM injuries (Jerome): -1.0 pts",
     "HOU injuries (Adams): -0.9 pts"
    ],
-   "score": 4.77
+   "score": 4.77,
+   "locked": true
   },
   {
    "game_id": "401910142",
@@ -93,7 +96,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MIN injuries (Beringer, Jr.): -2.0 pts"
    ],
-   "score": 4.82
+   "score": 4.82,
+   "locked": true
   },
   {
    "game_id": "401910142",
@@ -116,7 +120,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "MIN injuries (Beringer, Jr.): -2.0 pts"
    ],
-   "score": 5.1
+   "score": 5.1,
+   "locked": true
   },
   {
    "game_id": "401910143",
@@ -140,7 +145,8 @@
     "NO injuries (McGowens): -1.6 pts",
     "SAC injuries (Murray): -2.2 pts"
    ],
-   "score": 1.76
+   "score": 1.76,
+   "locked": true
   }
  ]
 }
