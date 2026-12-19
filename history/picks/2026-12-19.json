@@ -1,0 +1,430 @@
+[
+ {
+  "game_id": "401910147",
+  "game": "CHI @ DAL",
+  "player": "Nic Claxton",
+  "player_id": "4278067",
+  "team": "CHI",
+  "opp": "DAL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 18.5,
+  "line_source": "DraftKings",
+  "price": -121,
+  "projection": 12.7,
+  "prob": 0.741,
+  "edge": 0.194,
+  "score": 18.01,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "15/17",
+  "vs_opp": "0/3",
+  "minutes": 21.4,
+  "status": "ACTIVE",
+  "season_avg": 14.8,
+  "l10_avg": 11.6,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 9/10 of last 10 at 18.5",
+   "Last game: 12 (under the line)",
+   "Last 3 vs DAL: 20, 19, 24"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 12.0,
+  "open_line": 12.5,
+  "open_price": -121,
+  "books": {
+   "DraftKings": [
+    18.5,
+    -121
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.654
+  }
+ },
+ {
+  "game_id": "401910146",
+  "game": "ORL @ ATL",
+  "player": "Desmond Bane",
+  "player_id": "4066320",
+  "team": "ORL",
+  "opp": "ATL",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 27.5,
+  "line_source": "DraftKings",
+  "price": -113,
+  "projection": 23.1,
+  "prob": 0.672,
+  "edge": 0.142,
+  "score": 11.32,
+  "grade": "A",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "17/25",
+  "vs_opp": "5/5",
+  "minutes": 32.4,
+  "status": "ACTIVE",
+  "season_avg": 26.1,
+  "l10_avg": 25.4,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 106.0 (low vs slate avg 111.1)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 27.5",
+   "Last game: 21 (under the line)",
+   "Last 5 vs ATL: 25, 18, 24, 14, 27"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 21.0,
+  "open_line": 27.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    27.5,
+    -113
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.517
+  }
+ },
+ {
+  "game_id": "401910146",
+  "game": "ORL @ ATL",
+  "player": "Luguentz Dort",
+  "player_id": "4397020",
+  "team": "ATL",
+  "opp": "ORL",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 12.5,
+  "line_source": "DraftKings",
+  "price": -112,
+  "projection": 8.9,
+  "prob": 0.647,
+  "edge": 0.118,
+  "score": 9.64,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "5/10",
+  "hit_season": "17/24",
+  "vs_opp": "2/3",
+  "minutes": 28.0,
+  "status": "ACTIVE",
+  "season_avg": 9.1,
+  "l10_avg": 10.7,
+  "reasons": [
+   "Under hit 5/10 of last 10 at 12.5",
+   "Last game: 11 (under the line)",
+   "Last 3 vs ORL: 8, 5, 18"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 11.0,
+  "open_line": 11.5,
+  "open_price": 100,
+  "books": {
+   "DraftKings": [
+    12.5,
+    -112
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.506
+  }
+ },
+ {
+  "game_id": "401910146",
+  "game": "ORL @ ATL",
+  "player": "Anthony Black",
+  "player_id": "4712849",
+  "team": "ORL",
+  "opp": "ATL",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -118,
+  "projection": 10.9,
+  "prob": 0.64,
+  "edge": 0.099,
+  "score": 9.64,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "13/22",
+  "vs_opp": "2/2",
+  "minutes": 29.3,
+  "status": "ACTIVE",
+  "season_avg": 13.7,
+  "l10_avg": 10.2,
+  "reasons": [
+   "Implied team total 106.0 (low vs slate avg 111.1)",
+   "Back-to-back",
+   "Under hit 9/10 of last 10 at 14.5",
+   "Last game: 9 (under the line)",
+   "Last 2 vs ATL: 7, 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 14.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -118
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.909
+  }
+ },
+ {
+  "game_id": "401910147",
+  "game": "CHI @ DAL",
+  "player": "Matas Buzelis",
+  "player_id": "4711294",
+  "team": "CHI",
+  "opp": "DAL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 22.5,
+  "line_source": "DraftKings",
+  "price": -108,
+  "projection": 19.5,
+  "prob": 0.606,
+  "edge": 0.087,
+  "score": 8.13,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "16/27",
+  "vs_opp": "1/1",
+  "minutes": 26.4,
+  "status": "ACTIVE",
+  "season_avg": 20.9,
+  "l10_avg": 21.2,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 22.5",
+   "Last game: 14 (under the line)",
+   "Last 1 vs DAL: 21"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 20.5,
+  "open_price": -122,
+  "books": {
+   "DraftKings": [
+    22.5,
+    -108
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.101
+  }
+ },
+ {
+  "game_id": "401910148",
+  "game": "LAL @ DEN",
+  "player": "Walker Kessler",
+  "player_id": "4433136",
+  "team": "LAL",
+  "opp": "DEN",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 23.5,
+  "line_source": "DraftKings",
+  "price": -126,
+  "projection": 21.0,
+  "prob": 0.611,
+  "edge": 0.053,
+  "score": 5.32,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "16/26",
+  "vs_opp": "0/0",
+  "minutes": 29.6,
+  "status": "ACTIVE",
+  "season_avg": 24.1,
+  "l10_avg": 21.5,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 23.5",
+   "Last game: 20 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 20.0,
+  "open_line": 22.5,
+  "open_price": -115,
+  "books": {
+   "DraftKings": [
+    23.5,
+    -126
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.667
+  }
+ },
+ {
+  "game_id": "401910145",
+  "game": "POR @ CHA",
+  "player": "Ryan Kalkbrenner",
+  "player_id": "4576060",
+  "team": "CHA",
+  "opp": "POR",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": 107,
+  "projection": 5.4,
+  "prob": 0.55,
+  "edge": 0.067,
+  "score": 5.3,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "5/10",
+  "hit_season": "14/25",
+  "vs_opp": "1/2",
+  "minutes": 17.3,
+  "status": "ACTIVE",
+  "season_avg": 5.6,
+  "l10_avg": 5.0,
+  "reasons": [
+   "POR allows points to Cs (+6% vs expected)",
+   "Implied team total 105.0 (low vs slate avg 111.1)",
+   "Back-to-back",
+   "Over hit 5/10 of last 10 at 4.5",
+   "Last game: 16 (over the line)",
+   "Last 2 vs POR: 13, 2"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 5.5,
+  "open_price": -128,
+  "books": {
+   "DraftKings": [
+    4.5,
+    107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.012
+  }
+ },
+ {
+  "game_id": "401910145",
+  "game": "POR @ CHA",
+  "player": "Brandon Miller",
+  "player_id": "4433287",
+  "team": "CHA",
+  "opp": "POR",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 26.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 23.2,
+  "prob": 0.569,
+  "edge": 0.052,
+  "score": 3.01,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "11/24",
+  "vs_opp": "0/2",
+  "minutes": 26.9,
+  "status": "QUESTIONABLE",
+  "season_avg": 27.3,
+  "l10_avg": 26.5,
+  "reasons": [
+   "Implied team total 105.0 (low vs slate avg 111.1)",
+   "Listed Day-To-Day: Head  - Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
+   "Back-to-back",
+   "Under hit 5/10 of last 10 at 26.5",
+   "Last game: 16 (under the line)",
+   "Last 2 vs POR: 36, 36"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 27.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    26.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 10.146
+  }
+ },
+ {
+  "game_id": "401910147",
+  "game": "CHI @ DAL",
+  "player": "Josh Giddey",
+  "player_id": "4871145",
+  "team": "CHI",
+  "opp": "DAL",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -123,
+  "projection": 11.3,
+  "prob": 0.604,
+  "edge": 0.052,
+  "score": 2.96,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "19/25",
+  "vs_opp": "0/0",
+  "minutes": 26.9,
+  "status": "QUESTIONABLE",
+  "season_avg": 12.5,
+  "l10_avg": 12.0,
+  "reasons": [
+   "Listed Day-To-Day: Shoulder Soreness - Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 13.5",
+   "Last game: 13 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 13.0,
+  "open_line": 12.5,
+  "open_price": -103,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -123
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.316
+  }
+ }
+]

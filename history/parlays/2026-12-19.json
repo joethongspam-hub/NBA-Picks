@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910146",
+    "game": "ORL @ ATL",
+    "player": "Desmond Bane",
+    "player_id": "4066320",
+    "team": "ORL",
+    "opp": "ATL",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -113,
+    "prob": 0.672,
+    "edge": 0.142,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -113
+     ]
+    },
+    "projection": 23.1,
+    "dist": {
+     "k": "normal",
+     "sd": 5.517
+    }
+   }
+  ],
+  "hit": 0.672,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.267,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-19T14:57:56.199780-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910146",
+    "game": "ORL @ ATL",
+    "player": "Luguentz Dort",
+    "player_id": "4397020",
+    "team": "ATL",
+    "opp": "ORL",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 12.5,
+    "price": -112,
+    "prob": 0.647,
+    "edge": 0.118,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      12.5,
+      -112
+     ]
+    },
+    "projection": 8.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.506
+    }
+   }
+  ],
+  "hit": 0.647,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.225,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-19T14:57:56.199780-05:00"
+ }
+]
