@@ -5514,6 +5514,34 @@
    "date": "2026-12-19",
    "final": "CHA 108 \u2013 POR 119",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910147",
+   "game": "CHI @ DAL",
+   "market": "Spread",
+   "pick": "CHI +5.5",
+   "side": "away",
+   "line": -5.5,
+   "price": -107,
+   "prob": 0.555,
+   "model_prob": 0.668,
+   "edge": 0.038,
+   "grade": "B",
+   "proj": "DAL 108.4 \u2013 CHI 108.3",
+   "mu_h": 108.42,
+   "mu_a": 108.35,
+   "home": "DAL",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DAL injuries (Irving, Washington): -4.9 pts",
+    "CHI injuries (Essengue, Smith): -3.9 pts"
+   ],
+   "score": 3.77,
+   "locked": true,
+   "date": "2026-12-19",
+   "final": "DAL 128 \u2013 CHI 107",
+   "result": "LOSS"
   }
  ]
 }
