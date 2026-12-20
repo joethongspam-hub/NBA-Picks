@@ -1,0 +1,399 @@
+{
+ "made": "2026-12-20T14:33:49.369631-05:00",
+ "picks": [
+  {
+   "game_id": "401873136",
+   "game": "DAL @ LAR",
+   "player": "Tyler Higbee",
+   "player_id": "2573401",
+   "team": "LAR",
+   "opp": "DAL",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 3.5,
+   "line_source": "6 books",
+   "price": -115,
+   "projection": 2.5,
+   "prob": 0.657,
+   "edge": 0.122,
+   "score": 12.19,
+   "grade": "A",
+   "hit_l5": "5/5",
+   "hit_l10": "7/10",
+   "hit_season": "9/13",
+   "vs_opp": "0/0",
+   "minutes": 3.9,
+   "status": "ACTIVE",
+   "season_avg": 2.7,
+   "l10_avg": 2.2,
+   "reasons": [
+    "Under hit 5/5 last 5, 7/10 last 10 at 3.5",
+    "Last game: 3 (under the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 3.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     3.5,
+     -117
+    ],
+    "FanDuel": [
+     3.5,
+     -125
+    ],
+    "BetOnline.ag": [
+     3.5,
+     -120
+    ],
+    "BetMGM": [
+     3.5,
+     -115
+    ],
+    "Bovada": [
+     3.5,
+     -120
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 2.65
+   }
+  },
+  {
+   "game_id": "401873136",
+   "game": "DAL @ LAR",
+   "player": "Blake Corum",
+   "player_id": "4429096",
+   "team": "LAR",
+   "opp": "DAL",
+   "stat": "RUSH_YDS",
+   "side": "UNDER",
+   "line": 93.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 76.4,
+   "prob": 0.625,
+   "edge": 0.094,
+   "score": 9.45,
+   "grade": "A",
+   "hit_l5": "2/5",
+   "hit_l10": "7/10",
+   "hit_season": "10/13",
+   "vs_opp": "0/0",
+   "minutes": 14.1,
+   "status": "ACTIVE",
+   "season_avg": 64.9,
+   "l10_avg": 121.0,
+   "reasons": [
+    "DAL allows rushing yards to RBs (+11%)",
+    "Implied team total 27.5 (high vs avg 22.7)",
+    "Under hit 2/5 last 5, 7/10 last 10 at 93.5",
+    "Last game: 93 (under the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 93.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     94.5,
+     -111
+    ],
+    "FanDuel": [
+     93.5,
+     -113
+    ],
+    "BetOnline.ag": [
+     93.5,
+     -114
+    ],
+    "BetRivers": [
+     92.5,
+     -124
+    ],
+    "BetMGM": [
+     97.5,
+     -115
+    ],
+    "Bovada": [
+     95.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.595
+   }
+  },
+  {
+   "game_id": "401873138",
+   "game": "DET @ MIN",
+   "player": "Justin Jefferson",
+   "player_id": "4262921",
+   "team": "MIN",
+   "opp": "DET",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 7.5,
+   "line_source": "6 books",
+   "price": -112,
+   "projection": 6.3,
+   "prob": 0.613,
+   "edge": 0.084,
+   "score": 8.43,
+   "grade": "A",
+   "hit_l5": "2/5",
+   "hit_l10": "7/10",
+   "hit_season": "8/12",
+   "vs_opp": "3/3",
+   "minutes": 9.5,
+   "status": "ACTIVE",
+   "season_avg": 5.9,
+   "l10_avg": 8.8,
+   "reasons": [
+    "DET allows receptions to WRs (+8%)",
+    "Under hit 2/5 last 5, 7/10 last 10 at 7.5",
+    "Last game: 7 (under the line)",
+    "Last 3 vs DET: 5, 4, 6"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 7.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     7.5,
+     -112
+    ],
+    "FanDuel": [
+     7.5,
+     -114
+    ],
+    "BetOnline.ag": [
+     7.5,
+     -114
+    ],
+    "BetMGM": [
+     7.5,
+     -120
+    ],
+    "Bovada": [
+     7.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 10.159
+   }
+  },
+  {
+   "game_id": "401873137",
+   "game": "DEN @ LV",
+   "player": "Michael Mayer",
+   "player_id": "4429086",
+   "team": "LV",
+   "opp": "DEN",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 2.5,
+   "line_source": "6 books",
+   "price": -114,
+   "projection": 3.6,
+   "prob": 0.605,
+   "edge": 0.072,
+   "score": 7.18,
+   "grade": "B",
+   "hit_l5": "3/5",
+   "hit_l10": "7/10",
+   "hit_season": "10/13",
+   "vs_opp": "1/2",
+   "minutes": 4.8,
+   "status": "ACTIVE",
+   "season_avg": 3.6,
+   "l10_avg": 2.8,
+   "reasons": [
+    "Underdog by 6.5: expect more passing",
+    "Over hit 3/5 last 5, 7/10 last 10 at 2.5",
+    "Last game: 3 (over the line)",
+    "Last 2 vs DEN: 1, 3"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 3.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     2.5,
+     -114
+    ],
+    "FanDuel": [
+     2.5,
+     -128
+    ],
+    "BetOnline.ag": [
+     2.5,
+     -123
+    ],
+    "BetRivers": [
+     2.5,
+     -130
+    ],
+    "BetMGM": [
+     2.5,
+     -140
+    ],
+    "Bovada": [
+     2.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 4.39
+   }
+  },
+  {
+   "game_id": "401873138",
+   "game": "DET @ MIN",
+   "player": "Jahmyr Gibbs",
+   "player_id": "4429795",
+   "team": "DET",
+   "opp": "MIN",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 3.5,
+   "line_source": "6 books",
+   "price": -120,
+   "projection": 4.7,
+   "prob": 0.616,
+   "edge": 0.071,
+   "score": 7.1,
+   "grade": "B",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "10/12",
+   "vs_opp": "0/3",
+   "minutes": 26.4,
+   "status": "ACTIVE",
+   "season_avg": 4.6,
+   "l10_avg": 5.2,
+   "reasons": [
+    "Carter, Pacheco, Vaki out: +2.8 carries",
+    "Over hit 4/5 last 5, 8/10 last 10 at 3.5",
+    "Last game: 5 (over the line)",
+    "Last 3 vs MIN: 2, 2, 3"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 5.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     3.5,
+     -133
+    ],
+    "FanDuel": [
+     3.5,
+     -120
+    ],
+    "BetOnline.ag": [
+     3.5,
+     -135
+    ],
+    "BetRivers": [
+     3.5,
+     -121
+    ],
+    "BetMGM": [
+     3.5,
+     -135
+    ],
+    "Bovada": [
+     3.5,
+     -135
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 5.248
+   }
+  },
+  {
+   "game_id": "401873137",
+   "game": "DEN @ LV",
+   "player": "Tre Tucker",
+   "player_id": "4428718",
+   "team": "LV",
+   "opp": "DEN",
+   "stat": "REC_YDS",
+   "side": "OVER",
+   "line": 28.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 43.6,
+   "prob": 0.576,
+   "edge": 0.046,
+   "score": 4.59,
+   "grade": "C",
+   "hit_l5": "3/5",
+   "hit_l10": "7/10",
+   "hit_season": "9/13",
+   "vs_opp": "1/3",
+   "minutes": 6.2,
+   "status": "ACTIVE",
+   "season_avg": 50.8,
+   "l10_avg": 42.5,
+   "reasons": [
+    "DEN limits receiving yards to WRs (-7%)",
+    "Implied team total 19.0 (low vs avg 22.7)",
+    "Underdog by 6.5: expect more passing",
+    "Over hit 3/5 last 5, 7/10 last 10 at 28.5",
+    "Last game: 87 (over the line)",
+    "Last 3 vs DEN: 50, 24, 28"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 87.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     29.5,
+     -110
+    ],
+    "FanDuel": [
+     28.5,
+     -113
+    ],
+    "BetOnline.ag": [
+     28.5,
+     -116
+    ],
+    "BetRivers": [
+     23.5,
+     -157
+    ],
+    "BetMGM": [
+     26.5,
+     -120
+    ],
+    "Bovada": [
+     29.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.702
+   }
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401873136",
+    "game": "DAL @ LAR",
+    "player": "Tyler Higbee",
+    "player_id": "2573401",
+    "team": "LAR",
+    "opp": "DAL",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 3.5,
+    "price": -115,
+    "prob": 0.657,
+    "edge": 0.122,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      3.5,
+      -117
+     ],
+     "FanDuel": [
+      3.5,
+      -125
+     ],
+     "BetOnline.ag": [
+      3.5,
+      -120
+     ],
+     "BetMGM": [
+      3.5,
+      -115
+     ],
+     "Bovada": [
+      3.5,
+      -120
+     ]
+    },
+    "projection": 2.5,
+    "dist": {
+     "k": "count",
+     "var": 2.65
+    }
+   }
+  ],
+  "hit": 0.657,
+  "payout": 1.87,
+  "odds": -115,
+  "ev": 0.228,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-20T14:33:49.369631-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401873136",
+    "game": "DAL @ LAR",
+    "player": "Tyler Higbee",
+    "player_id": "2573401",
+    "team": "LAR",
+    "opp": "DAL",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 3.5,
+    "price": -115,
+    "prob": 0.657,
+    "edge": 0.122,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      3.5,
+      -117
+     ],
+     "FanDuel": [
+      3.5,
+      -125
+     ],
+     "BetOnline.ag": [
+      3.5,
+      -120
+     ],
+     "BetMGM": [
+      3.5,
+      -115
+     ],
+     "Bovada": [
+      3.5,
+      -120
+     ]
+    },
+    "projection": 2.5,
+    "dist": {
+     "k": "count",
+     "var": 2.65
+    }
+   },
+   {
+    "game_id": "401873137",
+    "game": "DEN @ LV",
+    "player": "Michael Mayer",
+    "player_id": "4429086",
+    "team": "LV",
+    "opp": "DEN",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 2.5,
+    "price": -114,
+    "prob": 0.605,
+    "edge": 0.072,
+    "grade": "B",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      2.5,
+      -114
+     ],
+     "FanDuel": [
+      2.5,
+      -128
+     ],
+     "BetOnline.ag": [
+      2.5,
+      -123
+     ],
+     "BetRivers": [
+      2.5,
+      -130
+     ],
+     "BetMGM": [
+      2.5,
+      -140
+     ],
+     "Bovada": [
+      2.5,
+      -115
+     ]
+    },
+    "projection": 3.6,
+    "dist": {
+     "k": "count",
+     "var": 4.39
+    }
+   },
+   {
+    "game_id": "401873138",
+    "game": "DET @ MIN",
+    "player": "Jahmyr Gibbs",
+    "player_id": "4429795",
+    "team": "DET",
+    "opp": "MIN",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 3.5,
+    "price": -120,
+    "prob": 0.616,
+    "edge": 0.071,
+    "grade": "B",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      3.5,
+      -133
+     ],
+     "FanDuel": [
+      3.5,
+      -120
+     ],
+     "BetOnline.ag": [
+      3.5,
+      -135
+     ],
+     "BetRivers": [
+      3.5,
+      -121
+     ],
+     "BetMGM": [
+      3.5,
+      -135
+     ],
+     "Bovada": [
+      3.5,
+      -135
+     ]
+    },
+    "projection": 4.7,
+    "dist": {
+     "k": "count",
+     "var": 5.248
+    }
+   }
+  ],
+  "hit": 0.2449,
+  "payout": 6.43,
+  "odds": 543,
+  "ev": 0.575,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-20T14:33:49.369631-05:00"
+ }
+]
