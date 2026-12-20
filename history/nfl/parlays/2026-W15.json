@@ -12,8 +12,8 @@
     "side": "UNDER",
     "line": 3.5,
     "price": -115,
-    "prob": 0.657,
-    "edge": 0.122,
+    "prob": 0.66,
+    "edge": 0.125,
     "grade": "A",
     "line_source": "6 books",
     "books": {
@@ -41,17 +41,17 @@
     "projection": 2.5,
     "dist": {
      "k": "count",
-     "var": 2.65
+     "var": 2.622
     }
    }
   ],
-  "hit": 0.657,
+  "hit": 0.66,
   "payout": 1.87,
   "odds": -115,
-  "ev": 0.228,
+  "ev": 0.234,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-20T14:33:49.369631-05:00"
+  "made": "2026-12-20T15:35:30.011213-05:00"
  },
  {
   "legs": [
@@ -66,8 +66,8 @@
     "side": "UNDER",
     "line": 3.5,
     "price": -115,
-    "prob": 0.657,
-    "edge": 0.122,
+    "prob": 0.66,
+    "edge": 0.125,
     "grade": "A",
     "line_source": "6 books",
     "books": {
@@ -95,7 +95,7 @@
     "projection": 2.5,
     "dist": {
      "k": "count",
-     "var": 2.65
+     "var": 2.622
     }
    },
    {
@@ -109,9 +109,9 @@
     "side": "OVER",
     "line": 2.5,
     "price": -114,
-    "prob": 0.605,
-    "edge": 0.072,
-    "grade": "B",
+    "prob": 0.615,
+    "edge": 0.083,
+    "grade": "A",
     "line_source": "6 books",
     "books": {
      "DraftKings": [
@@ -139,10 +139,10 @@
       -115
      ]
     },
-    "projection": 3.6,
+    "projection": 3.7,
     "dist": {
      "k": "count",
-     "var": 4.39
+     "var": 4.739
     }
    },
    {
@@ -193,12 +193,12 @@
     }
    }
   ],
-  "hit": 0.2449,
+  "hit": 0.25,
   "payout": 6.43,
   "odds": 543,
-  "ev": 0.575,
+  "ev": 0.609,
   "type": "safe",
   "label": "Safest",
-  "made": "2026-12-20T14:33:49.369631-05:00"
+  "made": "2026-12-20T15:35:30.011213-05:00"
  }
 ]

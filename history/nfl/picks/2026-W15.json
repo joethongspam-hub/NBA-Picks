@@ -14,9 +14,9 @@
    "line_source": "6 books",
    "price": -115,
    "projection": 2.5,
-   "prob": 0.657,
-   "edge": 0.122,
-   "score": 12.19,
+   "prob": 0.66,
+   "edge": 0.125,
+   "score": 12.52,
    "grade": "A",
    "hit_l5": "5/5",
    "hit_l10": "7/10",
@@ -59,7 +59,7 @@
    },
    "dist": {
     "k": "count",
-    "var": 2.65
+    "var": 2.622
    }
   },
   {
@@ -74,22 +74,22 @@
    "line": 93.5,
    "line_source": "6 books",
    "price": -113,
-   "projection": 76.4,
-   "prob": 0.625,
-   "edge": 0.094,
-   "score": 9.45,
+   "projection": 77.7,
+   "prob": 0.619,
+   "edge": 0.088,
+   "score": 8.83,
    "grade": "A",
    "hit_l5": "2/5",
    "hit_l10": "7/10",
    "hit_season": "10/13",
    "vs_opp": "0/0",
-   "minutes": 14.1,
+   "minutes": 14.2,
    "status": "ACTIVE",
    "season_avg": 64.9,
    "l10_avg": 121.0,
    "reasons": [
     "DAL allows rushing yards to RBs (+11%)",
-    "Implied team total 27.5 (high vs avg 22.7)",
+    "Implied team total 28.0 (high vs avg 22.7)",
     "Under hit 2/5 last 5, 7/10 last 10 at 93.5",
     "Last game: 93 (under the line)"
    ],
@@ -204,16 +204,16 @@
    "line": 2.5,
    "line_source": "6 books",
    "price": -114,
-   "projection": 3.6,
-   "prob": 0.605,
-   "edge": 0.072,
-   "score": 7.18,
-   "grade": "B",
+   "projection": 3.7,
+   "prob": 0.615,
+   "edge": 0.083,
+   "score": 8.26,
+   "grade": "A",
    "hit_l5": "3/5",
    "hit_l10": "7/10",
    "hit_season": "10/13",
    "vs_opp": "1/2",
-   "minutes": 4.8,
+   "minutes": 5.0,
    "status": "ACTIVE",
    "season_avg": 3.6,
    "l10_avg": 2.8,
@@ -256,7 +256,7 @@
    },
    "dist": {
     "k": "count",
-    "var": 4.39
+    "var": 4.739
    }
   },
   {
@@ -338,16 +338,16 @@
    "line": 28.5,
    "line_source": "6 books",
    "price": -113,
-   "projection": 43.6,
-   "prob": 0.576,
-   "edge": 0.046,
-   "score": 4.59,
-   "grade": "C",
+   "projection": 45.2,
+   "prob": 0.587,
+   "edge": 0.056,
+   "score": 5.65,
+   "grade": "B",
    "hit_l5": "3/5",
    "hit_l10": "7/10",
    "hit_season": "9/13",
    "vs_opp": "1/3",
-   "minutes": 6.2,
+   "minutes": 6.4,
    "status": "ACTIVE",
    "season_avg": 50.8,
    "l10_avg": 42.5,
@@ -393,6 +393,73 @@
    "dist": {
     "k": "gamma",
     "cv": 0.702
+   }
+  },
+  {
+   "game_id": "401873137",
+   "game": "DEN @ LV",
+   "player": "Ashton Jeanty",
+   "player_id": "4890973",
+   "team": "LV",
+   "opp": "DEN",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 3.5,
+   "line_source": "6 books",
+   "price": -123,
+   "projection": 4.4,
+   "prob": 0.591,
+   "edge": 0.04,
+   "score": 3.98,
+   "grade": "C",
+   "hit_l5": "4/5",
+   "hit_l10": "7/10",
+   "hit_season": "9/13",
+   "vs_opp": "1/3",
+   "minutes": 18.1,
+   "status": "ACTIVE",
+   "season_avg": 4.2,
+   "l10_avg": 4.0,
+   "reasons": [
+    "Underdog by 6.5: expect more passing",
+    "Over hit 4/5 last 5, 7/10 last 10 at 3.5",
+    "Last game: 4 (over the line)",
+    "Last 3 vs DEN: 5, 2, 3"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 4.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     3.5,
+     -123
+    ],
+    "FanDuel": [
+     3.5,
+     -130
+    ],
+    "BetOnline.ag": [
+     3.5,
+     -130
+    ],
+    "BetRivers": [
+     3.5,
+     -139
+    ],
+    "BetMGM": [
+     3.5,
+     -135
+    ],
+    "Bovada": [
+     3.5,
+     -125
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 4.623
    }
   }
  ]

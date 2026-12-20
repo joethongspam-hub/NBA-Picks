@@ -208,7 +208,7 @@
    "home": "ARI",
    "away": "NYJ",
    "notes": [],
-   "score": 3.94
+   "score": 3.92
   },
   {
    "game_id": "401873135",
@@ -258,9 +258,9 @@
    "side": "away",
    "line": null,
    "price": 152,
-   "prob": 0.42,
+   "prob": 0.419,
    "model_prob": 0.491,
-   "edge": 0.023,
+   "edge": 0.022,
    "grade": "C",
    "proj": "MIN 21.0 \u2013 DET 20.7",
    "mu_h": 20.99,
@@ -268,7 +268,7 @@
    "home": "MIN",
    "away": "DET",
    "notes": [],
-   "score": 2.27
+   "score": 2.24
   },
   {
    "game_id": "401873138",
@@ -297,10 +297,10 @@
    "pick": "NE ML",
    "side": "away",
    "line": null,
-   "price": 456,
-   "prob": 0.255,
+   "price": 441,
+   "prob": 0.259,
    "model_prob": 0.409,
-   "edge": 0.075,
+   "edge": 0.074,
    "grade": "A",
    "proj": "KC 22.1 \u2013 NE 19.0",
    "mu_h": 22.08,
@@ -310,7 +310,7 @@
    "notes": [
     "Wind 20 mph (total already reflects weather in the market)"
    ],
-   "score": 7.55
+   "score": 7.37
   },
   {
    "game_id": "401873139",
