@@ -1,0 +1,1085 @@
+[
+ {
+  "game_id": "401910158",
+  "game": "IND @ LAC",
+  "player": "Max Strus",
+  "player_id": "4065778",
+  "team": "LAC",
+  "opp": "IND",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 19.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 13.7,
+  "prob": 0.711,
+  "edge": 0.161,
+  "score": 16.04,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "10/10",
+  "hit_season": "17/20",
+  "vs_opp": "1/1",
+  "minutes": 22.9,
+  "status": "ACTIVE",
+  "season_avg": 15.2,
+  "l10_avg": 12.6,
+  "reasons": [
+   "Implied team total 110.0 (low vs slate avg 113.2)",
+   "Under hit 10/10 of last 10 at 19.5",
+   "Last game: 12 (under the line)",
+   "Last 1 vs IND: 16"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 12.0,
+  "open_line": 19.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    19.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.785
+  }
+ },
+ {
+  "game_id": "401910150",
+  "game": "HOU @ TOR",
+  "player": "RJ Barrett",
+  "player_id": "4395625",
+  "team": "TOR",
+  "opp": "HOU",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 25.5,
+  "line_source": "DraftKings",
+  "price": -109,
+  "projection": 20.7,
+  "prob": 0.693,
+  "edge": 0.171,
+  "score": 13.39,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "11/18",
+  "vs_opp": "1/2",
+  "minutes": 38.6,
+  "status": "ACTIVE",
+  "season_avg": 23.9,
+  "l10_avg": 23.9,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Implied team total 107.5 (low vs slate avg 113.2)",
+   "HOU limits assists to Fs (-5% vs expected)",
+   "Under hit 7/10 of last 10 at 25.5",
+   "Last game: 25 (under the line)",
+   "Last 2 vs HOU: 26, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 25.0,
+  "open_line": 27.5,
+  "open_price": -122,
+  "books": {
+   "DraftKings": [
+    25.5,
+    -109
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.034
+  }
+ },
+ {
+  "game_id": "401910154",
+  "game": "OKC @ ATL",
+  "player": "Luguentz Dort",
+  "player_id": "4397020",
+  "team": "ATL",
+  "opp": "OKC",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 12.5,
+  "line_source": "DraftKings",
+  "price": -118,
+  "projection": 8.1,
+  "prob": 0.682,
+  "edge": 0.141,
+  "score": 11.49,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "6/10",
+  "hit_season": "18/25",
+  "vs_opp": "0/1",
+  "minutes": 26.2,
+  "status": "ACTIVE",
+  "season_avg": 9.0,
+  "l10_avg": 9.7,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 12.5",
+   "Last game: 6 (under the line)",
+   "Last 1 vs OKC: 16"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 12.5,
+  "open_price": -123,
+  "books": {
+   "DraftKings": [
+    12.5,
+    -118
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.306
+  }
+ },
+ {
+  "game_id": "401910151",
+  "game": "PHX @ MEM",
+  "player": "Dejounte Murray",
+  "player_id": "3907497",
+  "team": "PHX",
+  "opp": "MEM",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 23.5,
+  "line_source": "DraftKings",
+  "price": -112,
+  "projection": 17.5,
+  "prob": 0.671,
+  "edge": 0.142,
+  "score": 11.46,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "9/10",
+  "hit_season": "10/14",
+  "vs_opp": "0/0",
+  "minutes": 28.6,
+  "status": "ACTIVE",
+  "season_avg": 23.4,
+  "l10_avg": 16.0,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 113.2)",
+   "Under hit 9/10 of last 10 at 23.5",
+   "Last game: 16 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 24.5,
+  "open_price": -122,
+  "books": {
+   "DraftKings": [
+    23.5,
+    -112
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.464
+  }
+ },
+ {
+  "game_id": "401910158",
+  "game": "IND @ LAC",
+  "player": "Kobe Sanders",
+  "player_id": "4702352",
+  "team": "LAC",
+  "opp": "IND",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -102,
+  "projection": 7.1,
+  "prob": 0.711,
+  "edge": 0.206,
+  "score": 11.35,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "10/10",
+  "hit_season": "21/25",
+  "vs_opp": "1/1",
+  "minutes": 17.3,
+  "status": "ACTIVE",
+  "season_avg": 8.3,
+  "l10_avg": 4.7,
+  "reasons": [
+   "Implied team total 110.0 (low vs slate avg 113.2)",
+   "Under hit 10/10 of last 10 at 13.5",
+   "Last game: 6 (under the line)",
+   "Last 1 vs IND: 8"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 13.5,
+  "open_price": -115,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -102
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.633
+  }
+ },
+ {
+  "game_id": "401910154",
+  "game": "OKC @ ATL",
+  "player": "Dyson Daniels",
+  "player_id": "4869342",
+  "team": "ATL",
+  "opp": "OKC",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -103,
+  "projection": 13.7,
+  "prob": 0.646,
+  "edge": 0.138,
+  "score": 11.08,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "5/10",
+  "hit_season": "17/27",
+  "vs_opp": "2/3",
+  "minutes": 33.4,
+  "status": "ACTIVE",
+  "season_avg": 15.8,
+  "l10_avg": 15.3,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Back-to-back",
+   "Under hit 5/10 of last 10 at 17.5",
+   "Last game: 15 (under the line)",
+   "Last 3 vs OKC: 14, 20, 9"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 15.0,
+  "open_line": 17.5,
+  "open_price": -107,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -103
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.386
+  }
+ },
+ {
+  "game_id": "401910156",
+  "game": "DET @ BOS",
+  "player": "Daniss Jenkins",
+  "player_id": "5107199",
+  "team": "DET",
+  "opp": "BOS",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 24.5,
+  "line_source": "DraftKings",
+  "price": -123,
+  "projection": 19.0,
+  "prob": 0.662,
+  "edge": 0.111,
+  "score": 11.05,
+  "grade": "A",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "14/27",
+  "vs_opp": "4/5",
+  "minutes": 29.8,
+  "status": "ACTIVE",
+  "season_avg": 20.7,
+  "l10_avg": 23.0,
+  "reasons": [
+   "Implied team total 102.5 (low vs slate avg 113.2)",
+   "Under hit 5/10 of last 10 at 24.5",
+   "Last game: 21 (under the line)",
+   "Last 5 vs BOS: 27, 8, 1, 1, 1"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 21.0,
+  "open_line": 24.5,
+  "open_price": -115,
+  "books": {
+   "DraftKings": [
+    24.5,
+    -123
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.763
+  }
+ },
+ {
+  "game_id": "401910151",
+  "game": "PHX @ MEM",
+  "player": "Cedric Coward",
+  "player_id": "4903027",
+  "team": "MEM",
+  "opp": "PHX",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 33.5,
+  "line_source": "DraftKings",
+  "price": -121,
+  "projection": 27.8,
+  "prob": 0.646,
+  "edge": 0.099,
+  "score": 9.85,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "7/10",
+  "hit_season": "23/28",
+  "vs_opp": "2/2",
+  "minutes": 28.5,
+  "status": "ACTIVE",
+  "season_avg": 26.9,
+  "l10_avg": 32.1,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 33.5",
+   "Last game: 16 (under the line)",
+   "Last 2 vs PHX: 13, 19"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 32.5,
+  "open_price": -124,
+  "books": {
+   "DraftKings": [
+    33.5,
+    -121
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 9.009
+  }
+ },
+ {
+  "game_id": "401910152",
+  "game": "UTAH @ CLE",
+  "player": "Jaren Jackson Jr.",
+  "player_id": "4277961",
+  "team": "UTAH",
+  "opp": "CLE",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 11.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 15.4,
+  "prob": 0.663,
+  "edge": 0.114,
+  "score": 9.12,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "6/7",
+  "vs_opp": "1/1",
+  "minutes": 22.6,
+  "status": "ACTIVE",
+  "season_avg": 17.7,
+  "l10_avg": 17.4,
+  "reasons": [
+   "Over hit 9/10 of last 10 at 11.5",
+   "Last game: 17 (over the line)",
+   "Last 1 vs CLE: 26"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 17.0,
+  "open_line": 11.5,
+  "open_price": -122,
+  "books": {
+   "DraftKings": [
+    11.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.503
+  }
+ },
+ {
+  "game_id": "401910154",
+  "game": "OKC @ ATL",
+  "player": "Kingston Flemings",
+  "player_id": "5149077",
+  "team": "ATL",
+  "opp": "OKC",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -105,
+  "projection": 12.1,
+  "prob": 0.63,
+  "edge": 0.118,
+  "score": 8.84,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "7/10",
+  "hit_season": "18/23",
+  "vs_opp": "0/0",
+  "minutes": 31.1,
+  "status": "ACTIVE",
+  "season_avg": 11.5,
+  "l10_avg": 12.7,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 16.5",
+   "Last game: 14 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 17.5,
+  "open_price": -128,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -105
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.247
+  }
+ },
+ {
+  "game_id": "401910152",
+  "game": "UTAH @ CLE",
+  "player": "Peyton Watson",
+  "player_id": "4576087",
+  "team": "CLE",
+  "opp": "UTAH",
+  "stat": "PA",
+  "side": "OVER",
+  "line": 11.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 13.7,
+  "prob": 0.596,
+  "edge": 0.082,
+  "score": 7.84,
+  "grade": "B",
+  "hit_l5": "1/5",
+  "hit_l10": "5/10",
+  "hit_season": "13/24",
+  "vs_opp": "1/3",
+  "minutes": 24.7,
+  "status": "ACTIVE",
+  "season_avg": 14.2,
+  "l10_avg": 12.9,
+  "reasons": [
+   "UTAH allows points to Gs (+6% vs expected)",
+   "Implied team total 122.5 (high vs slate avg 113.2)",
+   "Over hit 5/10 of last 10 at 11.5",
+   "Last game: 17 (over the line)",
+   "Last 3 vs UTAH: 6, 11, 22"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 17.0,
+  "open_line": 11.5,
+  "open_price": -115,
+  "books": {
+   "DraftKings": [
+    11.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.922
+  }
+ },
+ {
+  "game_id": "401910158",
+  "game": "IND @ LAC",
+  "player": "Andrew Nembhard",
+  "player_id": "4395712",
+  "team": "IND",
+  "opp": "LAC",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 24.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 21.3,
+  "prob": 0.617,
+  "edge": 0.1,
+  "score": 7.7,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "10/10",
+  "hit_season": "15/23",
+  "vs_opp": "2/2",
+  "minutes": 32.5,
+  "status": "ACTIVE",
+  "season_avg": 24.3,
+  "l10_avg": 18.8,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Under hit 10/10 of last 10 at 24.5",
+   "Last game: 24 (under the line)",
+   "Last 2 vs LAC: 24, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 24.0,
+  "open_line": 23.5,
+  "open_price": -109,
+  "books": {
+   "DraftKings": [
+    24.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.999
+  }
+ },
+ {
+  "game_id": "401910152",
+  "game": "UTAH @ CLE",
+  "player": "Meleek Thomas",
+  "player_id": "5041951",
+  "team": "CLE",
+  "opp": "UTAH",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 9.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 11.2,
+  "prob": 0.593,
+  "edge": 0.078,
+  "score": 7.47,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "16/23",
+  "vs_opp": "0/0",
+  "minutes": 19.6,
+  "status": "ACTIVE",
+  "season_avg": 12.0,
+  "l10_avg": 10.2,
+  "reasons": [
+   "UTAH allows points to Gs (+6% vs expected)",
+   "Implied team total 122.5 (high vs slate avg 113.2)",
+   "Over hit 5/10 of last 10 at 9.5",
+   "Last game: 16 (over the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 8.5,
+  "open_price": -109,
+  "books": {
+   "DraftKings": [
+    9.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.095
+  }
+ },
+ {
+  "game_id": "401910151",
+  "game": "PHX @ MEM",
+  "player": "Jordan Goodwin",
+  "player_id": "4278402",
+  "team": "PHX",
+  "opp": "MEM",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 14.0,
+  "prob": 0.624,
+  "edge": 0.075,
+  "score": 6.9,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "13/23",
+  "vs_opp": "0/2",
+  "minutes": 26.1,
+  "status": "ACTIVE",
+  "season_avg": 15.1,
+  "l10_avg": 13.7,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 113.2)",
+   "Under hit 6/10 of last 10 at 17.5",
+   "Last game: 10 (under the line)",
+   "Last 2 vs MEM: 21, 25"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 18.5,
+  "open_price": -124,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.721
+  }
+ },
+ {
+  "game_id": "401910154",
+  "game": "OKC @ ATL",
+  "player": "Shai Gilgeous-Alexander",
+  "player_id": "4278073",
+  "team": "OKC",
+  "opp": "ATL",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 36.5,
+  "line_source": "DraftKings",
+  "price": -116,
+  "projection": 32.6,
+  "prob": 0.623,
+  "edge": 0.086,
+  "score": 6.89,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/26",
+  "vs_opp": "1/3",
+  "minutes": 39.2,
+  "status": "ACTIVE",
+  "season_avg": 34.8,
+  "l10_avg": 33.5,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Under hit 7/10 of last 10 at 36.5",
+   "Last game: 22 (under the line)",
+   "Last 3 vs ATL: 39, 45, 35"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 22.0,
+  "open_line": 35.5,
+  "open_price": -124,
+  "books": {
+   "DraftKings": [
+    36.5,
+    -116
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.27
+  }
+ },
+ {
+  "game_id": "401910158",
+  "game": "IND @ LAC",
+  "player": "Brandon Ingram",
+  "player_id": "3913176",
+  "team": "LAC",
+  "opp": "IND",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 19.5,
+  "line_source": "DraftKings",
+  "price": -101,
+  "projection": 16.6,
+  "prob": 0.572,
+  "edge": 0.069,
+  "score": 3.49,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "8/10",
+  "hit_season": "8/10",
+  "vs_opp": "2/4",
+  "minutes": 28.3,
+  "status": "QUESTIONABLE",
+  "season_avg": 18.6,
+  "l10_avg": 16.7,
+  "reasons": [
+   "Implied team total 110.0 (low vs slate avg 113.2)",
+   "Listed Day-To-Day: Head Bruise - Ingram (head) is questionable for Sunday's game against the Pacers.",
+   "Under hit 8/10 of last 10 at 19.5",
+   "Last game: 5 (under the line)",
+   "Last 4 vs IND: 13, 30, 26, 19"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 5.0,
+  "open_line": 19.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    19.5,
+    -101
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.383
+  }
+ },
+ {
+  "game_id": "401910150",
+  "game": "HOU @ TOR",
+  "player": "Tari Eason",
+  "player_id": "4433192",
+  "team": "HOU",
+  "opp": "TOR",
+  "stat": "AST",
+  "side": "OVER",
+  "line": 1.5,
+  "line_source": "DraftKings",
+  "price": 160,
+  "projection": 1.7,
+  "prob": 0.475,
+  "edge": 0.091,
+  "score": 6.13,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "16/28",
+  "vs_opp": "2/3",
+  "minutes": 24.8,
+  "status": "ACTIVE",
+  "season_avg": 1.6,
+  "l10_avg": 1.8,
+  "reasons": [
+   "Assists: grade lowered one level (17-17 on real lines)",
+   "Over hit 6/10 of last 10 at 1.5",
+   "Last game: 2 (over the line)",
+   "Last 3 vs TOR: 3, 1, 4"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 2.0,
+  "open_line": 1.5,
+  "open_price": 153,
+  "books": {
+   "DraftKings": [
+    1.5,
+    160
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 1.291
+  }
+ },
+ {
+  "game_id": "401910150",
+  "game": "HOU @ TOR",
+  "player": "Jamal Shead",
+  "player_id": "4432241",
+  "team": "TOR",
+  "opp": "HOU",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 15.5,
+  "line_source": "DraftKings",
+  "price": -104,
+  "projection": 13.2,
+  "prob": 0.567,
+  "edge": 0.057,
+  "score": 4.89,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "18/27",
+  "vs_opp": "3/3",
+  "minutes": 26.7,
+  "status": "ACTIVE",
+  "season_avg": 15.1,
+  "l10_avg": 14.5,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 113.2)",
+   "HOU limits rebounds to Gs (-8% vs expected)",
+   "Under hit 8/10 of last 10 at 15.5",
+   "Last game: 13 (under the line)",
+   "Last 3 vs HOU: 13, 6, 12"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 13.0,
+  "open_line": 16.5,
+  "open_price": -101,
+  "books": {
+   "DraftKings": [
+    15.5,
+    -104
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.181
+  }
+ },
+ {
+  "game_id": "401910154",
+  "game": "OKC @ ATL",
+  "player": "Bennett Stirtz",
+  "player_id": "5241364",
+  "team": "OKC",
+  "opp": "ATL",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 10.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 8.4,
+  "prob": 0.593,
+  "edge": 0.054,
+  "score": 4.79,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "7/10",
+  "hit_season": "17/27",
+  "vs_opp": "1/1",
+  "minutes": 23.7,
+  "status": "ACTIVE",
+  "season_avg": 8.6,
+  "l10_avg": 8.8,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 10.5",
+   "Last game: 7 (under the line)",
+   "Last 1 vs ATL: 6"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 10.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    10.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.456
+  }
+ },
+ {
+  "game_id": "401910151",
+  "game": "PHX @ MEM",
+  "player": "Ryan Dunn",
+  "player_id": "4888725",
+  "team": "PHX",
+  "opp": "MEM",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 7.5,
+  "line_source": "DraftKings",
+  "price": -124,
+  "projection": 5.5,
+  "prob": 0.634,
+  "edge": 0.08,
+  "score": 6.76,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "21/27",
+  "vs_opp": "1/3",
+  "minutes": 21.7,
+  "status": "ACTIVE",
+  "season_avg": 5.7,
+  "l10_avg": 5.0,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 113.2)",
+   "Under hit 8/10 of last 10 at 7.5",
+   "Last game: 6 (under the line)",
+   "Last 3 vs MEM: 8, 4, 12"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 6.0,
+  "open_line": 7.5,
+  "open_price": -120,
+  "books": {
+   "DraftKings": [
+    7.5,
+    -124
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.679
+  }
+ },
+ {
+  "game_id": "401910156",
+  "game": "DET @ BOS",
+  "player": "Duncan Robinson",
+  "player_id": "3157465",
+  "team": "DET",
+  "opp": "BOS",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -104,
+  "projection": 15.8,
+  "prob": 0.563,
+  "edge": 0.054,
+  "score": 4.87,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "7/10",
+  "hit_season": "10/20",
+  "vs_opp": "3/5",
+  "minutes": 29.0,
+  "status": "ACTIVE",
+  "season_avg": 18.6,
+  "l10_avg": 16.2,
+  "reasons": [
+   "Implied team total 102.5 (low vs slate avg 113.2)",
+   "BOS limits assists to Fs (-6% vs expected)",
+   "Under hit 7/10 of last 10 at 17.5",
+   "Last game: 14 (under the line)",
+   "Last 5 vs BOS: 14, 25, 20, 10, 16"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 14.0,
+  "open_line": 18.5,
+  "open_price": -126,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -104
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.489
+  }
+ },
+ {
+  "game_id": "401910152",
+  "game": "UTAH @ CLE",
+  "player": "Jusuf Nurkic",
+  "player_id": "3102530",
+  "team": "UTAH",
+  "opp": "CLE",
+  "stat": "RA",
+  "side": "OVER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 15.3,
+  "prob": 0.576,
+  "edge": 0.059,
+  "score": 5.92,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "8/10",
+  "vs_opp": "1/1",
+  "minutes": 23.8,
+  "status": "ACTIVE",
+  "season_avg": 15.4,
+  "l10_avg": 15.6,
+  "reasons": [
+   "Over hit 8/10 of last 10 at 13.5",
+   "Last game: 20 (over the line)",
+   "Last 1 vs CLE: 20"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 20.0,
+  "open_line": 12.5,
+  "open_price": -124,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.078
+  }
+ },
+ {
+  "game_id": "401910153",
+  "game": "SAC @ MIA",
+  "player": "Ryan Conwell",
+  "player_id": "5107157",
+  "team": "MIA",
+  "opp": "SAC",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 7.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 10.0,
+  "prob": 0.609,
+  "edge": 0.059,
+  "score": 5.7,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "14/25",
+  "vs_opp": "0/1",
+  "minutes": 20.3,
+  "status": "ACTIVE",
+  "season_avg": 8.7,
+  "l10_avg": 10.7,
+  "reasons": [
+   "Implied team total 123.0 (high vs slate avg 113.2)",
+   "Over hit 8/10 of last 10 at 7.5",
+   "Last game: 9 (over the line)",
+   "Last 1 vs SAC: 6"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 9.5,
+  "open_price": -126,
+  "books": {
+   "DraftKings": [
+    7.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.819
+  }
+ }
+]
