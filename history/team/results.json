@@ -5488,6 +5488,32 @@
    "date": "2026-12-18",
    "final": "NO 112 \u2013 SAC 123",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910145",
+   "game": "POR @ CHA",
+   "market": "Spread",
+   "pick": "CHA +3.5",
+   "side": "home",
+   "line": 3.5,
+   "price": -106,
+   "prob": 0.552,
+   "model_prob": 0.664,
+   "edge": 0.037,
+   "grade": "B",
+   "proj": "CHA 106.7 \u2013 POR 104.9",
+   "mu_h": 106.73,
+   "mu_a": 104.94,
+   "home": "CHA",
+   "away": "POR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 3.72,
+   "locked": true,
+   "date": "2026-12-19",
+   "final": "CHA 108 \u2013 POR 119",
+   "result": "LOSS"
   }
  ]
 }

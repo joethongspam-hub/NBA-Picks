@@ -44,7 +44,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.66
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910148",
@@ -91,7 +92,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.997
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910146",
@@ -140,7 +142,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.53
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910146",
@@ -186,7 +189,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.479
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910148",
@@ -233,7 +237,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.654
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910148",
@@ -281,7 +286,8 @@
   "dist": {
    "k": "normal",
    "sd": 10.712
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910146",
@@ -329,7 +335,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.925
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910145",
