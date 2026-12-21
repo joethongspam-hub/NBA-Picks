@@ -5678,6 +5678,60 @@
    "date": "2026-12-20",
    "final": "NO 96 \u2013 SA 109",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910156",
+   "game": "DET @ BOS",
+   "market": "Spread",
+   "pick": "BOS -8.5",
+   "side": "home",
+   "line": -8.5,
+   "price": -116,
+   "prob": 0.566,
+   "model_prob": 0.666,
+   "edge": 0.029,
+   "grade": "C",
+   "proj": "BOS 107.9 \u2013 DET 94.1",
+   "mu_h": 107.92,
+   "mu_a": 94.06,
+   "home": "BOS",
+   "away": "DET",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "BOS injuries (Queta): -2.1 pts",
+    "DET injuries (Duren): -0.6 pts"
+   ],
+   "score": 2.88,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "BOS 118 \u2013 DET 115",
+   "result": "LOSS"
+  },
+  {
+   "game_id": "401910158",
+   "game": "IND @ LAC",
+   "market": "Spread",
+   "pick": "LAC +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -105,
+   "prob": 0.539,
+   "model_prob": 0.631,
+   "edge": 0.026,
+   "grade": "C",
+   "proj": "LAC 106.7 \u2013 IND 107.0",
+   "mu_h": 106.7,
+   "mu_a": 107.03,
+   "home": "LAC",
+   "away": "IND",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "IND injuries (Haliburton): -2.8 pts"
+   ],
+   "score": 2.65,
+   "date": "2026-12-20",
+   "final": "LAC 124 \u2013 IND 132",
+   "result": "LOSS"
   }
  ]
 }
