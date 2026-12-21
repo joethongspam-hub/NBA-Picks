@@ -2,40 +2,40 @@
  {
   "legs": [
    {
-    "game_id": "401910158",
-    "game": "IND @ LAC",
-    "player": "Kobe Sanders",
-    "player_id": "4702352",
-    "team": "LAC",
-    "opp": "IND",
-    "stat": "PA",
+    "game_id": "401910156",
+    "game": "DET @ BOS",
+    "player": "Mitchell Robinson",
+    "player_id": "4351852",
+    "team": "BOS",
+    "opp": "DET",
+    "stat": "PR",
     "side": "UNDER",
-    "line": 13.5,
-    "price": -102,
-    "prob": 0.711,
-    "edge": 0.206,
+    "line": 15.5,
+    "price": -109,
+    "prob": 0.679,
+    "edge": 0.158,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      13.5,
-      -102
+      15.5,
+      -109
      ]
     },
-    "projection": 7.1,
+    "projection": 12.0,
     "dist": {
      "k": "normal",
-     "sd": 5.633
+     "sd": 4.073
     }
    }
   ],
-  "hit": 0.711,
-  "payout": 1.98,
-  "odds": -102,
-  "ev": 0.408,
+  "hit": 0.679,
+  "payout": 1.92,
+  "odds": -109,
+  "ev": 0.302,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-20T15:19:09.053248-05:00"
+  "made": "2026-12-20T19:29:30.833134-05:00"
  },
  {
   "legs": [
@@ -73,7 +73,8 @@
   "ev": 0.329,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-20T15:19:09.053248-05:00"
+  "made": "2026-12-20T15:19:09.053248-05:00",
+  "locked": true
  },
  {
   "legs": [
@@ -165,7 +166,8 @@
   "ev": 1.357,
   "type": "safe",
   "label": "Safest",
-  "made": "2026-12-20T15:19:09.053248-05:00"
+  "made": "2026-12-20T15:19:09.053248-05:00",
+  "locked": true
  },
  {
   "legs": [
@@ -257,6 +259,7 @@
   "ev": 0.982,
   "type": "value",
   "label": "Best value",
-  "made": "2026-12-20T15:19:09.053248-05:00"
+  "made": "2026-12-20T15:19:09.053248-05:00",
+  "locked": true
  }
 ]

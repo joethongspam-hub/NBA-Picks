@@ -5542,6 +5542,60 @@
    "date": "2026-12-19",
    "final": "DAL 128 \u2013 CHI 107",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910151",
+   "game": "PHX @ MEM",
+   "market": "Moneyline",
+   "pick": "MEM ML",
+   "side": "home",
+   "line": null,
+   "price": -191,
+   "prob": 0.692,
+   "model_prob": 0.805,
+   "edge": 0.035,
+   "grade": "B",
+   "proj": "MEM 108.5 \u2013 PHX 97.8",
+   "mu_h": 108.52,
+   "mu_a": 97.77,
+   "home": "MEM",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHX injuries (Brooks, Gillespie): -6.5 pts"
+   ],
+   "score": 3.53,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "MEM 96 \u2013 PHX 105",
+   "result": "LOSS"
+  },
+  {
+   "game_id": "401910151",
+   "game": "PHX @ MEM",
+   "market": "Spread",
+   "pick": "MEM -5.5",
+   "side": "home",
+   "line": -5.5,
+   "price": -107,
+   "prob": 0.553,
+   "model_prob": 0.663,
+   "edge": 0.036,
+   "grade": "B",
+   "proj": "MEM 108.5 \u2013 PHX 97.8",
+   "mu_h": 108.52,
+   "mu_a": 97.77,
+   "home": "MEM",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHX injuries (Brooks, Gillespie): -6.5 pts"
+   ],
+   "score": 3.58,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "MEM 96 \u2013 PHX 105",
+   "result": "LOSS"
   }
  ]
 }

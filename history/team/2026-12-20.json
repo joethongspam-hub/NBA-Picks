@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHX injuries (Brooks, Gillespie): -6.5 pts"
    ],
-   "score": 3.53
+   "score": 3.53,
+   "locked": true
   },
   {
    "game_id": "401910151",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "PHX injuries (Brooks, Gillespie): -6.5 pts"
    ],
-   "score": 3.58
+   "score": 3.58,
+   "locked": true
   },
   {
    "game_id": "401910153",
@@ -68,7 +70,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "SAC injuries (Murray): -1.7 pts"
    ],
-   "score": 3.4
+   "score": 3.4,
+   "locked": true
   },
   {
    "game_id": "401910154",
@@ -92,7 +95,8 @@
     "ATL injuries (Johnson, Wiggins): -4.6 pts",
     "OKC injuries (Caruso, Mitchell): -6.0 pts"
    ],
-   "score": 2.1
+   "score": 2.1,
+   "locked": true
   },
   {
    "game_id": "401910155",
@@ -115,70 +119,47 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "SA injuries (Fox, Harris): -2.3 pts"
    ],
-   "score": 5.23
+   "score": 5.23,
+   "locked": true
   },
   {
-   "game_id": "401910157",
-   "game": "GS @ MIL",
-   "market": "Moneyline",
-   "pick": "GS ML",
-   "side": "away",
-   "line": null,
-   "price": -161,
-   "prob": 0.661,
-   "model_prob": 0.79,
-   "edge": 0.044,
-   "grade": "B",
-   "proj": "MIL 114.8 \u2013 GS 124.9",
-   "mu_h": 114.82,
-   "mu_a": 124.91,
-   "home": "MIL",
-   "away": "GS",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MIL injuries (Ament, Jr., LeVert): -3.1 pts",
-    "GS injuries (Green): -0.5 pts"
-   ],
-   "score": 4.44
-  },
-  {
-   "game_id": "401910157",
-   "game": "GS @ MIL",
+   "game_id": "401910156",
+   "game": "DET @ BOS",
    "market": "Spread",
-   "pick": "GS -3.5",
-   "side": "away",
-   "line": 3.5,
-   "price": -112,
-   "prob": 0.573,
-   "model_prob": 0.701,
-   "edge": 0.045,
-   "grade": "B",
-   "proj": "MIL 114.8 \u2013 GS 124.9",
-   "mu_h": 114.82,
-   "mu_a": 124.91,
-   "home": "MIL",
-   "away": "GS",
+   "pick": "BOS -8.5",
+   "side": "home",
+   "line": -8.5,
+   "price": -116,
+   "prob": 0.566,
+   "model_prob": 0.666,
+   "edge": 0.029,
+   "grade": "C",
+   "proj": "BOS 107.9 \u2013 DET 94.1",
+   "mu_h": 107.92,
+   "mu_a": 94.06,
+   "home": "BOS",
+   "away": "DET",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "MIL injuries (Ament, Jr., LeVert): -3.1 pts",
-    "GS injuries (Green): -0.5 pts"
+    "BOS injuries (Queta): -2.1 pts",
+    "DET injuries (Duren): -0.6 pts"
    ],
-   "score": 4.48
+   "score": 2.88
   },
   {
    "game_id": "401910158",
    "game": "IND @ LAC",
    "market": "Spread",
-   "pick": "LAC +5.5",
+   "pick": "LAC +4.5",
    "side": "home",
-   "line": 5.5,
-   "price": -117,
-   "prob": 0.563,
-   "model_prob": 0.651,
-   "edge": 0.024,
+   "line": 4.5,
+   "price": -110,
+   "prob": 0.543,
+   "model_prob": 0.622,
+   "edge": 0.019,
    "grade": "C",
    "proj": "LAC 106.4 \u2013 IND 107.0",
-   "mu_h": 106.38,
+   "mu_h": 106.4,
    "mu_a": 107.03,
    "home": "LAC",
    "away": "IND",
@@ -186,7 +167,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "IND injuries (Haliburton): -2.8 pts"
    ],
-   "score": 2.36
+   "score": 1.88
   }
  ]
 }
