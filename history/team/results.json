@@ -5596,6 +5596,88 @@
    "date": "2026-12-20",
    "final": "MEM 96 \u2013 PHX 105",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910153",
+   "game": "SAC @ MIA",
+   "market": "Spread",
+   "pick": "SAC +13.5",
+   "side": "away",
+   "line": -13.5,
+   "price": -105,
+   "prob": 0.546,
+   "model_prob": 0.652,
+   "edge": 0.034,
+   "grade": "B",
+   "proj": "MIA 121.4 \u2013 SAC 112.8",
+   "mu_h": 121.37,
+   "mu_a": 112.76,
+   "home": "MIA",
+   "away": "SAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SAC injuries (Murray): -1.7 pts"
+   ],
+   "score": 3.4,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "MIA 119 \u2013 SAC 107",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910154",
+   "game": "OKC @ ATL",
+   "market": "Moneyline",
+   "pick": "OKC ML",
+   "side": "away",
+   "line": null,
+   "price": -114,
+   "prob": 0.554,
+   "model_prob": 0.633,
+   "edge": 0.021,
+   "grade": "C",
+   "proj": "ATL 97.2 \u2013 OKC 101.4",
+   "mu_h": 97.17,
+   "mu_a": 101.42,
+   "home": "ATL",
+   "away": "OKC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "ATL injuries (Johnson, Wiggins): -4.6 pts",
+    "OKC injuries (Caruso, Mitchell): -6.0 pts"
+   ],
+   "score": 2.1,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "ATL 110 \u2013 OKC 120",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910155",
+   "game": "SA @ NO",
+   "market": "Spread",
+   "pick": "NO +10.5",
+   "side": "home",
+   "line": 10.5,
+   "price": -112,
+   "prob": 0.581,
+   "model_prob": 0.722,
+   "edge": 0.052,
+   "grade": "A",
+   "proj": "NO 111.3 \u2013 SA 114.4",
+   "mu_h": 111.31,
+   "mu_a": 114.44,
+   "home": "NO",
+   "away": "SA",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "SA injuries (Fox, Harris): -2.3 pts"
+   ],
+   "score": 5.23,
+   "locked": true,
+   "date": "2026-12-20",
+   "final": "NO 96 \u2013 SA 109",
+   "result": "LOSS"
   }
  ]
 }

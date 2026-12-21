@@ -144,7 +144,8 @@
     "BOS injuries (Queta): -2.1 pts",
     "DET injuries (Duren): -0.6 pts"
    ],
-   "score": 2.88
+   "score": 2.88,
+   "locked": true
   },
   {
    "game_id": "401910158",
@@ -153,13 +154,13 @@
    "pick": "LAC +4.5",
    "side": "home",
    "line": 4.5,
-   "price": -110,
-   "prob": 0.543,
-   "model_prob": 0.622,
-   "edge": 0.019,
+   "price": -105,
+   "prob": 0.539,
+   "model_prob": 0.631,
+   "edge": 0.026,
    "grade": "C",
-   "proj": "LAC 106.4 \u2013 IND 107.0",
-   "mu_h": 106.4,
+   "proj": "LAC 106.7 \u2013 IND 107.0",
+   "mu_h": 106.7,
    "mu_a": 107.03,
    "home": "LAC",
    "away": "IND",
@@ -167,7 +168,7 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "IND injuries (Haliburton): -2.8 pts"
    ],
-   "score": 1.88
+   "score": 2.65
   }
  ]
 }
