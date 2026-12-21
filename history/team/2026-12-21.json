@@ -1,0 +1,98 @@
+{
+ "made": "2026-12-21T18:16:16.136937-05:00",
+ "picks": [
+  {
+   "game_id": "401910159",
+   "game": "PHI @ CHA",
+   "market": "Spread",
+   "pick": "CHA +1.5",
+   "side": "home",
+   "line": 1.5,
+   "price": -107,
+   "prob": 0.579,
+   "model_prob": 0.737,
+   "edge": 0.062,
+   "grade": "A",
+   "proj": "CHA 107.1 \u2013 PHI 100.7",
+   "mu_h": 107.1,
+   "mu_a": 100.69,
+   "home": "CHA",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHI injuries (Embiid): -5.5 pts"
+   ],
+   "score": 6.17
+  },
+  {
+   "game_id": "401910163",
+   "game": "CHI @ MIA",
+   "market": "Moneyline",
+   "pick": "MIA ML",
+   "side": "home",
+   "line": null,
+   "price": -281,
+   "prob": 0.761,
+   "model_prob": 0.859,
+   "edge": 0.024,
+   "grade": "C",
+   "proj": "MIA 121.7 \u2013 CHI 108.2",
+   "mu_h": 121.68,
+   "mu_a": 108.23,
+   "home": "MIA",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Smith): -2.4 pts"
+   ],
+   "score": 2.38
+  },
+  {
+   "game_id": "401910163",
+   "game": "CHI @ MIA",
+   "market": "Spread",
+   "pick": "MIA -7.5",
+   "side": "home",
+   "line": -7.5,
+   "price": -115,
+   "prob": 0.571,
+   "model_prob": 0.683,
+   "edge": 0.036,
+   "grade": "B",
+   "proj": "MIA 121.7 \u2013 CHI 108.2",
+   "mu_h": 121.68,
+   "mu_a": 108.23,
+   "home": "MIA",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Smith): -2.4 pts"
+   ],
+   "score": 3.62
+  },
+  {
+   "game_id": "401910168",
+   "game": "DEN @ LAC",
+   "market": "Spread",
+   "pick": "DEN -11.5",
+   "side": "away",
+   "line": 11.5,
+   "price": -106,
+   "prob": 0.554,
+   "model_prob": 0.67,
+   "edge": 0.039,
+   "grade": "B",
+   "proj": "LAC 96.6 \u2013 DEN 113.6",
+   "mu_h": 96.59,
+   "mu_a": 113.59,
+   "home": "LAC",
+   "away": "DEN",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAC injuries (Garland, Jackson): -6.4 pts",
+    "DEN injuries (Brazile): -1.3 pts"
+   ],
+   "score": 3.93
+  }
+ ]
+}

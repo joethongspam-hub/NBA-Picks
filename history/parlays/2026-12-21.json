@@ -1,0 +1,170 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910168",
+    "game": "DEN @ LAC",
+    "player": "Keaton Wagler",
+    "player_id": "5254165",
+    "team": "LAC",
+    "opp": "DEN",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -112,
+    "prob": 0.739,
+    "edge": 0.21,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -112
+     ]
+    },
+    "projection": 16.6,
+    "dist": {
+     "k": "normal",
+     "sd": 6.144
+    }
+   }
+  ],
+  "hit": 0.739,
+  "payout": 1.89,
+  "odds": -112,
+  "ev": 0.399,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-21T18:16:16.136937-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910161",
+    "game": "SAC @ ORL",
+    "player": "Nikola Vucevic",
+    "player_id": "6478",
+    "team": "ORL",
+    "opp": "SAC",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -109,
+    "prob": 0.73,
+    "edge": 0.209,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -109
+     ]
+    },
+    "projection": 12.0,
+    "dist": {
+     "k": "normal",
+     "sd": 6.067
+    }
+   }
+  ],
+  "hit": 0.73,
+  "payout": 1.92,
+  "odds": -109,
+  "ev": 0.4,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-21T18:16:16.136937-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910168",
+    "game": "DEN @ LAC",
+    "player": "Keaton Wagler",
+    "player_id": "5254165",
+    "team": "LAC",
+    "opp": "DEN",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -112,
+    "prob": 0.739,
+    "edge": 0.21,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -112
+     ]
+    },
+    "projection": 16.6,
+    "dist": {
+     "k": "normal",
+     "sd": 6.144
+    }
+   },
+   {
+    "game_id": "401910161",
+    "game": "SAC @ ORL",
+    "player": "Nikola Vucevic",
+    "player_id": "6478",
+    "team": "ORL",
+    "opp": "SAC",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -109,
+    "prob": 0.73,
+    "edge": 0.209,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -109
+     ]
+    },
+    "projection": 12.0,
+    "dist": {
+     "k": "normal",
+     "sd": 6.067
+    }
+   },
+   {
+    "game_id": "401910163",
+    "game": "CHI @ MIA",
+    "player": "Nic Claxton",
+    "player_id": "4278067",
+    "team": "CHI",
+    "opp": "MIA",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -110,
+    "prob": 0.651,
+    "edge": 0.127,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -110
+     ]
+    },
+    "projection": 14.3,
+    "dist": {
+     "k": "normal",
+     "sd": 4.58
+    }
+   }
+  ],
+  "hit": 0.3512,
+  "payout": 6.93,
+  "odds": 593,
+  "ev": 1.433,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-21T18:16:16.136937-05:00"
+ }
+]
