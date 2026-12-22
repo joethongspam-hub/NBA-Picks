@@ -5732,6 +5732,33 @@
    "date": "2026-12-20",
    "final": "LAC 124 \u2013 IND 132",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910159",
+   "game": "PHI @ CHA",
+   "market": "Spread",
+   "pick": "CHA +1.5",
+   "side": "home",
+   "line": 1.5,
+   "price": -107,
+   "prob": 0.579,
+   "model_prob": 0.737,
+   "edge": 0.062,
+   "grade": "A",
+   "proj": "CHA 107.1 \u2013 PHI 100.7",
+   "mu_h": 107.1,
+   "mu_a": 100.69,
+   "home": "CHA",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHI injuries (Embiid): -5.5 pts"
+   ],
+   "score": 6.17,
+   "locked": true,
+   "date": "2026-12-21",
+   "final": "CHA 107 \u2013 PHI 96",
+   "result": "WIN"
   }
  ]
 }
