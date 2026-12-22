@@ -5759,6 +5759,60 @@
    "date": "2026-12-21",
    "final": "CHA 107 \u2013 PHI 96",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910163",
+   "game": "CHI @ MIA",
+   "market": "Moneyline",
+   "pick": "MIA ML",
+   "side": "home",
+   "line": null,
+   "price": -281,
+   "prob": 0.761,
+   "model_prob": 0.859,
+   "edge": 0.024,
+   "grade": "C",
+   "proj": "MIA 121.7 \u2013 CHI 108.2",
+   "mu_h": 121.68,
+   "mu_a": 108.23,
+   "home": "MIA",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Smith): -2.4 pts"
+   ],
+   "score": 2.38,
+   "locked": true,
+   "date": "2026-12-21",
+   "final": "MIA 128 \u2013 CHI 122",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910163",
+   "game": "CHI @ MIA",
+   "market": "Spread",
+   "pick": "MIA -7.5",
+   "side": "home",
+   "line": -7.5,
+   "price": -115,
+   "prob": 0.571,
+   "model_prob": 0.683,
+   "edge": 0.036,
+   "grade": "B",
+   "proj": "MIA 121.7 \u2013 CHI 108.2",
+   "mu_h": 121.68,
+   "mu_a": 108.23,
+   "home": "MIA",
+   "away": "CHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Smith): -2.4 pts"
+   ],
+   "score": 3.62,
+   "locked": true,
+   "date": "2026-12-21",
+   "final": "MIA 128 \u2013 CHI 122",
+   "result": "LOSS"
   }
  ]
 }
