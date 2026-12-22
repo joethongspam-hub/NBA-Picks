@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910169",
+    "game": "TOR @ WSH",
+    "player": "RJ Barrett",
+    "player_id": "4395625",
+    "team": "TOR",
+    "opp": "WSH",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 26.5,
+    "price": -110,
+    "prob": 0.643,
+    "edge": 0.119,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -110
+     ]
+    },
+    "projection": 23.0,
+    "dist": {
+     "k": "normal",
+     "sd": 5.342
+    }
+   }
+  ],
+  "hit": 0.643,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.228,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-22T16:41:48.556970-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910169",
+    "game": "TOR @ WSH",
+    "player": "Jamal Shead",
+    "player_id": "4432241",
+    "team": "TOR",
+    "opp": "WSH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 18.5,
+    "price": -108,
+    "prob": 0.61,
+    "edge": 0.091,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      18.5,
+      -108
+     ]
+    },
+    "projection": 14.8,
+    "dist": {
+     "k": "normal",
+     "sd": 7.378
+    }
+   }
+  ],
+  "hit": 0.61,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.175,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-22T16:41:48.556970-05:00"
+ }
+]
