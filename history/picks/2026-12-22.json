@@ -44,7 +44,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.342
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910169",
@@ -91,7 +92,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.378
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910170",
@@ -136,7 +138,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.974
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910169",
@@ -182,6 +185,7 @@
   "dist": {
    "k": "normal",
    "sd": 8.396
-  }
+  },
+  "locked": true
  }
 ]

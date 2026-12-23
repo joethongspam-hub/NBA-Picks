@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "TOR injuries (Barnes): -4.1 pts"
    ],
-   "score": 3.27
+   "score": 3.27,
+   "locked": true
   },
   {
    "game_id": "401910169",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "TOR injuries (Barnes): -4.1 pts"
    ],
-   "score": 2.38
+   "score": 2.38,
+   "locked": true
   }
  ]
 }
