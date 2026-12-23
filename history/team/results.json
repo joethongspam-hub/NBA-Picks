@@ -5841,6 +5841,60 @@
    "date": "2026-12-21",
    "final": "LAC 88 \u2013 DEN 126",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910169",
+   "game": "TOR @ WSH",
+   "market": "Moneyline",
+   "pick": "WSH ML",
+   "side": "home",
+   "line": null,
+   "price": -117,
+   "prob": 0.572,
+   "model_prob": 0.673,
+   "edge": 0.033,
+   "grade": "B",
+   "proj": "WSH 108.1 \u2013 TOR 102.5",
+   "mu_h": 108.13,
+   "mu_a": 102.54,
+   "home": "WSH",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "TOR injuries (Barnes): -4.1 pts"
+   ],
+   "score": 3.27,
+   "locked": true,
+   "date": "2026-12-22",
+   "final": "WSH 109 \u2013 TOR 102",
+   "result": "WIN"
+  },
+  {
+   "game_id": "401910169",
+   "game": "TOR @ WSH",
+   "market": "Spread",
+   "pick": "WSH -1.5",
+   "side": "home",
+   "line": -1.5,
+   "price": -107,
+   "prob": 0.541,
+   "model_prob": 0.628,
+   "edge": 0.024,
+   "grade": "C",
+   "proj": "WSH 108.1 \u2013 TOR 102.5",
+   "mu_h": 108.13,
+   "mu_a": 102.54,
+   "home": "WSH",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "TOR injuries (Barnes): -4.1 pts"
+   ],
+   "score": 2.38,
+   "locked": true,
+   "date": "2026-12-22",
+   "final": "WSH 109 \u2013 TOR 102",
+   "result": "WIN"
   }
  ]
 }
