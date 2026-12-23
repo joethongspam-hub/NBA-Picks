@@ -1,0 +1,262 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910172",
+    "game": "DET @ ATL",
+    "player": "Nickeil Alexander-Walker",
+    "player_id": "4278039",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 26.5,
+    "price": -107,
+    "prob": 0.648,
+    "edge": 0.131,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -107
+     ]
+    },
+    "projection": 22.3,
+    "dist": {
+     "k": "normal",
+     "sd": 6.051
+    }
+   }
+  ],
+  "hit": 0.648,
+  "payout": 1.93,
+  "odds": -107,
+  "ev": 0.254,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-23T16:36:40.238864-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910179",
+    "game": "HOU @ PHI",
+    "player": "VJ Edgecombe",
+    "player_id": "5124612",
+    "team": "PHI",
+    "opp": "HOU",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 25.5,
+    "price": -106,
+    "prob": 0.646,
+    "edge": 0.131,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      25.5,
+      -106
+     ]
+    },
+    "projection": 21.7,
+    "dist": {
+     "k": "normal",
+     "sd": 5.494
+    }
+   }
+  ],
+  "hit": 0.646,
+  "payout": 1.94,
+  "odds": -106,
+  "ev": 0.255,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-23T16:36:40.238864-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910182",
+    "game": "OKC @ NO",
+    "player": "Derik Queen",
+    "player_id": "4869780",
+    "team": "NO",
+    "opp": "OKC",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 16.5,
+    "price": -121,
+    "prob": 0.723,
+    "edge": 0.176,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      16.5,
+      -121
+     ]
+    },
+    "projection": 11.4,
+    "dist": {
+     "k": "normal",
+     "sd": 4.674
+    }
+   },
+   {
+    "game_id": "401910179",
+    "game": "HOU @ PHI",
+    "player": "Tyrese Maxey",
+    "player_id": "4431678",
+    "team": "PHI",
+    "opp": "HOU",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 32.5,
+    "price": -120,
+    "prob": 0.703,
+    "edge": 0.158,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      32.5,
+      -120
+     ]
+    },
+    "projection": 26.7,
+    "dist": {
+     "k": "normal",
+     "sd": 6.044
+    }
+   },
+   {
+    "game_id": "401910181",
+    "game": "MIN @ MIL",
+    "player": "Brayden Burries",
+    "player_id": "5082206",
+    "team": "MIL",
+    "opp": "MIN",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -124,
+    "prob": 0.666,
+    "edge": 0.112,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      27.5,
+      -124
+     ]
+    },
+    "projection": 21.3,
+    "dist": {
+     "k": "normal",
+     "sd": 8.585
+    }
+   }
+  ],
+  "hit": 0.3385,
+  "payout": 6.05,
+  "odds": 505,
+  "ev": 1.048,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-23T16:36:40.238864-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910172",
+    "game": "DET @ ATL",
+    "player": "Dyson Daniels",
+    "player_id": "4869342",
+    "team": "ATL",
+    "opp": "DET",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 26.5,
+    "price": -116,
+    "prob": 0.651,
+    "edge": 0.114,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -116
+     ]
+    },
+    "projection": 21.5,
+    "dist": {
+     "k": "normal",
+     "sd": 7.402
+    }
+   },
+   {
+    "game_id": "401910180",
+    "game": "TOR @ MEM",
+    "player": "RJ Barrett",
+    "player_id": "4395625",
+    "team": "TOR",
+    "opp": "MEM",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -120,
+    "prob": 0.659,
+    "edge": 0.114,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -120
+     ]
+    },
+    "projection": 16.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.196
+    }
+   },
+   {
+    "game_id": "401910182",
+    "game": "OKC @ NO",
+    "player": "Shai Gilgeous-Alexander",
+    "player_id": "4278073",
+    "team": "OKC",
+    "opp": "NO",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 37.5,
+    "price": -125,
+    "prob": 0.658,
+    "edge": 0.102,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      37.5,
+      -125
+     ]
+    },
+    "projection": 32.7,
+    "dist": {
+     "k": "normal",
+     "sd": 7.074
+    }
+   }
+  ],
+  "hit": 0.2823,
+  "payout": 6.14,
+  "odds": 514,
+  "ev": 0.735,
+  "type": "value",
+  "label": "Best value",
+  "made": "2026-12-23T16:36:40.238864-05:00"
+ }
+]
