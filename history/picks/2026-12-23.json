@@ -1,5 +1,334 @@
 [
  {
+  "game_id": "401910184",
+  "game": "DEN @ LAL",
+  "player": "Derrick Jones Jr.",
+  "player_id": "3936099",
+  "team": "DEN",
+  "opp": "LAL",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 7.5,
+  "line_source": "DraftKings",
+  "price": 101,
+  "projection": 10.1,
+  "prob": 0.615,
+  "edge": 0.117,
+  "score": 10.94,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "21/26",
+  "vs_opp": "4/4",
+  "minutes": 24.8,
+  "status": "ACTIVE",
+  "season_avg": 10.6,
+  "l10_avg": 12.6,
+  "reasons": [
+   "Implied team total 115.0 (high vs slate avg 112.0)",
+   "Over hit 9/10 of last 10 at 7.5",
+   "Last game: 9 (over the line)",
+   "Last 4 vs LAL: 12, 15, 16, 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 7.5,
+  "open_price": -102,
+  "books": {
+   "DraftKings": [
+    7.5,
+    101
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.74
+  }
+ },
+ {
+  "game_id": "401910184",
+  "game": "DEN @ LAL",
+  "player": "Nikola Jokic",
+  "player_id": "3112335",
+  "team": "DEN",
+  "opp": "LAL",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 43.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 39.3,
+  "prob": 0.605,
+  "edge": 0.088,
+  "score": 8.83,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/27",
+  "vs_opp": "1/3",
+  "minutes": 34.4,
+  "status": "ACTIVE",
+  "season_avg": 44.7,
+  "l10_avg": 39.7,
+  "reasons": [
+   "Implied team total 115.0 (high vs slate avg 112.0)",
+   "LAL limits assists to Cs (-5% vs expected)",
+   "Under hit 7/10 of last 10 at 43.5",
+   "Last game: 33 (under the line)",
+   "Last 3 vs LAL: 29, 54, 53"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 33.0,
+  "open_line": 43.5,
+  "open_price": -118,
+  "books": {
+   "DraftKings": [
+    43.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.66
+  }
+ },
+ {
+  "game_id": "401910185",
+  "game": "DAL @ SAC",
+  "player": "Cooper Flagg",
+  "player_id": "5041939",
+  "team": "DAL",
+  "opp": "SAC",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 44.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 39.6,
+  "prob": 0.593,
+  "edge": 0.078,
+  "score": 7.8,
+  "grade": "B",
+  "hit_l5": "1/5",
+  "hit_l10": "3/10",
+  "hit_season": "16/27",
+  "vs_opp": "3/3",
+  "minutes": 34.7,
+  "status": "ACTIVE",
+  "season_avg": 38.8,
+  "l10_avg": 48.0,
+  "reasons": [
+   "Implied team total 117.0 (high vs slate avg 112.0)",
+   "Back-to-back",
+   "Under hit 3/10 of last 10 at 44.5",
+   "Last game: 44 (under the line)",
+   "Last 3 vs SAC: 27, 34, 34"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 44.0,
+  "open_line": 45.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    44.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 11.397
+  }
+ },
+ {
+  "game_id": "401910184",
+  "game": "DEN @ LAL",
+  "player": "DeMar DeRozan",
+  "player_id": "3978",
+  "team": "DEN",
+  "opp": "LAL",
+  "stat": "PTS",
+  "side": "OVER",
+  "line": 7.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 10.5,
+  "prob": 0.601,
+  "edge": 0.086,
+  "score": 7.38,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "17/25",
+  "vs_opp": "4/5",
+  "minutes": 21.0,
+  "status": "ACTIVE",
+  "season_avg": 12.5,
+  "l10_avg": 10.7,
+  "reasons": [
+   "Implied team total 115.0 (high vs slate avg 112.0)",
+   "Over hit 7/10 of last 10 at 7.5",
+   "Last game: 9 (over the line)",
+   "Last 5 vs LAL: 4, 9, 32, 22, 21"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 6.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    7.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.54
+  }
+ },
+ {
+  "game_id": "401910186",
+  "game": "GS @ LAC",
+  "player": "Brandon Ingram",
+  "player_id": "3913176",
+  "team": "LAC",
+  "opp": "GS",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 24.5,
+  "line_source": "DraftKings",
+  "price": -109,
+  "projection": 20.0,
+  "prob": 0.618,
+  "edge": 0.096,
+  "score": 6.43,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "9/12",
+  "vs_opp": "1/3",
+  "minutes": 31.8,
+  "status": "ACTIVE",
+  "season_avg": 23.2,
+  "l10_avg": 20.7,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Under hit 7/10 of last 10 at 24.5",
+   "Last game: 9 (under the line)",
+   "Last 3 vs GS: 15, 26, 30"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 24.5,
+  "open_price": -113,
+  "books": {
+   "DraftKings": [
+    24.5,
+    -109
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.427
+  }
+ },
+ {
+  "game_id": "401910183",
+  "game": "IND @ PHX",
+  "player": "Jordan Goodwin",
+  "player_id": "4278402",
+  "team": "PHX",
+  "opp": "IND",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -115,
+  "projection": 14.8,
+  "prob": 0.598,
+  "edge": 0.063,
+  "score": 5.78,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "15/25",
+  "vs_opp": "1/2",
+  "minutes": 23.3,
+  "status": "ACTIVE",
+  "season_avg": 15.2,
+  "l10_avg": 13.3,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 17.5",
+   "Last game: 17 (under the line)",
+   "Last 2 vs IND: 10, 24"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 17.0,
+  "open_line": 16.5,
+  "open_price": -114,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -115
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.539
+  }
+ },
+ {
+  "game_id": "401910186",
+  "game": "GS @ LAC",
+  "player": "Kobe Sanders",
+  "player_id": "4702352",
+  "team": "LAC",
+  "opp": "GS",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 10.2,
+  "prob": 0.619,
+  "edge": 0.069,
+  "score": 3.97,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "20/27",
+  "vs_opp": "3/5",
+  "minutes": 23.5,
+  "status": "ACTIVE",
+  "season_avg": 10.5,
+  "l10_avg": 7.6,
+  "reasons": [
+   "Under hit 8/10 of last 10 at 13.5",
+   "Last game: 7 (under the line)",
+   "Last 5 vs GS: 2, 19, 6, 16, 11"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 13.5,
+  "open_price": -123,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.702
+  }
+ },
+ {
   "game_id": "401910182",
   "game": "OKC @ NO",
   "player": "Derik Queen",
@@ -43,7 +372,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.674
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910179",
@@ -90,7 +420,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.044
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910179",
@@ -138,7 +469,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.494
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910172",
@@ -186,7 +518,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.051
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910181",
@@ -233,7 +566,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.585
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910175",
@@ -279,7 +613,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.603
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910172",
@@ -327,54 +662,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.402
-  }
- },
- {
-  "game_id": "401910184",
-  "game": "DEN @ LAL",
-  "player": "Derrick Jones Jr.",
-  "player_id": "3936099",
-  "team": "DEN",
-  "opp": "LAL",
-  "stat": "PR",
-  "side": "OVER",
-  "line": 11.5,
-  "line_source": "DraftKings",
-  "price": -101,
-  "projection": 14.2,
-  "prob": 0.599,
-  "edge": 0.096,
-  "score": 8.97,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "9/10",
-  "hit_season": "19/26",
-  "vs_opp": "4/4",
-  "minutes": 24.8,
-  "status": "ACTIVE",
-  "season_avg": 14.9,
-  "l10_avg": 17.7,
-  "reasons": [
-   "Implied team total 115.5 (high vs slate avg 111.9)",
-   "Over hit 9/10 of last 10 at 11.5",
-   "Last game: 20 (over the line)",
-   "Last 4 vs LAL: 15, 20, 20, 21"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 20.0,
-  "open_line": 11.5,
-  "open_price": -105,
-  "books": {
-   "DraftKings": [
-    11.5,
-    -101
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 5.54
-  }
+  "locked": true
  },
  {
   "game_id": "401910180",
@@ -423,7 +712,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.196
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910182",
@@ -469,7 +759,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.636
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910179",
@@ -517,7 +808,8 @@
   "dist": {
    "k": "normal",
    "sd": 9.147
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910178",
@@ -564,7 +856,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.347
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910182",
@@ -612,7 +905,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.074
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910178",
@@ -659,54 +953,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.172
-  }
- },
- {
-  "game_id": "401910184",
-  "game": "DEN @ LAL",
-  "player": "DeMar DeRozan",
-  "player_id": "3978",
-  "team": "DEN",
-  "opp": "LAL",
-  "stat": "PTS",
-  "side": "OVER",
-  "line": 7.5,
-  "line_source": "DraftKings",
-  "price": -104,
-  "projection": 10.5,
-  "prob": 0.599,
-  "edge": 0.09,
-  "score": 7.67,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "17/25",
-  "vs_opp": "4/5",
-  "minutes": 21.0,
-  "status": "ACTIVE",
-  "season_avg": 12.5,
-  "l10_avg": 10.7,
-  "reasons": [
-   "Implied team total 115.5 (high vs slate avg 111.9)",
-   "Over hit 7/10 of last 10 at 7.5",
-   "Last game: 9 (over the line)",
-   "Last 5 vs LAL: 4, 9, 32, 22, 21"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 9.0,
-  "open_line": 6.5,
-  "open_price": -116,
-  "books": {
-   "DraftKings": [
-    7.5,
-    -104
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.548
-  }
+  "locked": true
  },
  {
   "game_id": "401910182",
@@ -753,7 +1001,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.875
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910182",
@@ -800,7 +1049,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.929
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910182",
@@ -846,7 +1096,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.958
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910179",
@@ -892,7 +1143,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.538
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910172",
@@ -939,7 +1191,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.334
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910181",
@@ -987,7 +1240,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.356
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910175",
@@ -1035,7 +1289,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.304
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910175",
@@ -1081,55 +1336,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.445
-  }
- },
- {
-  "game_id": "401910184",
-  "game": "DEN @ LAL",
-  "player": "Nikola Jokic",
-  "player_id": "3112335",
-  "team": "DEN",
-  "opp": "LAL",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 43.5,
-  "line_source": "DraftKings",
-  "price": -115,
-  "projection": 39.4,
-  "prob": 0.61,
-  "edge": 0.075,
-  "score": 7.51,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "15/27",
-  "vs_opp": "1/3",
-  "minutes": 34.4,
-  "status": "ACTIVE",
-  "season_avg": 44.7,
-  "l10_avg": 39.7,
-  "reasons": [
-   "Implied team total 115.5 (high vs slate avg 111.9)",
-   "LAL limits assists to Cs (-5% vs expected)",
-   "Under hit 7/10 of last 10 at 43.5",
-   "Last game: 33 (under the line)",
-   "Last 3 vs LAL: 29, 54, 53"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 33.0,
-  "open_line": 43.5,
-  "open_price": -118,
-  "books": {
-   "DraftKings": [
-    43.5,
-    -115
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 8.668
-  }
+  "locked": true
  },
  {
   "game_id": "401910180",
@@ -1177,7 +1385,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.3
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910180",
@@ -1223,7 +1432,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.148
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910180",
@@ -1271,195 +1481,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.306
-  }
- },
- {
-  "game_id": "401910183",
-  "game": "IND @ PHX",
-  "player": "Andrew Nembhard",
-  "player_id": "4395712",
-  "team": "IND",
-  "opp": "PHX",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 25.5,
-  "line_source": "DraftKings",
-  "price": -106,
-  "projection": 22.4,
-  "prob": 0.604,
-  "edge": 0.09,
-  "score": 7.08,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "9/10",
-  "hit_season": "16/25",
-  "vs_opp": "1/2",
-  "minutes": 32.5,
-  "status": "ACTIVE",
-  "season_avg": 24.6,
-  "l10_avg": 20.3,
-  "reasons": [
-   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Under hit 9/10 of last 10 at 25.5",
-   "Last game: 23 (under the line)",
-   "Last 2 vs PHX: 25, 31"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 23.0,
-  "open_line": 25.5,
-  "open_price": -110,
-  "books": {
-   "DraftKings": [
-    25.5,
-    -106
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.396
-  }
- },
- {
-  "game_id": "401910185",
-  "game": "DAL @ SAC",
-  "player": "Cooper Flagg",
-  "player_id": "5041939",
-  "team": "DAL",
-  "opp": "SAC",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 44.5,
-  "line_source": "DraftKings",
-  "price": -115,
-  "projection": 39.7,
-  "prob": 0.598,
-  "edge": 0.063,
-  "score": 6.3,
-  "grade": "B",
-  "hit_l5": "1/5",
-  "hit_l10": "3/10",
-  "hit_season": "16/27",
-  "vs_opp": "3/3",
-  "minutes": 34.7,
-  "status": "ACTIVE",
-  "season_avg": 38.8,
-  "l10_avg": 48.0,
-  "reasons": [
-   "Implied team total 118.0 (high vs slate avg 111.9)",
-   "Back-to-back",
-   "Under hit 3/10 of last 10 at 44.5",
-   "Last game: 44 (under the line)",
-   "Last 3 vs SAC: 27, 34, 34"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 44.0,
-  "open_line": 45.5,
-  "open_price": -119,
-  "books": {
-   "DraftKings": [
-    44.5,
-    -115
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 11.416
-  }
- },
- {
-  "game_id": "401910186",
-  "game": "GS @ LAC",
-  "player": "Brandon Ingram",
-  "player_id": "3913176",
-  "team": "LAC",
-  "opp": "GS",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 24.5,
-  "line_source": "DraftKings",
-  "price": -112,
-  "projection": 20.0,
-  "prob": 0.619,
-  "edge": 0.091,
-  "score": 6.11,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "9/12",
-  "vs_opp": "1/3",
-  "minutes": 31.8,
-  "status": "ACTIVE",
-  "season_avg": 23.2,
-  "l10_avg": 20.7,
-  "reasons": [
-   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Under hit 7/10 of last 10 at 24.5",
-   "Last game: 9 (under the line)",
-   "Last 3 vs GS: 15, 26, 30"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 9.0,
-  "open_line": 24.5,
-  "open_price": -113,
-  "books": {
-   "DraftKings": [
-    24.5,
-    -112
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 8.428
-  }
- },
- {
-  "game_id": "401910186",
-  "game": "GS @ LAC",
-  "player": "Kobe Sanders",
-  "player_id": "4702352",
-  "team": "LAC",
-  "opp": "GS",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 13.5,
-  "line_source": "DraftKings",
-  "price": -117,
-  "projection": 10.2,
-  "prob": 0.615,
-  "edge": 0.075,
-  "score": 4.33,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "20/27",
-  "vs_opp": "3/5",
-  "minutes": 23.5,
-  "status": "ACTIVE",
-  "season_avg": 10.5,
-  "l10_avg": 7.6,
-  "reasons": [
-   "Under hit 8/10 of last 10 at 13.5",
-   "Last game: 7 (under the line)",
-   "Last 5 vs GS: 2, 19, 6, 16, 11"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 7.0,
-  "open_line": 13.5,
-  "open_price": -123,
-  "books": {
-   "DraftKings": [
-    13.5,
-    -117
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.702
-  }
+  "locked": true
  },
  {
   "game_id": "401910173",
@@ -1506,7 +1529,8 @@
   "dist": {
    "k": "normal",
    "sd": 2.597
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910174",
@@ -1553,6 +1577,7 @@
   "dist": {
    "k": "normal",
    "sd": 3.815
-  }
+  },
+  "locked": true
  }
 ]
