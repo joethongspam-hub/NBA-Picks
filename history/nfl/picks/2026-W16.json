@@ -1,0 +1,401 @@
+{
+ "made": "2026-12-24T20:18:16.931574-05:00",
+ "picks": [
+  {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "player": "Jonah Coleman",
+   "player_id": "4702555",
+   "team": "DEN",
+   "opp": "BUF",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 1.5,
+   "line_source": "6 books",
+   "price": -130,
+   "projection": 3.2,
+   "prob": 0.708,
+   "edge": 0.143,
+   "score": 14.28,
+   "grade": "A",
+   "hit_l5": "3/5",
+   "hit_l10": "7/9",
+   "hit_season": "7/9",
+   "vs_opp": "0/0",
+   "minutes": 17.3,
+   "status": "ACTIVE",
+   "season_avg": 3.4,
+   "l10_avg": 3.5,
+   "reasons": [
+    "Weather: wind 7 mph: passing trimmed 2%",
+    "Over hit 3/5 last 5, 7/9 last 10 at 1.5",
+    "Last game: 4 (over the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 4.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     1.5,
+     -132
+    ],
+    "FanDuel": [
+     1.5,
+     -130
+    ],
+    "BetMGM": [
+     1.5,
+     -145
+    ],
+    "BetOnline.ag": [
+     1.5,
+     -132
+    ],
+    "BetRivers": [
+     1.5,
+     -139
+    ],
+    "Bovada": [
+     1.5,
+     -135
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 3.364
+   }
+  },
+  {
+   "game_id": "401873141",
+   "game": "GB @ CHI",
+   "player": "Josh Jacobs",
+   "player_id": "4047365",
+   "team": "GB",
+   "opp": "CHI",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 3.5,
+   "line_source": "6 books",
+   "price": -153,
+   "projection": 2.5,
+   "prob": 0.696,
+   "edge": 0.091,
+   "score": 9.08,
+   "grade": "A",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "4/6",
+   "vs_opp": "3/3",
+   "minutes": 18.7,
+   "status": "ACTIVE",
+   "season_avg": 2.7,
+   "l10_avg": 1.8,
+   "reasons": [
+    "Weather: wind 13 mph (gusts 27): passing trimmed 9%",
+    "Under hit 4/5 last 5, 8/10 last 10 at 3.5",
+    "Last game: 1 (under the line)",
+    "Last 3 vs CHI: 1, 2, 2"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 1.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     3.5,
+     -153
+    ],
+    "FanDuel": [
+     3.5,
+     -194
+    ],
+    "BetMGM": [
+     2.5,
+     125
+    ],
+    "BetOnline.ag": [
+     3.5,
+     -167
+    ],
+    "Bovada": [
+     3.5,
+     -160
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 2.591
+   }
+  },
+  {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "player": "Troy Franklin",
+   "player_id": "4431280",
+   "team": "DEN",
+   "opp": "BUF",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 0.5,
+   "line_source": "6 books",
+   "price": -190,
+   "projection": 1.7,
+   "prob": 0.746,
+   "edge": 0.09,
+   "score": 9.03,
+   "grade": "A",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "10/14",
+   "vs_opp": "0/1",
+   "minutes": 3.1,
+   "status": "ACTIVE",
+   "season_avg": 1.7,
+   "l10_avg": 1.8,
+   "reasons": [
+    "Weather: wind 7 mph: passing trimmed 2%",
+    "Over hit 4/5 last 5, 8/10 last 10 at 0.5",
+    "Last game: 4 (over the line)",
+    "Last 1 vs BUF: 0"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 4.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     0.5,
+     -223
+    ],
+    "FanDuel": [
+     0.5,
+     -198
+    ],
+    "BetMGM": [
+     0.5,
+     -190
+    ],
+    "BetOnline.ag": [
+     0.5,
+     -208
+    ],
+    "BetRivers": [
+     0.5,
+     -215
+    ],
+    "Bovada": [
+     0.5,
+     -230
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 1.819
+   }
+  },
+  {
+   "game_id": "401873143",
+   "game": "LAR @ SEA",
+   "player": "Tyler Higbee",
+   "player_id": "2573401",
+   "team": "LAR",
+   "opp": "SEA",
+   "stat": "REC_YDS",
+   "side": "UNDER",
+   "line": 27.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 23.2,
+   "prob": 0.611,
+   "edge": 0.081,
+   "score": 8.1,
+   "grade": "A",
+   "hit_l5": "3/5",
+   "hit_l10": "7/10",
+   "hit_season": "9/14",
+   "vs_opp": "2/2",
+   "minutes": 3.9,
+   "status": "ACTIVE",
+   "season_avg": 28.0,
+   "l10_avg": 22.0,
+   "reasons": [
+    "Weather: wind 7 mph: passing trimmed 3%",
+    "SEA limits receiving yards to TEs (-7%)",
+    "Implied team total 17.5 (low vs avg 22.8)",
+    "Under hit 3/5 last 5, 7/10 last 10 at 27.5",
+    "Last game: 4 (under the line)",
+    "Last 2 vs SEA: 12, 23"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 4.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     26.5,
+     -109
+    ],
+    "FanDuel": [
+     27.5,
+     -113
+    ],
+    "BetMGM": [
+     27.5,
+     -115
+    ],
+    "BetOnline.ag": [
+     27.5,
+     -114
+    ],
+    "BetRivers": [
+     27.5,
+     -120
+    ],
+    "Bovada": [
+     26.5,
+     -110
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.76
+   }
+  },
+  {
+   "game_id": "401873142",
+   "game": "BUF @ DEN",
+   "player": "Dalton Kincaid",
+   "player_id": "4385690",
+   "team": "BUF",
+   "opp": "DEN",
+   "stat": "REC_YDS",
+   "side": "UNDER",
+   "line": 41.5,
+   "line_source": "6 books",
+   "price": -113,
+   "projection": 39.4,
+   "prob": 0.576,
+   "edge": 0.046,
+   "score": 4.55,
+   "grade": "C",
+   "hit_l5": "4/5",
+   "hit_l10": "8/10",
+   "hit_season": "9/13",
+   "vs_opp": "0/1",
+   "minutes": 4.2,
+   "status": "ACTIVE",
+   "season_avg": 45.9,
+   "l10_avg": 24.5,
+   "reasons": [
+    "Weather: wind 7 mph: passing trimmed 2%",
+    "Implied team total 27.8 (high vs avg 22.8)",
+    "Under hit 4/5 last 5, 8/10 last 10 at 41.5",
+    "Last game: 6 (under the line)",
+    "Last 1 vs DEN: 83"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 6.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     42.5,
+     -113
+    ],
+    "FanDuel": [
+     41.5,
+     -113
+    ],
+    "BetMGM": [
+     38.5,
+     -115
+    ],
+    "BetOnline.ag": [
+     42.5,
+     -114
+    ],
+    "BetRivers": [
+     40.5,
+     -115
+    ],
+    "Bovada": [
+     42.5,
+     -115
+    ]
+   },
+   "dist": {
+    "k": "gamma",
+    "cv": 0.753
+   }
+  },
+  {
+   "game_id": "401873141",
+   "game": "GB @ CHI",
+   "player": "Kyle Monangai",
+   "player_id": "4608686",
+   "team": "CHI",
+   "opp": "GB",
+   "stat": "REC",
+   "side": "UNDER",
+   "line": 1.5,
+   "line_source": "6 books",
+   "price": -183,
+   "projection": 1.0,
+   "prob": 0.683,
+   "edge": 0.037,
+   "score": 3.67,
+   "grade": "C",
+   "hit_l5": "5/5",
+   "hit_l10": "7/10",
+   "hit_season": "7/9",
+   "vs_opp": "2/3",
+   "minutes": 13.8,
+   "status": "ACTIVE",
+   "season_avg": 1.1,
+   "l10_avg": 1.0,
+   "reasons": [
+    "Weather: wind 13 mph (gusts 27): passing trimmed 9%",
+    "Under hit 5/5 last 5, 7/10 last 10 at 1.5",
+    "Last game: 1 (under the line)",
+    "Last 3 vs GB: 1, 3, 1"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 1.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     1.5,
+     -183
+    ],
+    "FanDuel": [
+     1.5,
+     -210
+    ],
+    "BetMGM": [
+     0.5,
+     170
+    ],
+    "BetOnline.ag": [
+     1.5,
+     -192
+    ],
+    "Bovada": [
+     1.5,
+     -185
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 1.083
+   }
+  }
+ ]
+}

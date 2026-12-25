@@ -1,0 +1,208 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401873143",
+    "game": "LAR @ SEA",
+    "player": "Tyler Higbee",
+    "player_id": "2573401",
+    "team": "LAR",
+    "opp": "SEA",
+    "stat": "REC_YDS",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -113,
+    "prob": 0.611,
+    "edge": 0.081,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -109
+     ],
+     "FanDuel": [
+      27.5,
+      -113
+     ],
+     "BetMGM": [
+      27.5,
+      -115
+     ],
+     "BetOnline.ag": [
+      27.5,
+      -114
+     ],
+     "BetRivers": [
+      27.5,
+      -120
+     ],
+     "Bovada": [
+      26.5,
+      -110
+     ]
+    },
+    "projection": 23.2,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.76
+    }
+   }
+  ],
+  "hit": 0.611,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.152,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-24T20:18:16.931574-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401873141",
+    "game": "GB @ CHI",
+    "player": "Josh Jacobs",
+    "player_id": "4047365",
+    "team": "GB",
+    "opp": "CHI",
+    "stat": "REC",
+    "side": "UNDER",
+    "line": 3.5,
+    "price": -153,
+    "prob": 0.696,
+    "edge": 0.091,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      3.5,
+      -153
+     ],
+     "FanDuel": [
+      3.5,
+      -194
+     ],
+     "BetMGM": [
+      2.5,
+      125
+     ],
+     "BetOnline.ag": [
+      3.5,
+      -167
+     ],
+     "Bovada": [
+      3.5,
+      -160
+     ]
+    },
+    "projection": 2.5,
+    "dist": {
+     "k": "count",
+     "var": 2.591
+    }
+   },
+   {
+    "game_id": "401873142",
+    "game": "BUF @ DEN",
+    "player": "Troy Franklin",
+    "player_id": "4431280",
+    "team": "DEN",
+    "opp": "BUF",
+    "stat": "REC",
+    "side": "OVER",
+    "line": 0.5,
+    "price": -190,
+    "prob": 0.746,
+    "edge": 0.09,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      0.5,
+      -223
+     ],
+     "FanDuel": [
+      0.5,
+      -198
+     ],
+     "BetMGM": [
+      0.5,
+      -190
+     ],
+     "BetOnline.ag": [
+      0.5,
+      -208
+     ],
+     "BetRivers": [
+      0.5,
+      -215
+     ],
+     "Bovada": [
+      0.5,
+      -230
+     ]
+    },
+    "projection": 1.7,
+    "dist": {
+     "k": "count",
+     "var": 1.819
+    }
+   },
+   {
+    "game_id": "401873143",
+    "game": "LAR @ SEA",
+    "player": "Tyler Higbee",
+    "player_id": "2573401",
+    "team": "LAR",
+    "opp": "SEA",
+    "stat": "REC_YDS",
+    "side": "UNDER",
+    "line": 27.5,
+    "price": -113,
+    "prob": 0.611,
+    "edge": 0.081,
+    "grade": "A",
+    "line_source": "6 books",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -109
+     ],
+     "FanDuel": [
+      27.5,
+      -113
+     ],
+     "BetMGM": [
+      27.5,
+      -115
+     ],
+     "BetOnline.ag": [
+      27.5,
+      -114
+     ],
+     "BetRivers": [
+      27.5,
+      -120
+     ],
+     "Bovada": [
+      26.5,
+      -110
+     ]
+    },
+    "projection": 23.2,
+    "dist": {
+     "k": "gamma",
+     "cv": 0.76
+    }
+   }
+  ],
+  "hit": 0.3172,
+  "payout": 4.76,
+  "odds": 376,
+  "ev": 0.509,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-24T20:18:16.931574-05:00"
+ }
+]
