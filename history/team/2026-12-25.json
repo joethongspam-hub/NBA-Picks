@@ -1,0 +1,29 @@
+{
+ "made": "2026-12-25T16:38:26.616286-05:00",
+ "picks": [
+  {
+   "game_id": "401909099",
+   "game": "PHI @ LAL",
+   "market": "Spread",
+   "pick": "PHI +1.5",
+   "side": "away",
+   "line": -1.5,
+   "price": -104,
+   "prob": 0.545,
+   "model_prob": 0.654,
+   "edge": 0.036,
+   "grade": "B",
+   "proj": "LAL 100.5 \u2013 PHI 103.9",
+   "mu_h": 100.47,
+   "mu_a": 103.93,
+   "home": "LAL",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAL injuries (Doncic): -6.8 pts",
+    "PHI injuries (Embiid): -3.3 pts"
+   ],
+   "score": 3.56
+  }
+ ]
+}
