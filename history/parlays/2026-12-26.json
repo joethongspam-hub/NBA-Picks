@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910194",
+    "game": "MEM @ LAC",
+    "player": "Brandon Ingram",
+    "player_id": "3913176",
+    "team": "LAC",
+    "opp": "MEM",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -114,
+    "prob": 0.658,
+    "edge": 0.126,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -114
+     ]
+    },
+    "projection": 18.7,
+    "dist": {
+     "k": "normal",
+     "sd": 8.015
+    }
+   }
+  ],
+  "hit": 0.658,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.235,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-26T15:29:31.221416-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910193",
+    "game": "PHX @ DAL",
+    "player": "Morez Johnson Jr.",
+    "player_id": "4873153",
+    "team": "DAL",
+    "opp": "PHX",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 21.5,
+    "price": -114,
+    "prob": 0.646,
+    "edge": 0.113,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      21.5,
+      -114
+     ]
+    },
+    "projection": 16.2,
+    "dist": {
+     "k": "normal",
+     "sd": 8.021
+    }
+   }
+  ],
+  "hit": 0.646,
+  "payout": 1.88,
+  "odds": -114,
+  "ev": 0.213,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-26T15:29:31.221416-05:00"
+ }
+]

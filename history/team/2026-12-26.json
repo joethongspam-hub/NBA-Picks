@@ -1,0 +1,146 @@
+{
+ "made": "2026-12-26T15:29:31.221416-05:00",
+ "picks": [
+  {
+   "game_id": "401910190",
+   "game": "NO @ BKN",
+   "market": "Spread",
+   "pick": "NO +1.5",
+   "side": "away",
+   "line": -1.5,
+   "price": -107,
+   "prob": 0.536,
+   "model_prob": 0.615,
+   "edge": 0.019,
+   "grade": "C",
+   "proj": "BKN 111.6 \u2013 NO 113.8",
+   "mu_h": 111.64,
+   "mu_a": 113.78,
+   "home": "BKN",
+   "away": "NO",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 1.9
+  },
+  {
+   "game_id": "401910191",
+   "game": "TOR @ ORL",
+   "market": "Moneyline",
+   "pick": "ORL ML",
+   "side": "home",
+   "line": null,
+   "price": -161,
+   "prob": 0.637,
+   "model_prob": 0.72,
+   "edge": 0.02,
+   "grade": "C",
+   "proj": "ORL 105.1 \u2013 TOR 97.8",
+   "mu_h": 105.06,
+   "mu_a": 97.79,
+   "home": "ORL",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "ORL injuries (Bitadze): -1.1 pts",
+    "TOR injuries (Barnes, Poeltl): -2.5 pts"
+   ],
+   "score": 2.04
+  },
+  {
+   "game_id": "401910192",
+   "game": "DET @ CHI",
+   "market": "Spread",
+   "pick": "CHI +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -112,
+   "prob": 0.584,
+   "model_prob": 0.731,
+   "edge": 0.055,
+   "grade": "A",
+   "proj": "CHI 107.3 \u2013 DET 104.1",
+   "mu_h": 107.33,
+   "mu_a": 104.14,
+   "home": "CHI",
+   "away": "DET",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "CHI injuries (Smith, Williams): -2.6 pts",
+    "DET injuries (Duren): -0.6 pts"
+   ],
+   "score": 5.53
+  },
+  {
+   "game_id": "401910193",
+   "game": "PHX @ DAL",
+   "market": "Moneyline",
+   "pick": "DAL ML",
+   "side": "home",
+   "line": null,
+   "price": -140,
+   "prob": 0.605,
+   "model_prob": 0.688,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "DAL 107.2 \u2013 PHX 101.1",
+   "mu_h": 107.19,
+   "mu_a": 101.05,
+   "home": "DAL",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DAL injuries (Irving): -0.9 pts",
+    "PHX injuries (Brooks): -1.9 pts"
+   ],
+   "score": 2.21
+  },
+  {
+   "game_id": "401910193",
+   "game": "PHX @ DAL",
+   "market": "Spread",
+   "pick": "DAL -2.5",
+   "side": "home",
+   "line": -2.5,
+   "price": -108,
+   "prob": 0.537,
+   "model_prob": 0.614,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "DAL 107.2 \u2013 PHX 101.1",
+   "mu_h": 107.19,
+   "mu_a": 101.05,
+   "home": "DAL",
+   "away": "PHX",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DAL injuries (Irving): -0.9 pts",
+    "PHX injuries (Brooks): -1.9 pts"
+   ],
+   "score": 1.8
+  },
+  {
+   "game_id": "401910194",
+   "game": "MEM @ LAC",
+   "market": "Spread",
+   "pick": "MEM -9.5",
+   "side": "away",
+   "line": 9.5,
+   "price": -104,
+   "prob": 0.529,
+   "model_prob": 0.608,
+   "edge": 0.019,
+   "grade": "C",
+   "proj": "LAC 98.8 \u2013 MEM 111.7",
+   "mu_h": 98.81,
+   "mu_a": 111.73,
+   "home": "LAC",
+   "away": "MEM",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAC injuries (Garland, Jackson): -4.4 pts"
+   ],
+   "score": 1.95
+  }
+ ]
+}
