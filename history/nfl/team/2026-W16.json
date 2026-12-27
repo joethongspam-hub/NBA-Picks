@@ -19,7 +19,8 @@
    "home": "IND",
    "away": "CIN",
    "notes": [],
-   "score": 8.79
+   "score": 8.79,
+   "locked": true
   },
   {
    "game_id": "401873145",
@@ -39,7 +40,8 @@
    "home": "IND",
    "away": "CIN",
    "notes": [],
-   "score": 5.92
+   "score": 5.92,
+   "locked": true
   },
   {
    "game_id": "401873145",
@@ -59,7 +61,8 @@
    "home": "IND",
    "away": "CIN",
    "notes": [],
-   "score": 2.13
+   "score": 2.13,
+   "locked": true
   },
   {
    "game_id": "401873147",
@@ -79,7 +82,8 @@
    "home": "MIN",
    "away": "WSH",
    "notes": [],
-   "score": 2.37
+   "score": 2.37,
+   "locked": true
   },
   {
    "game_id": "401873148",
@@ -99,7 +103,8 @@
    "home": "NO",
    "away": "ARI",
    "notes": [],
-   "score": 2.08
+   "score": 2.08,
+   "locked": true
   },
   {
    "game_id": "401873151",
@@ -119,7 +124,8 @@
    "home": "NYJ",
    "away": "NE",
    "notes": [],
-   "score": 5.28
+   "score": 5.28,
+   "locked": true
   },
   {
    "game_id": "401873151",
@@ -139,7 +145,8 @@
    "home": "NYJ",
    "away": "NE",
    "notes": [],
-   "score": 4.77
+   "score": 4.77,
+   "locked": true
   },
   {
    "game_id": "401873151",
@@ -159,7 +166,8 @@
    "home": "NYJ",
    "away": "NE",
    "notes": [],
-   "score": 2.71
+   "score": 2.71,
+   "locked": true
   }
  ]
 }
