@@ -21,7 +21,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 1.9
+   "score": 1.9,
+   "locked": true
   },
   {
    "game_id": "401910191",
@@ -45,7 +46,8 @@
     "ORL injuries (Bitadze): -1.1 pts",
     "TOR injuries (Barnes, Poeltl): -2.5 pts"
    ],
-   "score": 2.04
+   "score": 2.04,
+   "locked": true
   },
   {
    "game_id": "401910192",
@@ -54,14 +56,14 @@
    "pick": "CHI +4.5",
    "side": "home",
    "line": 4.5,
-   "price": -112,
-   "prob": 0.584,
-   "model_prob": 0.731,
-   "edge": 0.055,
+   "price": -106,
+   "prob": 0.575,
+   "model_prob": 0.73,
+   "edge": 0.06,
    "grade": "A",
    "proj": "CHI 107.3 \u2013 DET 104.1",
-   "mu_h": 107.33,
-   "mu_a": 104.14,
+   "mu_h": 107.3,
+   "mu_a": 104.13,
    "home": "CHI",
    "away": "DET",
    "notes": [
@@ -69,7 +71,7 @@
     "CHI injuries (Smith, Williams): -2.6 pts",
     "DET injuries (Duren): -0.6 pts"
    ],
-   "score": 5.53
+   "score": 6.04
   },
   {
    "game_id": "401910193",
@@ -78,13 +80,13 @@
    "pick": "DAL ML",
    "side": "home",
    "line": null,
-   "price": -140,
-   "prob": 0.605,
-   "model_prob": 0.688,
-   "edge": 0.022,
+   "price": -146,
+   "prob": 0.612,
+   "model_prob": 0.691,
+   "edge": 0.019,
    "grade": "C",
-   "proj": "DAL 107.2 \u2013 PHX 101.1",
-   "mu_h": 107.19,
+   "proj": "DAL 107.3 \u2013 PHX 101.1",
+   "mu_h": 107.3,
    "mu_a": 101.05,
    "home": "DAL",
    "away": "PHX",
@@ -93,31 +95,7 @@
     "DAL injuries (Irving): -0.9 pts",
     "PHX injuries (Brooks): -1.9 pts"
    ],
-   "score": 2.21
-  },
-  {
-   "game_id": "401910193",
-   "game": "PHX @ DAL",
-   "market": "Spread",
-   "pick": "DAL -2.5",
-   "side": "home",
-   "line": -2.5,
-   "price": -108,
-   "prob": 0.537,
-   "model_prob": 0.614,
-   "edge": 0.018,
-   "grade": "C",
-   "proj": "DAL 107.2 \u2013 PHX 101.1",
-   "mu_h": 107.19,
-   "mu_a": 101.05,
-   "home": "DAL",
-   "away": "PHX",
-   "notes": [
-    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "DAL injuries (Irving): -0.9 pts",
-    "PHX injuries (Brooks): -1.9 pts"
-   ],
-   "score": 1.8
+   "score": 1.88
   },
   {
    "game_id": "401910194",
@@ -126,21 +104,21 @@
    "pick": "MEM -9.5",
    "side": "away",
    "line": 9.5,
-   "price": -104,
-   "prob": 0.529,
+   "price": -109,
+   "prob": 0.537,
    "model_prob": 0.608,
-   "edge": 0.019,
+   "edge": 0.015,
    "grade": "C",
    "proj": "LAC 98.8 \u2013 MEM 111.7",
-   "mu_h": 98.81,
-   "mu_a": 111.73,
+   "mu_h": 98.8,
+   "mu_a": 111.74,
    "home": "LAC",
    "away": "MEM",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "LAC injuries (Garland, Jackson): -4.4 pts"
    ],
-   "score": 1.95
+   "score": 1.5
   }
  ]
 }

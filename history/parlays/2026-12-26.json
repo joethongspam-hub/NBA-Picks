@@ -4,6 +4,44 @@
    {
     "game_id": "401910194",
     "game": "MEM @ LAC",
+    "player": "Keaton Wagler",
+    "player_id": "5254165",
+    "team": "LAC",
+    "opp": "MEM",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -110,
+    "prob": 0.658,
+    "edge": 0.134,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -110
+     ]
+    },
+    "projection": 17.8,
+    "dist": {
+     "k": "normal",
+     "sd": 6.306
+    }
+   }
+  ],
+  "hit": 0.658,
+  "payout": 1.91,
+  "odds": -110,
+  "ev": 0.256,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-26T19:55:18.086538-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910194",
+    "game": "MEM @ LAC",
     "player": "Brandon Ingram",
     "player_id": "3913176",
     "team": "LAC",
@@ -13,7 +51,7 @@
     "line": 24.5,
     "price": -114,
     "prob": 0.658,
-    "edge": 0.126,
+    "edge": 0.125,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
@@ -25,7 +63,7 @@
     "projection": 18.7,
     "dist": {
      "k": "normal",
-     "sd": 8.015
+     "sd": 8.018
     }
    }
   ],
@@ -33,46 +71,8 @@
   "payout": 1.88,
   "odds": -114,
   "ev": 0.235,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-26T15:29:31.221416-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910193",
-    "game": "PHX @ DAL",
-    "player": "Morez Johnson Jr.",
-    "player_id": "4873153",
-    "team": "DAL",
-    "opp": "PHX",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 21.5,
-    "price": -114,
-    "prob": 0.646,
-    "edge": 0.113,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      21.5,
-      -114
-     ]
-    },
-    "projection": 16.2,
-    "dist": {
-     "k": "normal",
-     "sd": 8.021
-    }
-   }
-  ],
-  "hit": 0.646,
-  "payout": 1.88,
-  "odds": -114,
-  "ev": 0.213,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-26T15:29:31.221416-05:00"
+  "made": "2026-12-26T19:55:18.086538-05:00"
  }
 ]
