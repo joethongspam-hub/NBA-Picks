@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910201",
+    "game": "POR @ DET",
+    "player": "Paul Reed",
+    "player_id": "4278562",
+    "team": "DET",
+    "opp": "POR",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 23.5,
+    "price": -105,
+    "prob": 0.757,
+    "edge": 0.245,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      23.5,
+      -105
+     ]
+    },
+    "projection": 14.9,
+    "dist": {
+     "k": "normal",
+     "sd": 5.469
+    }
+   }
+  ],
+  "hit": 0.757,
+  "payout": 1.95,
+  "odds": -105,
+  "ev": 0.478,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-27T16:02:55.885187-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910205",
+    "game": "PHI @ LAC",
+    "player": "Keaton Wagler",
+    "player_id": "5254165",
+    "team": "LAC",
+    "opp": "PHI",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -109,
+    "prob": 0.672,
+    "edge": 0.15,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -109
+     ]
+    },
+    "projection": 17.4,
+    "dist": {
+     "k": "normal",
+     "sd": 6.22
+    }
+   }
+  ],
+  "hit": 0.672,
+  "payout": 1.92,
+  "odds": -109,
+  "ev": 0.289,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-27T16:02:55.885187-05:00"
+ }
+]
