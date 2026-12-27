@@ -71,7 +71,8 @@
     "CHI injuries (Smith, Williams): -2.6 pts",
     "DET injuries (Duren): -0.6 pts"
    ],
-   "score": 6.04
+   "score": 6.04,
+   "locked": true
   },
   {
    "game_id": "401910193",
@@ -95,7 +96,8 @@
     "DAL injuries (Irving): -0.9 pts",
     "PHX injuries (Brooks): -1.9 pts"
    ],
-   "score": 1.88
+   "score": 1.88,
+   "locked": true
   },
   {
    "game_id": "401910194",

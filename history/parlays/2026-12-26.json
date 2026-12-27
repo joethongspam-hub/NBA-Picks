@@ -4,75 +4,37 @@
    {
     "game_id": "401910194",
     "game": "MEM @ LAC",
-    "player": "Keaton Wagler",
-    "player_id": "5254165",
-    "team": "LAC",
-    "opp": "MEM",
-    "stat": "PRA",
-    "side": "UNDER",
-    "line": 22.5,
-    "price": -110,
-    "prob": 0.658,
-    "edge": 0.134,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      22.5,
-      -110
-     ]
-    },
-    "projection": 17.8,
-    "dist": {
-     "k": "normal",
-     "sd": 6.306
-    }
-   }
-  ],
-  "hit": 0.658,
-  "payout": 1.91,
-  "odds": -110,
-  "ev": 0.256,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-26T19:55:18.086538-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910194",
-    "game": "MEM @ LAC",
     "player": "Brandon Ingram",
     "player_id": "3913176",
     "team": "LAC",
     "opp": "MEM",
     "stat": "PR",
     "side": "UNDER",
-    "line": 24.5,
-    "price": -114,
-    "prob": 0.658,
-    "edge": 0.125,
-    "grade": "A",
+    "line": 23.5,
+    "price": -108,
+    "prob": 0.628,
+    "edge": 0.109,
+    "grade": "B",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      24.5,
-      -114
+      23.5,
+      -108
      ]
     },
-    "projection": 18.7,
+    "projection": 18.8,
     "dist": {
      "k": "normal",
-     "sd": 8.018
+     "sd": 8.024
     }
    }
   ],
-  "hit": 0.658,
-  "payout": 1.88,
-  "odds": -114,
-  "ev": 0.235,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-26T19:55:18.086538-05:00"
+  "hit": 0.628,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.209,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-26T21:51:48.733744-05:00"
  }
 ]

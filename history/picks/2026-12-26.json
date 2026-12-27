@@ -12,9 +12,9 @@
   "line_source": "DraftKings",
   "price": -119,
   "projection": 12.8,
-  "prob": 0.697,
+  "prob": 0.698,
   "edge": 0.154,
-  "score": 14.87,
+  "score": 14.91,
   "grade": "A",
   "hit_l5": "4/5",
   "hit_l10": "9/10",
@@ -25,7 +25,7 @@
   "season_avg": 13.9,
   "l10_avg": 13.0,
   "reasons": [
-   "Implied team total 115.5 (high vs slate avg 110.6)",
+   "Implied team total 116.0 (high vs slate avg 110.7)",
    "Over hit 9/10 of last 10 at 9.5",
    "Last game: 11 (over the line)"
   ],
@@ -42,7 +42,7 @@
   },
   "dist": {
    "k": "normal",
-   "sd": 3.58
+   "sd": 3.582
   }
  },
  {
@@ -56,11 +56,11 @@
   "side": "UNDER",
   "line": 22.5,
   "line_source": "DraftKings",
-  "price": -110,
-  "projection": 17.8,
-  "prob": 0.658,
-  "edge": 0.134,
-  "score": 11.58,
+  "price": -124,
+  "projection": 17.9,
+  "prob": 0.668,
+  "edge": 0.115,
+  "score": 9.88,
   "grade": "A",
   "hit_l5": "4/5",
   "hit_l10": "8/10",
@@ -71,7 +71,7 @@
   "season_avg": 17.0,
   "l10_avg": 17.2,
   "reasons": [
-   "Implied team total 106.0 (low vs slate avg 110.6)",
+   "Implied team total 106.5 (low vs slate avg 110.7)",
    "Under hit 8/10 of last 10 at 22.5",
    "Last game: 14 (under the line)",
    "Last 1 vs MEM: 14"
@@ -84,12 +84,12 @@
   "books": {
    "DraftKings": [
     22.5,
-    -110
+    -124
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 6.306
+   "sd": 6.311
   }
  },
  {
@@ -101,26 +101,26 @@
   "opp": "MEM",
   "stat": "PR",
   "side": "UNDER",
-  "line": 24.5,
+  "line": 23.5,
   "line_source": "DraftKings",
-  "price": -114,
-  "projection": 18.7,
-  "prob": 0.658,
-  "edge": 0.125,
-  "score": 8.38,
-  "grade": "A",
+  "price": -108,
+  "projection": 18.8,
+  "prob": 0.628,
+  "edge": 0.109,
+  "score": 7.27,
+  "grade": "B",
   "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "10/13",
-  "vs_opp": "2/3",
+  "hit_l10": "6/10",
+  "hit_season": "9/13",
+  "vs_opp": "1/3",
   "minutes": 30.3,
   "status": "ACTIVE",
   "season_avg": 22.8,
   "l10_avg": 20.1,
   "reasons": [
    "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Implied team total 106.0 (low vs slate avg 110.6)",
-   "Under hit 7/10 of last 10 at 24.5",
+   "Implied team total 106.5 (low vs slate avg 110.7)",
+   "Under hit 6/10 of last 10 at 23.5",
    "Last game: 14 (under the line)",
    "Last 3 vs MEM: 23, 24, 33"
   ],
@@ -131,13 +131,13 @@
   "open_price": -126,
   "books": {
    "DraftKings": [
-    24.5,
-    -114
+    23.5,
+    -108
    ]
   },
   "dist": {
    "k": "normal",
-   "sd": 8.018
+   "sd": 8.024
   }
  },
  {
@@ -184,54 +184,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.665
-  }
- },
- {
-  "game_id": "401910194",
-  "game": "MEM @ LAC",
-  "player": "Yanic Konan Niederhauser",
-  "player_id": "5108024",
-  "team": "LAC",
-  "opp": "MEM",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 13.5,
-  "line_source": "DraftKings",
-  "price": -126,
-  "projection": 9.6,
-  "prob": 0.637,
-  "edge": 0.08,
-  "score": 6.3,
-  "grade": "B",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "6/8",
-  "vs_opp": "2/2",
-  "minutes": 16.0,
-  "status": "ACTIVE",
-  "season_avg": 8.2,
-  "l10_avg": 10.5,
-  "reasons": [
-   "Implied team total 106.0 (low vs slate avg 110.6)",
-   "Under hit 7/10 of last 10 at 13.5",
-   "Last game: 13 (under the line)",
-   "Last 2 vs MEM: 8, 3"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 13.0,
-  "open_line": 13.5,
-  "open_price": -116,
-  "books": {
-   "DraftKings": [
-    13.5,
-    -126
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.882
-  }
+  "locked": true
  },
  {
   "game_id": "401910192",
@@ -278,7 +232,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.875
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910192",
@@ -325,7 +280,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.63
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910192",
@@ -371,7 +327,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.989
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910190",

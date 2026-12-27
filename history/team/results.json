@@ -6147,6 +6147,60 @@
    "date": "2026-12-25",
    "final": "LAL 104 \u2013 PHI 126",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910190",
+   "game": "NO @ BKN",
+   "market": "Spread",
+   "pick": "NO +1.5",
+   "side": "away",
+   "line": -1.5,
+   "price": -107,
+   "prob": 0.536,
+   "model_prob": 0.615,
+   "edge": 0.019,
+   "grade": "C",
+   "proj": "BKN 111.6 \u2013 NO 113.8",
+   "mu_h": 111.64,
+   "mu_a": 113.78,
+   "home": "BKN",
+   "away": "NO",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
+   ],
+   "score": 1.9,
+   "locked": true,
+   "date": "2026-12-26",
+   "final": "BKN 113 \u2013 NO 110",
+   "result": "LOSS"
+  },
+  {
+   "game_id": "401910191",
+   "game": "TOR @ ORL",
+   "market": "Moneyline",
+   "pick": "ORL ML",
+   "side": "home",
+   "line": null,
+   "price": -161,
+   "prob": 0.637,
+   "model_prob": 0.72,
+   "edge": 0.02,
+   "grade": "C",
+   "proj": "ORL 105.1 \u2013 TOR 97.8",
+   "mu_h": 105.06,
+   "mu_a": 97.79,
+   "home": "ORL",
+   "away": "TOR",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "ORL injuries (Bitadze): -1.1 pts",
+    "TOR injuries (Barnes, Poeltl): -2.5 pts"
+   ],
+   "score": 2.04,
+   "locked": true,
+   "date": "2026-12-26",
+   "final": "ORL 94 \u2013 TOR 84",
+   "result": "WIN"
   }
  ]
 }
