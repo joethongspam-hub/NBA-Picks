@@ -2,6 +2,67 @@
  "made": "2026-12-24T20:18:16.931574-05:00",
  "picks": [
   {
+   "game_id": "401873154",
+   "game": "JAX @ DAL",
+   "player": "Josh Cameron",
+   "player_id": "4879194",
+   "team": "JAX",
+   "opp": "DAL",
+   "stat": "REC",
+   "side": "OVER",
+   "line": 1.5,
+   "line_source": "5 books",
+   "price": -114,
+   "projection": 2.2,
+   "prob": 0.581,
+   "edge": 0.048,
+   "score": 4.8,
+   "grade": "C",
+   "hit_l5": "5/5",
+   "hit_l10": "7/10",
+   "hit_season": "9/14",
+   "vs_opp": "0/0",
+   "minutes": 3.2,
+   "status": "ACTIVE",
+   "season_avg": 2.1,
+   "l10_avg": 3.5,
+   "reasons": [
+    "Over hit 5/5 last 5, 7/10 last 10 at 1.5",
+    "Last game: 2 (over the line)"
+   ],
+   "actual": null,
+   "result": null,
+   "last_game": 2.0,
+   "open_line": null,
+   "open_price": null,
+   "books": {
+    "DraftKings": [
+     1.5,
+     -117
+    ],
+    "FanDuel": [
+     1.5,
+     -118
+    ],
+    "BetOnline.ag": [
+     1.5,
+     -114
+    ],
+    "BetRivers": [
+     1.5,
+     -134
+    ],
+    "Bovada": [
+     1.5,
+     -120
+    ]
+   },
+   "dist": {
+    "k": "count",
+    "var": 2.279
+   }
+  },
+  {
    "game_id": "401873152",
    "game": "TEN @ LV",
    "player": "Fernando Mendoza",
@@ -65,7 +126,8 @@
    "dist": {
     "k": "gamma",
     "cv": 0.45
-   }
+   },
+   "locked": true
   },
   {
    "game_id": "401873152",
@@ -129,68 +191,8 @@
    "dist": {
     "k": "count",
     "var": 5.099
-   }
-  },
-  {
-   "game_id": "401873154",
-   "game": "JAX @ DAL",
-   "player": "Josh Cameron",
-   "player_id": "4879194",
-   "team": "JAX",
-   "opp": "DAL",
-   "stat": "REC",
-   "side": "OVER",
-   "line": 1.5,
-   "line_source": "5 books",
-   "price": -114,
-   "projection": 2.2,
-   "prob": 0.581,
-   "edge": 0.048,
-   "score": 4.8,
-   "grade": "C",
-   "hit_l5": "5/5",
-   "hit_l10": "7/10",
-   "hit_season": "9/14",
-   "vs_opp": "0/0",
-   "minutes": 3.2,
-   "status": "ACTIVE",
-   "season_avg": 2.1,
-   "l10_avg": 3.5,
-   "reasons": [
-    "Over hit 5/5 last 5, 7/10 last 10 at 1.5",
-    "Last game: 2 (over the line)"
-   ],
-   "actual": null,
-   "result": null,
-   "last_game": 2.0,
-   "open_line": null,
-   "open_price": null,
-   "books": {
-    "DraftKings": [
-     1.5,
-     -117
-    ],
-    "FanDuel": [
-     1.5,
-     -118
-    ],
-    "BetOnline.ag": [
-     1.5,
-     -114
-    ],
-    "BetRivers": [
-     1.5,
-     -134
-    ],
-    "Bovada": [
-     1.5,
-     -120
-    ]
    },
-   "dist": {
-    "k": "count",
-    "var": 2.279
-   }
+   "locked": true
   },
   {
    "game_id": "401873153",
@@ -258,7 +260,8 @@
    "dist": {
     "k": "gamma",
     "cv": 0.624
-   }
+   },
+   "locked": true
   },
   {
    "game_id": "401873142",
