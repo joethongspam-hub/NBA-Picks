@@ -35,44 +35,45 @@
   "ev": 0.478,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-27T16:02:55.885187-05:00"
+  "made": "2026-12-27T16:02:55.885187-05:00",
+  "locked": true
  },
  {
   "legs": [
    {
-    "game_id": "401910205",
-    "game": "PHI @ LAC",
-    "player": "Keaton Wagler",
-    "player_id": "5254165",
-    "team": "LAC",
-    "opp": "PHI",
+    "game_id": "401910206",
+    "game": "MEM @ LAL",
+    "player": "Quentin Grimes",
+    "player_id": "4397014",
+    "team": "LAL",
+    "opp": "MEM",
     "stat": "PRA",
     "side": "UNDER",
-    "line": 22.5,
-    "price": -109,
-    "prob": 0.672,
-    "edge": 0.15,
+    "line": 28.5,
+    "price": -108,
+    "prob": 0.683,
+    "edge": 0.164,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
      "DraftKings": [
-      22.5,
-      -109
+      28.5,
+      -108
      ]
     },
-    "projection": 17.4,
+    "projection": 18.2,
     "dist": {
      "k": "normal",
-     "sd": 6.22
+     "sd": 11.482
     }
    }
   ],
-  "hit": 0.672,
-  "payout": 1.92,
-  "odds": -109,
-  "ev": 0.289,
+  "hit": 0.683,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.315,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-27T16:02:55.885187-05:00"
+  "made": "2026-12-27T20:19:38.317764-05:00"
  }
 ]

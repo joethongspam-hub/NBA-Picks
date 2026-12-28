@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "WSH injuries (George): -3.4 pts"
    ],
-   "score": 1.91
+   "score": 1.91,
+   "locked": true
   },
   {
    "game_id": "401910196",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "WSH injuries (George): -3.4 pts"
    ],
-   "score": 5.01
+   "score": 5.01,
+   "locked": true
   },
   {
    "game_id": "401910198",
@@ -68,7 +70,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "NY injuries (Shamet): -0.6 pts"
    ],
-   "score": 3.85
+   "score": 3.85,
+   "locked": true
   },
   {
    "game_id": "401910199",
@@ -92,7 +95,8 @@
     "ORL injuries (Bitadze): -0.7 pts",
     "MIL injuries (Dieng, Kuzma): -3.7 pts"
    ],
-   "score": 2.9
+   "score": 2.9,
+   "locked": true
   },
   {
    "game_id": "401910201",
@@ -116,7 +120,32 @@
     "DET injuries (Collins): -3.0 pts",
     "POR injuries (III): -1.4 pts"
    ],
-   "score": 5.41
+   "score": 5.41,
+   "locked": true
+  },
+  {
+   "game_id": "401910205",
+   "game": "PHI @ LAC",
+   "market": "Spread",
+   "pick": "LAC +10.5",
+   "side": "home",
+   "line": 10.5,
+   "price": -106,
+   "prob": 0.546,
+   "model_prob": 0.647,
+   "edge": 0.031,
+   "grade": "B",
+   "proj": "LAC 91.2 \u2013 PHI 97.0",
+   "mu_h": 91.16,
+   "mu_a": 96.95,
+   "home": "LAC",
+   "away": "PHI",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAC injuries (Garland, Ingram, Jackson): -9.3 pts",
+    "PHI injuries (Embiid, James): -6.1 pts"
+   ],
+   "score": 3.12
   }
  ]
 }
