@@ -46,6 +46,7 @@
   "dist": {
    "k": "normal",
    "sd": 8.59
-  }
+  },
+  "locked": true
  }
 ]
