@@ -28641,6 +28641,43 @@
    "date": "2026-12-27",
    "actual": 3.0,
    "result": "WIN"
+  },
+  {
+   "game_id": "401910210",
+   "game": "MIN @ DEN",
+   "player": "Nikola Jokic",
+   "player_id": "3112335",
+   "team": "DEN",
+   "opp": "MIN",
+   "stat": "PRA",
+   "side": "UNDER",
+   "line": 46.5,
+   "line_source": "DraftKings",
+   "projection": 38.0,
+   "prob": 0.705,
+   "edge": 0.166,
+   "grade": "A",
+   "score": 13.26,
+   "price": -117,
+   "minutes": 31.7,
+   "actual_min": 36.0,
+   "status": "ACTIVE",
+   "last_game": 43.0,
+   "open_line": 44.5,
+   "open_price": -108,
+   "hit_l10": "7/10",
+   "reasons": [
+    "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+    "Implied team total 118.0 (high vs slate avg 111.9)",
+    "Back-to-back",
+    "Under hit 7/10 of last 10 at 46.5",
+    "Last game: 43 (under the line)",
+    "Last 5 vs MIN: 47, 55, 48, 45, 47"
+   ],
+   "locked": true,
+   "date": "2026-12-28",
+   "actual": 41.0,
+   "result": "WIN"
   }
  ]
 }
