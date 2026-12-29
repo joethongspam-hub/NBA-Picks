@@ -1,0 +1,29 @@
+{
+ "made": "2026-12-28T19:48:47.894228-05:00",
+ "picks": [
+  {
+   "game_id": "401910209",
+   "game": "GS @ PHX",
+   "market": "Spread",
+   "pick": "GS +8.5",
+   "side": "away",
+   "line": -8.5,
+   "price": -104,
+   "prob": 0.552,
+   "model_prob": 0.676,
+   "edge": 0.043,
+   "grade": "B",
+   "proj": "PHX 101.2 \u2013 GS 98.4",
+   "mu_h": 101.22,
+   "mu_a": 98.42,
+   "home": "PHX",
+   "away": "GS",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHX injuries (Brooks): -0.9 pts",
+    "GS injuries (Curry, Green, Horford): -7.6 pts"
+   ],
+   "score": 4.26
+  }
+ ]
+}

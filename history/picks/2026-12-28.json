@@ -1,0 +1,51 @@
+[
+ {
+  "game_id": "401910210",
+  "game": "MIN @ DEN",
+  "player": "Nikola Jokic",
+  "player_id": "3112335",
+  "team": "DEN",
+  "opp": "MIN",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 46.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 38.0,
+  "prob": 0.705,
+  "edge": 0.166,
+  "score": 13.26,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "21/30",
+  "vs_opp": "1/5",
+  "minutes": 31.7,
+  "status": "ACTIVE",
+  "season_avg": 44.4,
+  "l10_avg": 39.1,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 118.0 (high vs slate avg 111.9)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 46.5",
+   "Last game: 43 (under the line)",
+   "Last 5 vs MIN: 47, 55, 48, 45, 47"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 43.0,
+  "open_line": 44.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    46.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.59
+  }
+ }
+]
