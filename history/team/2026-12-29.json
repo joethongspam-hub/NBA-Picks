@@ -92,7 +92,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 2.0
+   "score": 2.0,
+   "locked": true
   }
  ]
 }
