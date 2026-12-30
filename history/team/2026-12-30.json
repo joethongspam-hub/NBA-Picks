@@ -1,0 +1,52 @@
+{
+ "made": "2026-12-30T17:30:49.356081-05:00",
+ "picks": [
+  {
+   "game_id": "401910221",
+   "game": "WSH @ TOR",
+   "market": "Spread",
+   "pick": "TOR -8.5",
+   "side": "home",
+   "line": -8.5,
+   "price": -110,
+   "prob": 0.542,
+   "model_prob": 0.62,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "TOR 103.4 \u2013 WSH 91.1",
+   "mu_h": 103.39,
+   "mu_a": 91.08,
+   "home": "TOR",
+   "away": "WSH",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "WSH injuries (George, Riley): -4.7 pts"
+   ],
+   "score": 1.81
+  },
+  {
+   "game_id": "401910225",
+   "game": "HOU @ GS",
+   "market": "Spread",
+   "pick": "GS +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -112,
+   "prob": 0.549,
+   "model_prob": 0.633,
+   "edge": 0.021,
+   "grade": "C",
+   "proj": "GS 100.4 \u2013 HOU 100.7",
+   "mu_h": 100.43,
+   "mu_a": 100.7,
+   "home": "GS",
+   "away": "HOU",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "GS injuries (Curry): -4.3 pts",
+    "HOU injuries (Durant, VanVleet): -8.2 pts"
+   ],
+   "score": 2.09
+  }
+ ]
+}

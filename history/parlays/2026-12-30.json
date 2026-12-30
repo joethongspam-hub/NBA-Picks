@@ -1,0 +1,262 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910225",
+    "game": "HOU @ GS",
+    "player": "Charles Bassey",
+    "player_id": "4397886",
+    "team": "GS",
+    "opp": "HOU",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -113,
+    "prob": 0.703,
+    "edge": 0.173,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -113
+     ]
+    },
+    "projection": 12.8,
+    "dist": {
+     "k": "normal",
+     "sd": 7.733
+    }
+   }
+  ],
+  "hit": 0.703,
+  "payout": 1.88,
+  "odds": -113,
+  "ev": 0.325,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-30T17:30:49.356081-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910223",
+    "game": "PHI @ PHX",
+    "player": "Tyrese Maxey",
+    "player_id": "4431678",
+    "team": "PHI",
+    "opp": "PHX",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 36.5,
+    "price": -106,
+    "prob": 0.694,
+    "edge": 0.18,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      36.5,
+      -106
+     ]
+    },
+    "projection": 29.5,
+    "dist": {
+     "k": "normal",
+     "sd": 7.217
+    }
+   }
+  ],
+  "hit": 0.694,
+  "payout": 1.94,
+  "odds": -106,
+  "ev": 0.349,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-30T17:30:49.356081-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910225",
+    "game": "HOU @ GS",
+    "player": "Charles Bassey",
+    "player_id": "4397886",
+    "team": "GS",
+    "opp": "HOU",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 20.5,
+    "price": -113,
+    "prob": 0.703,
+    "edge": 0.173,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      20.5,
+      -113
+     ]
+    },
+    "projection": 12.8,
+    "dist": {
+     "k": "normal",
+     "sd": 7.733
+    }
+   },
+   {
+    "game_id": "401910223",
+    "game": "PHI @ PHX",
+    "player": "VJ Edgecombe",
+    "player_id": "5124612",
+    "team": "PHI",
+    "opp": "PHX",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 26.5,
+    "price": -120,
+    "prob": 0.712,
+    "edge": 0.166,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      26.5,
+      -120
+     ]
+    },
+    "projection": 20.7,
+    "dist": {
+     "k": "normal",
+     "sd": 5.68
+    }
+   },
+   {
+    "game_id": "401910221",
+    "game": "WSH @ TOR",
+    "player": "Deandre Ayton",
+    "player_id": "4278129",
+    "team": "WSH",
+    "opp": "TOR",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 13.5,
+    "price": -129,
+    "prob": 0.689,
+    "edge": 0.126,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      13.5,
+      -129
+     ]
+    },
+    "projection": 9.2,
+    "dist": {
+     "k": "normal",
+     "sd": 5.225
+    }
+   }
+  ],
+  "hit": 0.3449,
+  "payout": 6.13,
+  "odds": 513,
+  "ev": 1.116,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2026-12-30T17:30:49.356081-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910223",
+    "game": "PHI @ PHX",
+    "player": "Tyrese Maxey",
+    "player_id": "4431678",
+    "team": "PHI",
+    "opp": "PHX",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 36.5,
+    "price": -106,
+    "prob": 0.694,
+    "edge": 0.18,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      36.5,
+      -106
+     ]
+    },
+    "projection": 29.5,
+    "dist": {
+     "k": "normal",
+     "sd": 7.217
+    }
+   },
+   {
+    "game_id": "401910221",
+    "game": "WSH @ TOR",
+    "player": "AJ Dybantsa",
+    "player_id": "5142718",
+    "team": "WSH",
+    "opp": "TOR",
+    "stat": "PTS",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -103,
+    "prob": 0.669,
+    "edge": 0.161,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -103
+     ]
+    },
+    "projection": 15.7,
+    "dist": {
+     "k": "normal",
+     "sd": 4.595
+    }
+   },
+   {
+    "game_id": "401910225",
+    "game": "HOU @ GS",
+    "player": "Marcus Smart",
+    "player_id": "2990992",
+    "team": "HOU",
+    "opp": "GS",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -114,
+    "prob": 0.676,
+    "edge": 0.143,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -114
+     ]
+    },
+    "projection": 12.4,
+    "dist": {
+     "k": "normal",
+     "sd": 6.264
+    }
+   }
+  ],
+  "hit": 0.3139,
+  "payout": 7.19,
+  "odds": 619,
+  "ev": 1.257,
+  "type": "value",
+  "label": "Best value",
+  "made": "2026-12-30T17:30:49.356081-05:00"
+ }
+]
