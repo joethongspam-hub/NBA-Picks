@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "CHA injuries (Diabate, White): -3.6 pts"
    ],
-   "score": 1.88
+   "score": 1.88,
+   "locked": true
   },
   {
    "game_id": "401910212",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "CHA injuries (Diabate, White): -3.6 pts"
    ],
-   "score": 2.17
+   "score": 2.17,
+   "locked": true
   },
   {
    "game_id": "401910213",
@@ -67,7 +69,8 @@
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 3.99
+   "score": 3.99,
+   "locked": true
   },
   {
    "game_id": "401910217",
@@ -78,18 +81,18 @@
    "line": -9.5,
    "price": -109,
    "prob": 0.542,
-   "model_prob": 0.625,
-   "edge": 0.021,
+   "model_prob": 0.623,
+   "edge": 0.02,
    "grade": "C",
    "proj": "POR 112.5 \u2013 BKN 106.9",
-   "mu_h": 112.47,
+   "mu_h": 112.54,
    "mu_a": 106.95,
    "home": "POR",
    "away": "BKN",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)"
    ],
-   "score": 2.07
+   "score": 2.0
   }
  ]
 }

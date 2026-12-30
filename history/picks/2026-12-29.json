@@ -1,5 +1,99 @@
 [
  {
+  "game_id": "401910217",
+  "game": "BKN @ POR",
+  "player": "Jrue Holiday",
+  "player_id": "3995",
+  "team": "POR",
+  "opp": "BKN",
+  "stat": "PA",
+  "side": "OVER",
+  "line": 15.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 18.7,
+  "prob": 0.631,
+  "edge": 0.081,
+  "score": 8.12,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "18/27",
+  "vs_opp": "2/3",
+  "minutes": 28.7,
+  "status": "ACTIVE",
+  "season_avg": 19.5,
+  "l10_avg": 18.0,
+  "reasons": [
+   "Implied team total 116.5 (high vs slate avg 111.8)",
+   "Over hit 8/10 of last 10 at 15.5",
+   "Last game: 19 (over the line)",
+   "Last 3 vs BKN: 20, 15, 16"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 19.0,
+  "open_line": 17.5,
+  "open_price": -113,
+  "books": {
+   "DraftKings": [
+    15.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.8
+  }
+ },
+ {
+  "game_id": "401910217",
+  "game": "BKN @ POR",
+  "player": "Mikel Brown Jr.",
+  "player_id": "5101761",
+  "team": "BKN",
+  "opp": "POR",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 21.5,
+  "line_source": "DraftKings",
+  "price": -108,
+  "projection": 18.8,
+  "prob": 0.588,
+  "edge": 0.069,
+  "score": 6.87,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "3/10",
+  "hit_season": "15/27",
+  "vs_opp": "0/0",
+  "minutes": 27.9,
+  "status": "ACTIVE",
+  "season_avg": 18.9,
+  "l10_avg": 23.0,
+  "reasons": [
+   "Implied team total 107.0 (low vs slate avg 111.8)",
+   "POR limits assists to Gs (-6% vs expected)",
+   "Under hit 3/10 of last 10 at 21.5",
+   "Last game: 15 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 15.0,
+  "open_line": 21.5,
+  "open_price": -110,
+  "books": {
+   "DraftKings": [
+    21.5,
+    -108
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.691
+  }
+ },
+ {
   "game_id": "401910213",
   "game": "LAC @ IND",
   "player": "Aaron Gordon",
@@ -44,7 +138,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.865
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910211",
@@ -90,7 +185,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.921
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910213",
@@ -137,7 +233,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.938
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910213",
@@ -184,7 +281,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.155
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910215",
@@ -229,7 +327,8 @@
   "dist": {
    "k": "normal",
    "sd": 2.512
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910212",
@@ -276,54 +375,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.161
-  }
- },
- {
-  "game_id": "401910217",
-  "game": "BKN @ POR",
-  "player": "Mikel Brown Jr.",
-  "player_id": "5101761",
-  "team": "BKN",
-  "opp": "POR",
-  "stat": "PA",
-  "side": "UNDER",
-  "line": 21.5,
-  "line_source": "DraftKings",
-  "price": -114,
-  "projection": 18.8,
-  "prob": 0.593,
-  "edge": 0.06,
-  "score": 6.02,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "3/10",
-  "hit_season": "15/27",
-  "vs_opp": "0/0",
-  "minutes": 27.9,
-  "status": "ACTIVE",
-  "season_avg": 18.9,
-  "l10_avg": 23.0,
-  "reasons": [
-   "Implied team total 107.0 (low vs slate avg 111.7)",
-   "POR limits assists to Gs (-6% vs expected)",
-   "Under hit 3/10 of last 10 at 21.5",
-   "Last game: 15 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 15.0,
-  "open_line": 21.5,
-  "open_price": -110,
-  "books": {
-   "DraftKings": [
-    21.5,
-    -114
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.692
-  }
+  "locked": true
  },
  {
   "game_id": "401910215",
@@ -369,7 +422,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.442
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910214",
@@ -417,7 +471,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.144
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910214",
@@ -464,7 +519,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.583
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910212",
@@ -511,7 +567,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.545
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910214",
@@ -558,6 +615,7 @@
   "dist": {
    "k": "normal",
    "sd": 5.695
-  }
+  },
+  "locked": true
  }
 ]
