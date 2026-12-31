@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "WSH injuries (George, Riley): -4.7 pts"
    ],
-   "score": 1.81
+   "score": 1.81,
+   "locked": true
   },
   {
    "game_id": "401910225",
@@ -31,22 +32,22 @@
    "pick": "GS +4.5",
    "side": "home",
    "line": 4.5,
-   "price": -112,
-   "prob": 0.549,
-   "model_prob": 0.633,
-   "edge": 0.021,
+   "price": -108,
+   "prob": 0.537,
+   "model_prob": 0.614,
+   "edge": 0.018,
    "grade": "C",
-   "proj": "GS 100.4 \u2013 HOU 100.7",
-   "mu_h": 100.43,
+   "proj": "GS 99.8 \u2013 HOU 100.7",
+   "mu_h": 99.83,
    "mu_a": 100.7,
    "home": "GS",
    "away": "HOU",
    "notes": [
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
-    "GS injuries (Curry): -4.3 pts",
+    "GS injuries (Curry, II): -5.7 pts",
     "HOU injuries (Durant, VanVleet): -8.2 pts"
    ],
-   "score": 2.09
+   "score": 1.79
   }
  ]
 }

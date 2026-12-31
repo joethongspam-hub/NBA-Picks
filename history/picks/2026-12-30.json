@@ -11,10 +11,10 @@
   "line": 26.5,
   "line_source": "DraftKings",
   "price": -120,
-  "projection": 20.7,
-  "prob": 0.712,
-  "edge": 0.166,
-  "score": 16.61,
+  "projection": 20.8,
+  "prob": 0.711,
+  "edge": 0.165,
+  "score": 16.53,
   "grade": "A",
   "hit_l5": "4/5",
   "hit_l10": "8/10",
@@ -43,7 +43,624 @@
   },
   "dist": {
    "k": "normal",
-   "sd": 5.68
+   "sd": 5.684
+  }
+ },
+ {
+  "game_id": "401910223",
+  "game": "PHI @ PHX",
+  "player": "Tyrese Maxey",
+  "player_id": "4431678",
+  "team": "PHI",
+  "opp": "PHX",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 36.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 29.5,
+  "prob": 0.693,
+  "edge": 0.178,
+  "score": 14.03,
+  "grade": "A",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "19/32",
+  "vs_opp": "1/2",
+  "minutes": 35.5,
+  "status": "ACTIVE",
+  "season_avg": 34.1,
+  "l10_avg": 30.4,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 36.5",
+   "Last game: 29 (under the line)",
+   "Last 2 vs PHX: 44, 29"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 29.0,
+  "open_line": 36.5,
+  "open_price": -118,
+  "books": {
+   "DraftKings": [
+    36.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.223
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Charles Bassey",
+  "player_id": "4397886",
+  "team": "GS",
+  "opp": "HOU",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 19.5,
+  "line_source": "DraftKings",
+  "price": -106,
+  "projection": 12.8,
+  "prob": 0.677,
+  "edge": 0.163,
+  "score": 10.99,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "21/31",
+  "vs_opp": "3/3",
+  "minutes": 18.7,
+  "status": "ACTIVE",
+  "season_avg": 14.3,
+  "l10_avg": 14.4,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 110.6)",
+   "Under hit 7/10 of last 10 at 19.5",
+   "Last game: 18 (under the line)",
+   "Last 3 vs HOU: 13, 9, 9"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 18.0,
+  "open_line": 20.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    19.5,
+    -106
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.732
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Marcus Smart",
+  "player_id": "2990992",
+  "team": "HOU",
+  "opp": "GS",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -108,
+  "projection": 12.4,
+  "prob": 0.642,
+  "edge": 0.123,
+  "score": 10.91,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "21/26",
+  "vs_opp": "3/4",
+  "minutes": 27.4,
+  "status": "ACTIVE",
+  "season_avg": 13.6,
+  "l10_avg": 13.6,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 16.5",
+   "Last game: 8 (under the line)",
+   "Last 4 vs GS: 9, 14, 22, 9"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 8.0,
+  "open_line": 17.5,
+  "open_price": -116,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -108
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.263
+  }
+ },
+ {
+  "game_id": "401910223",
+  "game": "PHI @ PHX",
+  "player": "Khaman Maluach",
+  "player_id": "5203685",
+  "team": "PHX",
+  "opp": "PHI",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 16.5,
+  "line_source": "DraftKings",
+  "price": -109,
+  "projection": 13.1,
+  "prob": 0.637,
+  "edge": 0.116,
+  "score": 10.67,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "7/10",
+  "hit_season": "21/32",
+  "vs_opp": "0/0",
+  "minutes": 18.9,
+  "status": "ACTIVE",
+  "season_avg": 12.7,
+  "l10_avg": 15.0,
+  "reasons": [
+   "Under hit 7/10 of last 10 at 16.5",
+   "Last game: 13 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 13.0,
+  "open_line": 18.5,
+  "open_price": -126,
+  "books": {
+   "DraftKings": [
+    16.5,
+    -109
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.43
+  }
+ },
+ {
+  "game_id": "401910223",
+  "game": "PHI @ PHX",
+  "player": "Jaylen Brown",
+  "player_id": "3917376",
+  "team": "PHI",
+  "opp": "PHX",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 33.5,
+  "line_source": "DraftKings",
+  "price": -118,
+  "projection": 26.5,
+  "prob": 0.672,
+  "edge": 0.13,
+  "score": 9.86,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "15/21",
+  "vs_opp": "0/1",
+  "minutes": 31.9,
+  "status": "ACTIVE",
+  "season_avg": 32.1,
+  "l10_avg": 25.4,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 33.5",
+   "Last game: 21 (under the line)",
+   "Last 1 vs PHX: 54"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 21.0,
+  "open_line": 28.5,
+  "open_price": -123,
+  "books": {
+   "DraftKings": [
+    33.5,
+    -118
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.969
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Will Richard",
+  "player_id": "4897262",
+  "team": "GS",
+  "opp": "HOU",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 10.5,
+  "line_source": "DraftKings",
+  "price": -104,
+  "projection": 7.5,
+  "prob": 0.628,
+  "edge": 0.118,
+  "score": 9.69,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "19/30",
+  "vs_opp": "1/3",
+  "minutes": 18.4,
+  "status": "ACTIVE",
+  "season_avg": 9.2,
+  "l10_avg": 7.5,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 110.6)",
+   "HOU limits rebounds to Gs (-7% vs expected)",
+   "Under hit 8/10 of last 10 at 10.5",
+   "Last game: 7 (under the line)",
+   "Last 3 vs HOU: 13, 1, 24"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 7.0,
+  "open_line": 10.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    10.5,
+    -104
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.982
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Amen Thompson",
+  "player_id": "4684740",
+  "team": "HOU",
+  "opp": "GS",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 26.5,
+  "line_source": "DraftKings",
+  "price": -127,
+  "projection": 21.7,
+  "prob": 0.67,
+  "edge": 0.111,
+  "score": 8.38,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "8/10",
+  "hit_season": "22/31",
+  "vs_opp": "3/4",
+  "minutes": 39.4,
+  "status": "ACTIVE",
+  "season_avg": 24.2,
+  "l10_avg": 23.4,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 26.5",
+   "Last game: 23 (under the line)",
+   "Last 4 vs GS: 26, 21, 28, 24"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 23.0,
+  "open_line": 22.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    26.5,
+    -127
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.53
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Reed Sheppard",
+  "player_id": "4711272",
+  "team": "HOU",
+  "opp": "GS",
+  "stat": "AST",
+  "side": "UNDER",
+  "line": 3.5,
+  "line_source": "DraftKings",
+  "price": -141,
+  "projection": 2.1,
+  "prob": 0.687,
+  "edge": 0.102,
+  "score": 7.8,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "9/10",
+  "hit_season": "21/29",
+  "vs_opp": "2/4",
+  "minutes": 24.7,
+  "status": "ACTIVE",
+  "season_avg": 2.6,
+  "l10_avg": 1.8,
+  "reasons": [
+   "Assists: grade lowered one level (17-17 on real lines)",
+   "Back-to-back",
+   "Under hit 9/10 of last 10 at 3.5",
+   "Last game: 1 (under the line)",
+   "Last 4 vs GS: 1, 2, 6, 5"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 1.0,
+  "open_line": 2.5,
+  "open_price": 111,
+  "books": {
+   "DraftKings": [
+    3.5,
+    -141
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 1.776
+  }
+ },
+ {
+  "game_id": "401910223",
+  "game": "PHI @ PHX",
+  "player": "Adem Bona",
+  "player_id": "5105637",
+  "team": "PHI",
+  "opp": "PHX",
+  "stat": "PTS",
+  "side": "UNDER",
+  "line": 5.5,
+  "line_source": "DraftKings",
+  "price": -123,
+  "projection": 3.6,
+  "prob": 0.639,
+  "edge": 0.088,
+  "score": 6.47,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "8/10",
+  "hit_season": "20/25",
+  "vs_opp": "1/2",
+  "minutes": 18.1,
+  "status": "ACTIVE",
+  "season_avg": 3.5,
+  "l10_avg": 3.3,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 5.5",
+   "Last game: 5 (under the line)",
+   "Last 2 vs PHX: 4, 11"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 5.0,
+  "open_line": 4.5,
+  "open_price": -109,
+  "books": {
+   "DraftKings": [
+    5.5,
+    -123
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 3.312
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Jabari Smith Jr.",
+  "player_id": "4432639",
+  "team": "HOU",
+  "opp": "GS",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 23.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 20.0,
+  "prob": 0.632,
+  "edge": 0.083,
+  "score": 5.76,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "19/31",
+  "vs_opp": "3/4",
+  "minutes": 35.2,
+  "status": "ACTIVE",
+  "season_avg": 23.4,
+  "l10_avg": 21.0,
+  "reasons": [
+   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
+   "GS allows assists to Fs (+10% vs expected)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 23.5",
+   "Last game: 18 (under the line)",
+   "Last 4 vs GS: 22, 33, 16, 21"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 18.0,
+  "open_line": 24.5,
+  "open_price": -108,
+  "books": {
+   "DraftKings": [
+    23.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.282
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Gui Santos",
+  "player_id": "4997536",
+  "team": "GS",
+  "opp": "HOU",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 18.5,
+  "line_source": "DraftKings",
+  "price": -124,
+  "projection": 15.4,
+  "prob": 0.611,
+  "edge": 0.057,
+  "score": 5.69,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "6/10",
+  "hit_season": "21/30",
+  "vs_opp": "2/4",
+  "minutes": 27.1,
+  "status": "ACTIVE",
+  "season_avg": 15.1,
+  "l10_avg": 16.7,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 110.6)",
+   "Under hit 6/10 of last 10 at 18.5",
+   "Last game: 16 (under the line)",
+   "Last 4 vs HOU: 4, 20, 26, 2"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 18.5,
+  "open_price": -127,
+  "books": {
+   "DraftKings": [
+    18.5,
+    -124
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.827
+  }
+ },
+ {
+  "game_id": "401910223",
+  "game": "PHI @ PHX",
+  "player": "Dean Wade",
+  "player_id": "3912848",
+  "team": "PHI",
+  "opp": "PHX",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 9.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 7.8,
+  "prob": 0.58,
+  "edge": 0.063,
+  "score": 5.66,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "7/10",
+  "hit_season": "14/21",
+  "vs_opp": "1/2",
+  "minutes": 23.8,
+  "status": "ACTIVE",
+  "season_avg": 9.1,
+  "l10_avg": 10.2,
+  "reasons": [
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 9.5",
+   "Last game: 8 (under the line)",
+   "Last 2 vs PHX: 7, 10"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 8.0,
+  "open_line": 9.5,
+  "open_price": -118,
+  "books": {
+   "DraftKings": [
+    9.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.492
+  }
+ },
+ {
+  "game_id": "401910225",
+  "game": "HOU @ GS",
+  "player": "Tari Eason",
+  "player_id": "4433192",
+  "team": "HOU",
+  "opp": "GS",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 18.5,
+  "line_source": "DraftKings",
+  "price": -116,
+  "projection": 16.3,
+  "prob": 0.594,
+  "edge": 0.056,
+  "score": 3.16,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "5/10",
+  "hit_season": "20/31",
+  "vs_opp": "3/3",
+  "minutes": 29.9,
+  "status": "QUESTIONABLE",
+  "season_avg": 16.7,
+  "l10_avg": 18.7,
+  "reasons": [
+   "Listed Day-To-Day: Thigh  - Eason (thigh) is questionable to play Wednesday against the Warriors.",
+   "Back-to-back",
+   "Under hit 5/10 of last 10 at 18.5",
+   "Last game: 18 (under the line)",
+   "Last 3 vs GS: 9, 6, 14"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 18.0,
+  "open_line": 16.5,
+  "open_price": -121,
+  "books": {
+   "DraftKings": [
+    18.5,
+    -116
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.516
   }
  },
  {
@@ -91,55 +708,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.403
-  }
- },
- {
-  "game_id": "401910223",
-  "game": "PHI @ PHX",
-  "player": "Tyrese Maxey",
-  "player_id": "4431678",
-  "team": "PHI",
-  "opp": "PHX",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 36.5,
-  "line_source": "DraftKings",
-  "price": -106,
-  "projection": 29.5,
-  "prob": 0.694,
-  "edge": 0.18,
-  "score": 14.11,
-  "grade": "A",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "19/32",
-  "vs_opp": "1/2",
-  "minutes": 35.5,
-  "status": "ACTIVE",
-  "season_avg": 34.1,
-  "l10_avg": 30.4,
-  "reasons": [
-   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
-   "Back-to-back",
-   "Under hit 7/10 of last 10 at 36.5",
-   "Last game: 29 (under the line)",
-   "Last 2 vs PHX: 44, 29"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 29.0,
-  "open_line": 36.5,
-  "open_price": -118,
-  "books": {
-   "DraftKings": [
-    36.5,
-    -106
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 7.217
-  }
+  "locked": true
  },
  {
   "game_id": "401910221",
@@ -187,146 +757,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.595
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Marcus Smart",
-  "player_id": "2990992",
-  "team": "HOU",
-  "opp": "GS",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 17.5,
-  "line_source": "DraftKings",
-  "price": -114,
-  "projection": 12.4,
-  "prob": 0.676,
-  "edge": 0.143,
-  "score": 12.71,
-  "grade": "A",
-  "hit_l5": "3/5",
-  "hit_l10": "7/10",
-  "hit_season": "22/26",
-  "vs_opp": "3/4",
-  "minutes": 27.4,
-  "status": "ACTIVE",
-  "season_avg": 13.6,
-  "l10_avg": 13.6,
-  "reasons": [
-   "Back-to-back",
-   "Under hit 7/10 of last 10 at 17.5",
-   "Last game: 8 (under the line)",
-   "Last 4 vs GS: 9, 14, 22, 9"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 17.5,
-  "open_price": -116,
-  "books": {
-   "DraftKings": [
-    17.5,
-    -114
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.264
-  }
- },
- {
-  "game_id": "401910223",
-  "game": "PHI @ PHX",
-  "player": "Khaman Maluach",
-  "player_id": "5203685",
-  "team": "PHX",
-  "opp": "PHI",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 17.5,
-  "line_source": "DraftKings",
-  "price": -124,
-  "projection": 13.1,
-  "prob": 0.682,
-  "edge": 0.129,
-  "score": 11.89,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "7/10",
-  "hit_season": "21/32",
-  "vs_opp": "0/0",
-  "minutes": 18.9,
-  "status": "ACTIVE",
-  "season_avg": 12.7,
-  "l10_avg": 15.0,
-  "reasons": [
-   "Under hit 7/10 of last 10 at 17.5",
-   "Last game: 13 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 13.0,
-  "open_line": 18.5,
-  "open_price": -126,
-  "books": {
-   "DraftKings": [
-    17.5,
-    -124
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 5.434
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Charles Bassey",
-  "player_id": "4397886",
-  "team": "GS",
-  "opp": "HOU",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 20.5,
-  "line_source": "DraftKings",
-  "price": -113,
-  "projection": 12.8,
-  "prob": 0.703,
-  "edge": 0.173,
-  "score": 11.67,
-  "grade": "A",
-  "hit_l5": "4/5",
-  "hit_l10": "8/10",
-  "hit_season": "22/31",
-  "vs_opp": "3/3",
-  "minutes": 17.4,
-  "status": "ACTIVE",
-  "season_avg": 14.3,
-  "l10_avg": 14.4,
-  "reasons": [
-   "Implied team total 107.5 (low vs slate avg 110.5)",
-   "Under hit 8/10 of last 10 at 20.5",
-   "Last game: 18 (under the line)",
-   "Last 3 vs HOU: 13, 9, 9"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 18.0,
-  "open_line": 20.5,
-  "open_price": -117,
-  "books": {
-   "DraftKings": [
-    20.5,
-    -113
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 7.733
-  }
+  "locked": true
  },
  {
   "game_id": "401910221",
@@ -373,151 +805,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.588
-  }
- },
- {
-  "game_id": "401910223",
-  "game": "PHI @ PHX",
-  "player": "Jaylen Brown",
-  "player_id": "3917376",
-  "team": "PHI",
-  "opp": "PHX",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 33.5,
-  "line_source": "DraftKings",
-  "price": -118,
-  "projection": 26.5,
-  "prob": 0.672,
-  "edge": 0.131,
-  "score": 9.92,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "8/10",
-  "hit_season": "15/21",
-  "vs_opp": "0/1",
-  "minutes": 31.9,
-  "status": "ACTIVE",
-  "season_avg": 32.1,
-  "l10_avg": 25.4,
-  "reasons": [
-   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
-   "Back-to-back",
-   "Under hit 8/10 of last 10 at 33.5",
-   "Last game: 21 (under the line)",
-   "Last 1 vs PHX: 54"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 21.0,
-  "open_line": 28.5,
-  "open_price": -123,
-  "books": {
-   "DraftKings": [
-    33.5,
-    -118
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 8.962
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Jabari Smith Jr.",
-  "player_id": "4432639",
-  "team": "HOU",
-  "opp": "GS",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 22.5,
-  "line_source": "DraftKings",
-  "price": -107,
-  "projection": 18.4,
-  "prob": 0.655,
-  "edge": 0.138,
-  "score": 9.66,
-  "grade": "A",
-  "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "19/31",
-  "vs_opp": "3/4",
-  "minutes": 35.2,
-  "status": "ACTIVE",
-  "season_avg": 21.6,
-  "l10_avg": 19.6,
-  "reasons": [
-   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
-   "Back-to-back",
-   "Under hit 7/10 of last 10 at 22.5",
-   "Last game: 18 (under the line)",
-   "Last 4 vs GS: 22, 32, 14, 19"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 18.0,
-  "open_line": 20.5,
-  "open_price": -105,
-  "books": {
-   "DraftKings": [
-    22.5,
-    -107
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 5.505
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Amen Thompson",
-  "player_id": "4684740",
-  "team": "HOU",
-  "opp": "GS",
-  "stat": "PA",
-  "side": "UNDER",
-  "line": 23.5,
-  "line_source": "DraftKings",
-  "price": -127,
-  "projection": 18.4,
-  "prob": 0.687,
-  "edge": 0.127,
-  "score": 9.61,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "8/10",
-  "hit_season": "23/31",
-  "vs_opp": "3/4",
-  "minutes": 39.4,
-  "status": "ACTIVE",
-  "season_avg": 20.7,
-  "l10_avg": 19.1,
-  "reasons": [
-   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
-   "Back-to-back",
-   "Under hit 8/10 of last 10 at 23.5",
-   "Last game: 23 (under the line)",
-   "Last 4 vs GS: 23, 25, 23, 13"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 23.0,
-  "open_line": 19.5,
-  "open_price": -103,
-  "books": {
-   "DraftKings": [
-    23.5,
-    -127
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.228
-  }
+  "locked": true
  },
  {
   "game_id": "401910221",
@@ -564,7 +853,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.225
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910220",
@@ -612,7 +902,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.632
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910221",
@@ -659,7 +950,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.866
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910221",
@@ -707,149 +999,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.836
-  }
- },
- {
-  "game_id": "401910223",
-  "game": "PHI @ PHX",
-  "player": "Dean Wade",
-  "player_id": "3912848",
-  "team": "PHI",
-  "opp": "PHX",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 9.5,
-  "line_source": "DraftKings",
-  "price": -107,
-  "projection": 7.8,
-  "prob": 0.581,
-  "edge": 0.064,
-  "score": 5.71,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "7/10",
-  "hit_season": "14/21",
-  "vs_opp": "1/2",
-  "minutes": 23.8,
-  "status": "ACTIVE",
-  "season_avg": 9.1,
-  "l10_avg": 10.2,
-  "reasons": [
-   "Back-to-back",
-   "Under hit 7/10 of last 10 at 9.5",
-   "Last game: 8 (under the line)",
-   "Last 2 vs PHX: 7, 10"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 9.5,
-  "open_price": -118,
-  "books": {
-   "DraftKings": [
-    9.5,
-    -107
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 4.489
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Reed Sheppard",
-  "player_id": "4711272",
-  "team": "HOU",
-  "opp": "GS",
-  "stat": "AST",
-  "side": "UNDER",
-  "line": 3.5,
-  "line_source": "DraftKings",
-  "price": -161,
-  "projection": 2.1,
-  "prob": 0.699,
-  "edge": 0.082,
-  "score": 6.29,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "9/10",
-  "hit_season": "21/29",
-  "vs_opp": "2/4",
-  "minutes": 24.7,
-  "status": "ACTIVE",
-  "season_avg": 2.6,
-  "l10_avg": 1.8,
-  "reasons": [
-   "Assists: grade lowered one level (17-17 on real lines)",
-   "Back-to-back",
-   "Under hit 9/10 of last 10 at 3.5",
-   "Last game: 1 (under the line)",
-   "Last 4 vs GS: 1, 2, 6, 5"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 1.0,
-  "open_line": 2.5,
-  "open_price": 111,
-  "books": {
-   "DraftKings": [
-    3.5,
-    -161
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 1.776
-  }
- },
- {
-  "game_id": "401910225",
-  "game": "HOU @ GS",
-  "player": "Gui Santos",
-  "player_id": "4997536",
-  "team": "GS",
-  "opp": "HOU",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 18.5,
-  "line_source": "DraftKings",
-  "price": -120,
-  "projection": 15.4,
-  "prob": 0.608,
-  "edge": 0.062,
-  "score": 6.21,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "6/10",
-  "hit_season": "21/30",
-  "vs_opp": "2/4",
-  "minutes": 25.3,
-  "status": "ACTIVE",
-  "season_avg": 15.1,
-  "l10_avg": 16.7,
-  "reasons": [
-   "Implied team total 107.5 (low vs slate avg 110.5)",
-   "Under hit 6/10 of last 10 at 18.5",
-   "Last game: 16 (under the line)",
-   "Last 4 vs HOU: 4, 20, 26, 2"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 16.0,
-  "open_line": 18.5,
-  "open_price": -127,
-  "books": {
-   "DraftKings": [
-    18.5,
-    -120
-   ]
-  },
-  "dist": {
-   "k": "normal",
-   "sd": 6.828
-  }
+  "locked": true
  },
  {
   "game_id": "401910222",
@@ -896,6 +1047,7 @@
   "dist": {
    "k": "normal",
    "sd": 3.988
-  }
+  },
+  "locked": true
  }
 ]

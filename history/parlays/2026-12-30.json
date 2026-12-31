@@ -2,44 +2,6 @@
  {
   "legs": [
    {
-    "game_id": "401910225",
-    "game": "HOU @ GS",
-    "player": "Charles Bassey",
-    "player_id": "4397886",
-    "team": "GS",
-    "opp": "HOU",
-    "stat": "PR",
-    "side": "UNDER",
-    "line": 20.5,
-    "price": -113,
-    "prob": 0.703,
-    "edge": 0.173,
-    "grade": "A",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      20.5,
-      -113
-     ]
-    },
-    "projection": 12.8,
-    "dist": {
-     "k": "normal",
-     "sd": 7.733
-    }
-   }
-  ],
-  "hit": 0.703,
-  "payout": 1.88,
-  "odds": -113,
-  "ev": 0.325,
-  "type": "double",
-  "label": "Double up",
-  "made": "2026-12-30T17:30:49.356081-05:00"
- },
- {
-  "legs": [
-   {
     "game_id": "401910223",
     "game": "PHI @ PHX",
     "player": "Tyrese Maxey",
@@ -50,8 +12,8 @@
     "side": "UNDER",
     "line": 36.5,
     "price": -106,
-    "prob": 0.694,
-    "edge": 0.18,
+    "prob": 0.693,
+    "edge": 0.178,
     "grade": "A",
     "line_source": "DraftKings",
     "books": {
@@ -63,17 +25,55 @@
     "projection": 29.5,
     "dist": {
      "k": "normal",
-     "sd": 7.217
+     "sd": 7.223
     }
    }
   ],
-  "hit": 0.694,
+  "hit": 0.693,
   "payout": 1.94,
   "odds": -106,
-  "ev": 0.349,
+  "ev": 0.347,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-30T20:45:21.208137-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910225",
+    "game": "HOU @ GS",
+    "player": "Charles Bassey",
+    "player_id": "4397886",
+    "team": "GS",
+    "opp": "HOU",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 19.5,
+    "price": -106,
+    "prob": 0.677,
+    "edge": 0.163,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      19.5,
+      -106
+     ]
+    },
+    "projection": 12.8,
+    "dist": {
+     "k": "normal",
+     "sd": 7.732
+    }
+   }
+  ],
+  "hit": 0.677,
+  "payout": 1.94,
+  "odds": -106,
+  "ev": 0.316,
   "type": "double2",
   "label": "Double up #2",
-  "made": "2026-12-30T17:30:49.356081-05:00"
+  "made": "2026-12-30T20:45:21.208137-05:00"
  },
  {
   "legs": [
@@ -165,7 +165,8 @@
   "ev": 1.116,
   "type": "safe",
   "label": "Safest",
-  "made": "2026-12-30T17:30:49.356081-05:00"
+  "made": "2026-12-30T17:30:49.356081-05:00",
+  "locked": true
  },
  {
   "legs": [
@@ -257,6 +258,7 @@
   "ev": 1.257,
   "type": "value",
   "label": "Best value",
-  "made": "2026-12-30T17:30:49.356081-05:00"
+  "made": "2026-12-30T17:30:49.356081-05:00",
+  "locked": true
  }
 ]
