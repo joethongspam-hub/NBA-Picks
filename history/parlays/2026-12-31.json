@@ -1,0 +1,78 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910232",
+    "game": "LAL @ NO",
+    "player": "Jeremiah Fears",
+    "player_id": "5144091",
+    "team": "NO",
+    "opp": "LAL",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -105,
+    "prob": 0.658,
+    "edge": 0.146,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -105
+     ]
+    },
+    "projection": 17.8,
+    "dist": {
+     "k": "normal",
+     "sd": 6.1
+    }
+   }
+  ],
+  "hit": 0.658,
+  "payout": 1.95,
+  "odds": -105,
+  "ev": 0.285,
+  "type": "double",
+  "label": "Double up",
+  "made": "2026-12-31T17:16:26.802736-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910234",
+    "game": "NY @ PHX",
+    "player": "Khaman Maluach",
+    "player_id": "5203685",
+    "team": "PHX",
+    "opp": "NY",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 14.5,
+    "price": -115,
+    "prob": 0.645,
+    "edge": 0.11,
+    "grade": "B",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      14.5,
+      -115
+     ]
+    },
+    "projection": 11.4,
+    "dist": {
+     "k": "normal",
+     "sd": 4.853
+    }
+   }
+  ],
+  "hit": 0.645,
+  "payout": 1.87,
+  "odds": -115,
+  "ev": 0.206,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2026-12-31T17:16:26.802736-05:00"
+ }
+]

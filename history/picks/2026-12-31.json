@@ -1,0 +1,293 @@
+[
+ {
+  "game_id": "401910232",
+  "game": "LAL @ NO",
+  "player": "Jeremiah Fears",
+  "player_id": "5144091",
+  "team": "NO",
+  "opp": "LAL",
+  "stat": "PA",
+  "side": "UNDER",
+  "line": 22.5,
+  "line_source": "DraftKings",
+  "price": -105,
+  "projection": 17.8,
+  "prob": 0.658,
+  "edge": 0.146,
+  "score": 11.46,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "9/10",
+  "hit_season": "24/35",
+  "vs_opp": "3/5",
+  "minutes": 31.8,
+  "status": "ACTIVE",
+  "season_avg": 19.6,
+  "l10_avg": 18.0,
+  "reasons": [
+   "Projected 30-34 minutes: grade lowered one level (21-25 on real lines)",
+   "Implied team total 107.5 (low vs slate avg 111.0)",
+   "LAL allows assists to Gs (+6% vs expected)",
+   "Back-to-back",
+   "Under hit 9/10 of last 10 at 22.5",
+   "Last game: 11 (under the line)",
+   "Last 5 vs LAL: 19, 30, 7, 11, 24"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 11.0,
+  "open_line": 19.5,
+  "open_price": -106,
+  "books": {
+   "DraftKings": [
+    22.5,
+    -105
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.1
+  }
+ },
+ {
+  "game_id": "401910234",
+  "game": "NY @ PHX",
+  "player": "Khaman Maluach",
+  "player_id": "5203685",
+  "team": "PHX",
+  "opp": "NY",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 14.5,
+  "line_source": "DraftKings",
+  "price": -115,
+  "projection": 11.4,
+  "prob": 0.645,
+  "edge": 0.11,
+  "score": 10.19,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "19/33",
+  "vs_opp": "0/0",
+  "minutes": 18.4,
+  "status": "ACTIVE",
+  "season_avg": 12.0,
+  "l10_avg": 13.9,
+  "reasons": [
+   "NY limits points to Cs (-5% vs expected)",
+   "Implied team total 106.5 (low vs slate avg 111.0)",
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 14.5",
+   "Last game: 10 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 14.5,
+  "open_price": -119,
+  "books": {
+   "DraftKings": [
+    14.5,
+    -115
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.853
+  }
+ },
+ {
+  "game_id": "401910232",
+  "game": "LAL @ NO",
+  "player": "Jalen Green",
+  "player_id": "4437244",
+  "team": "NO",
+  "opp": "LAL",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 23.5,
+  "line_source": "DraftKings",
+  "price": -107,
+  "projection": 20.0,
+  "prob": 0.609,
+  "edge": 0.092,
+  "score": 8.92,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "5/10",
+  "hit_season": "19/32",
+  "vs_opp": "2/3",
+  "minutes": 29.3,
+  "status": "ACTIVE",
+  "season_avg": 21.7,
+  "l10_avg": 21.8,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 111.0)",
+   "LAL limits rebounds to Gs (-6% vs expected)",
+   "LAL allows assists to Gs (+6% vs expected)",
+   "Back-to-back",
+   "Under hit 5/10 of last 10 at 23.5",
+   "Last game: 22 (under the line)",
+   "Last 3 vs LAL: 31, 12, 13"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 22.0,
+  "open_line": 21.5,
+  "open_price": -126,
+  "books": {
+   "DraftKings": [
+    23.5,
+    -107
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.995
+  }
+ },
+ {
+  "game_id": "401910233",
+  "game": "MIA @ OKC",
+  "player": "Giannis Antetokounmpo",
+  "player_id": "3032977",
+  "team": "MIA",
+  "opp": "OKC",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 43.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 39.7,
+  "prob": 0.609,
+  "edge": 0.069,
+  "score": 6.94,
+  "grade": "B",
+  "hit_l5": "5/5",
+  "hit_l10": "6/10",
+  "hit_season": "12/31",
+  "vs_opp": "1/1",
+  "minutes": 29.2,
+  "status": "ACTIVE",
+  "season_avg": 43.7,
+  "l10_avg": 40.5,
+  "reasons": [
+   "Under hit 6/10 of last 10 at 43.5",
+   "Last game: 25 (under the line)",
+   "Last 1 vs OKC: 40"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 25.0,
+  "open_line": 43.5,
+  "open_price": -111,
+  "books": {
+   "DraftKings": [
+    43.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 8.216
+  }
+ },
+ {
+  "game_id": "401910234",
+  "game": "NY @ PHX",
+  "player": "Ryan Dunn",
+  "player_id": "4888725",
+  "team": "PHX",
+  "opp": "NY",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 10.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 8.6,
+  "prob": 0.588,
+  "edge": 0.062,
+  "score": 5.91,
+  "grade": "B",
+  "hit_l5": "2/5",
+  "hit_l10": "6/10",
+  "hit_season": "22/33",
+  "vs_opp": "0/2",
+  "minutes": 18.7,
+  "status": "ACTIVE",
+  "season_avg": 8.7,
+  "l10_avg": 9.2,
+  "reasons": [
+   "Implied team total 106.5 (low vs slate avg 111.0)",
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 10.5",
+   "Last game: 8 (under the line)",
+   "Last 2 vs NY: 11, 12"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 8.0,
+  "open_line": 10.5,
+  "open_price": -109,
+  "books": {
+   "DraftKings": [
+    10.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.851
+  }
+ },
+ {
+  "game_id": "401910232",
+  "game": "LAL @ NO",
+  "player": "Saddiq Bey",
+  "player_id": "4397136",
+  "team": "NO",
+  "opp": "LAL",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 21.5,
+  "line_source": "DraftKings",
+  "price": -121,
+  "projection": 18.0,
+  "prob": 0.625,
+  "edge": 0.077,
+  "score": 4.26,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "8/10",
+  "hit_season": "20/34",
+  "vs_opp": "1/5",
+  "minutes": 26.8,
+  "status": "QUESTIONABLE",
+  "season_avg": 22.1,
+  "l10_avg": 18.1,
+  "reasons": [
+   "Implied team total 107.5 (low vs slate avg 111.0)",
+   "Listed Day-To-Day: Illness  - Bey (illness) is questionable for Thursday's game against the Lakers.",
+   "Back-to-back",
+   "Under hit 8/10 of last 10 at 21.5",
+   "Last game: 21 (under the line)",
+   "Last 5 vs LAL: 9, 27, 26, 36, 25"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 21.0,
+  "open_line": 20.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    21.5,
+    -121
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 6.744
+  }
+ }
+]
