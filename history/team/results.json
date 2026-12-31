@@ -6609,6 +6609,34 @@
    "date": "2026-12-30",
    "final": "TOR 113 \u2013 WSH 100",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910225",
+   "game": "HOU @ GS",
+   "market": "Spread",
+   "pick": "GS +4.5",
+   "side": "home",
+   "line": 4.5,
+   "price": -108,
+   "prob": 0.537,
+   "model_prob": 0.614,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "GS 99.8 \u2013 HOU 100.7",
+   "mu_h": 99.83,
+   "mu_a": 100.7,
+   "home": "GS",
+   "away": "HOU",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "GS injuries (Curry, II): -5.7 pts",
+    "HOU injuries (Durant, VanVleet): -8.2 pts"
+   ],
+   "score": 1.79,
+   "locked": true,
+   "date": "2026-12-30",
+   "final": "GS 106 \u2013 HOU 105",
+   "result": "WIN"
   }
  ]
 }
