@@ -6582,6 +6582,33 @@
    "date": "2026-12-29",
    "final": "POR 132 \u2013 BKN 118",
    "result": "LOSS"
+  },
+  {
+   "game_id": "401910221",
+   "game": "WSH @ TOR",
+   "market": "Spread",
+   "pick": "TOR -8.5",
+   "side": "home",
+   "line": -8.5,
+   "price": -110,
+   "prob": 0.542,
+   "model_prob": 0.62,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "TOR 103.4 \u2013 WSH 91.1",
+   "mu_h": 103.39,
+   "mu_a": 91.08,
+   "home": "TOR",
+   "away": "WSH",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "WSH injuries (George, Riley): -4.7 pts"
+   ],
+   "score": 1.81,
+   "locked": true,
+   "date": "2026-12-30",
+   "final": "TOR 113 \u2013 WSH 100",
+   "result": "WIN"
   }
  ]
 }
