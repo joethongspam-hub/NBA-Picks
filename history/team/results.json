@@ -6637,6 +6637,34 @@
    "date": "2026-12-30",
    "final": "GS 106 \u2013 HOU 105",
    "result": "WIN"
+  },
+  {
+   "game_id": "401910234",
+   "game": "NY @ PHX",
+   "market": "Moneyline",
+   "pick": "NY ML",
+   "side": "away",
+   "line": null,
+   "price": -119,
+   "prob": 0.565,
+   "model_prob": 0.646,
+   "edge": 0.022,
+   "grade": "C",
+   "proj": "PHX 96.4 \u2013 NY 101.1",
+   "mu_h": 96.37,
+   "mu_a": 101.05,
+   "home": "PHX",
+   "away": "NY",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "PHX injuries (Murray): -3.1 pts",
+    "NY injuries (Anunoby, Shamet): -5.1 pts"
+   ],
+   "score": 2.21,
+   "locked": true,
+   "date": "2026-12-31",
+   "final": "PHX 121 \u2013 NY 102",
+   "result": "LOSS"
   }
  ]
 }
