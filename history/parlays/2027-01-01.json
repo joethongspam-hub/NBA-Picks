@@ -1,0 +1,262 @@
+[
+ {
+  "legs": [
+   {
+    "game_id": "401910239",
+    "game": "DAL @ HOU",
+    "player": "Naji Marshall",
+    "player_id": "4278594",
+    "team": "DAL",
+    "opp": "HOU",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -106,
+    "prob": 0.743,
+    "edge": 0.229,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -106
+     ]
+    },
+    "projection": 14.1,
+    "dist": {
+     "k": "normal",
+     "sd": 6.067
+    }
+   }
+  ],
+  "hit": 0.743,
+  "payout": 1.94,
+  "odds": -106,
+  "ev": 0.444,
+  "type": "double",
+  "label": "Double up",
+  "made": "2027-01-01T17:28:03.569278-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910239",
+    "game": "DAL @ HOU",
+    "player": "Morez Johnson Jr.",
+    "player_id": "4873153",
+    "team": "DAL",
+    "opp": "HOU",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 14.5,
+    "price": -108,
+    "prob": 0.687,
+    "edge": 0.168,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      14.5,
+      -108
+     ]
+    },
+    "projection": 10.1,
+    "dist": {
+     "k": "normal",
+     "sd": 4.806
+    }
+   }
+  ],
+  "hit": 0.687,
+  "payout": 1.93,
+  "odds": -108,
+  "ev": 0.323,
+  "type": "double2",
+  "label": "Double up #2",
+  "made": "2027-01-01T17:28:03.569278-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910239",
+    "game": "DAL @ HOU",
+    "player": "Naji Marshall",
+    "player_id": "4278594",
+    "team": "DAL",
+    "opp": "HOU",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -106,
+    "prob": 0.743,
+    "edge": 0.229,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -106
+     ]
+    },
+    "projection": 14.1,
+    "dist": {
+     "k": "normal",
+     "sd": 6.067
+    }
+   },
+   {
+    "game_id": "401910237",
+    "game": "LAC @ TOR",
+    "player": "Keaton Wagler",
+    "player_id": "5254165",
+    "team": "LAC",
+    "opp": "TOR",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 22.5,
+    "price": -113,
+    "prob": 0.686,
+    "edge": 0.156,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      22.5,
+      -113
+     ]
+    },
+    "projection": 16.9,
+    "dist": {
+     "k": "normal",
+     "sd": 6.298
+    }
+   },
+   {
+    "game_id": "401910240",
+    "game": "BOS @ UTAH",
+    "player": "Sam Hauser",
+    "player_id": "4065804",
+    "team": "BOS",
+    "opp": "UTAH",
+    "stat": "PR",
+    "side": "UNDER",
+    "line": 13.5,
+    "price": -125,
+    "prob": 0.699,
+    "edge": 0.144,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      13.5,
+      -125
+     ]
+    },
+    "projection": 9.3,
+    "dist": {
+     "k": "normal",
+     "sd": 4.656
+    }
+   }
+  ],
+  "hit": 0.3563,
+  "payout": 6.59,
+  "odds": 559,
+  "ev": 1.349,
+  "type": "safe",
+  "label": "Safest",
+  "made": "2027-01-01T17:28:03.569278-05:00"
+ },
+ {
+  "legs": [
+   {
+    "game_id": "401910239",
+    "game": "DAL @ HOU",
+    "player": "Morez Johnson Jr.",
+    "player_id": "4873153",
+    "team": "DAL",
+    "opp": "HOU",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 14.5,
+    "price": -108,
+    "prob": 0.687,
+    "edge": 0.168,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      14.5,
+      -108
+     ]
+    },
+    "projection": 10.1,
+    "dist": {
+     "k": "normal",
+     "sd": 4.806
+    }
+   },
+   {
+    "game_id": "401910237",
+    "game": "LAC @ TOR",
+    "player": "Aaron Gordon",
+    "player_id": "3064290",
+    "team": "LAC",
+    "opp": "TOR",
+    "stat": "PA",
+    "side": "UNDER",
+    "line": 17.5,
+    "price": -126,
+    "prob": 0.686,
+    "edge": 0.128,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      17.5,
+      -126
+     ]
+    },
+    "projection": 13.1,
+    "dist": {
+     "k": "normal",
+     "sd": 5.282
+    }
+   },
+   {
+    "game_id": "401910240",
+    "game": "BOS @ UTAH",
+    "player": "Neemias Queta",
+    "player_id": "4397424",
+    "team": "BOS",
+    "opp": "UTAH",
+    "stat": "PRA",
+    "side": "UNDER",
+    "line": 24.5,
+    "price": -123,
+    "prob": 0.652,
+    "edge": 0.101,
+    "grade": "A",
+    "line_source": "DraftKings",
+    "books": {
+     "DraftKings": [
+      24.5,
+      -123
+     ]
+    },
+    "projection": 19.9,
+    "dist": {
+     "k": "normal",
+     "sd": 7.117
+    }
+   }
+  ],
+  "hit": 0.3073,
+  "payout": 6.26,
+  "odds": 526,
+  "ev": 0.924,
+  "type": "value",
+  "label": "Best value",
+  "made": "2027-01-01T17:28:03.569278-05:00"
+ }
+]

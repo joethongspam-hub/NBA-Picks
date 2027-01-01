@@ -1,0 +1,51 @@
+{
+ "made": "2027-01-01T17:28:03.569278-05:00",
+ "picks": [
+  {
+   "game_id": "401910236",
+   "game": "ORL @ DET",
+   "market": "Spread",
+   "pick": "ORL +6.5",
+   "side": "away",
+   "line": -6.5,
+   "price": -108,
+   "prob": 0.537,
+   "model_prob": 0.614,
+   "edge": 0.018,
+   "grade": "C",
+   "proj": "DET 102.6 \u2013 ORL 99.8",
+   "mu_h": 102.65,
+   "mu_a": 99.76,
+   "home": "DET",
+   "away": "ORL",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "DET injuries (Collins): -1.8 pts"
+   ],
+   "score": 1.77
+  },
+  {
+   "game_id": "401910237",
+   "game": "LAC @ TOR",
+   "market": "Spread",
+   "pick": "LAC +9.5",
+   "side": "away",
+   "line": -9.5,
+   "price": -108,
+   "prob": 0.538,
+   "model_prob": 0.616,
+   "edge": 0.019,
+   "grade": "C",
+   "proj": "TOR 101.1 \u2013 LAC 95.3",
+   "mu_h": 101.11,
+   "mu_a": 95.31,
+   "home": "TOR",
+   "away": "LAC",
+   "notes": [
+    "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
+    "LAC injuries (Garland, Miller): -3.0 pts"
+   ],
+   "score": 1.86
+  }
+ ]
+}
