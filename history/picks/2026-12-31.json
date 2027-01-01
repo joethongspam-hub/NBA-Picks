@@ -1,5 +1,152 @@
 [
  {
+  "game_id": "401910234",
+  "game": "NY @ PHX",
+  "player": "Khaman Maluach",
+  "player_id": "5203685",
+  "team": "PHX",
+  "opp": "NY",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 15.5,
+  "line_source": "DraftKings",
+  "price": -122,
+  "projection": 12.0,
+  "prob": 0.657,
+  "edge": 0.108,
+  "score": 9.95,
+  "grade": "A",
+  "hit_l5": "4/5",
+  "hit_l10": "6/10",
+  "hit_season": "19/33",
+  "vs_opp": "0/0",
+  "minutes": 20.5,
+  "status": "ACTIVE",
+  "season_avg": 12.7,
+  "l10_avg": 14.7,
+  "reasons": [
+   "NY limits points to Cs (-5% vs expected)",
+   "Implied team total 107.0 (low vs slate avg 111.1)",
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 15.5",
+   "Last game: 10 (under the line)"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 15.5,
+  "open_price": -105,
+  "books": {
+   "DraftKings": [
+    15.5,
+    -122
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.19
+  }
+ },
+ {
+  "game_id": "401910234",
+  "game": "NY @ PHX",
+  "player": "Collin Gillespie",
+  "player_id": "4278585",
+  "team": "PHX",
+  "opp": "NY",
+  "stat": "AST",
+  "side": "UNDER",
+  "line": 4.5,
+  "line_source": "DraftKings",
+  "price": 118,
+  "projection": 3.7,
+  "prob": 0.55,
+  "edge": 0.091,
+  "score": 6.85,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "20/28",
+  "vs_opp": "1/2",
+  "minutes": 27.2,
+  "status": "ACTIVE",
+  "season_avg": 4.1,
+  "l10_avg": 4.3,
+  "reasons": [
+   "Assists: grade lowered one level (17-17 on real lines)",
+   "NY limits assists to Gs (-6% vs expected)",
+   "Implied team total 107.0 (low vs slate avg 111.1)",
+   "Back-to-back",
+   "Under hit 6/10 of last 10 at 4.5",
+   "Last game: 4 (under the line)",
+   "Last 2 vs NY: 6, 2"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 4.0,
+  "open_line": 3.5,
+  "open_price": -144,
+  "books": {
+   "DraftKings": [
+    4.5,
+    118
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 2.366
+  }
+ },
+ {
+  "game_id": "401910234",
+  "game": "NY @ PHX",
+  "player": "Ryan Dunn",
+  "player_id": "4888725",
+  "team": "PHX",
+  "opp": "NY",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 12.5,
+  "line_source": "DraftKings",
+  "price": -133,
+  "projection": 9.8,
+  "prob": 0.629,
+  "edge": 0.058,
+  "score": 5.56,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "7/10",
+  "hit_season": "24/33",
+  "vs_opp": "0/2",
+  "minutes": 20.7,
+  "status": "ACTIVE",
+  "season_avg": 10.0,
+  "l10_avg": 10.6,
+  "reasons": [
+   "Implied team total 107.0 (low vs slate avg 111.1)",
+   "NY limits assists to Fs (-6% vs expected)",
+   "Back-to-back",
+   "Under hit 7/10 of last 10 at 12.5",
+   "Last game: 10 (under the line)",
+   "Last 2 vs NY: 13, 15"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 10.0,
+  "open_line": 12.5,
+  "open_price": -129,
+  "books": {
+   "DraftKings": [
+    12.5,
+    -133
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 5.297
+  }
+ },
+ {
   "game_id": "401910232",
   "game": "LAL @ NO",
   "player": "Jeremiah Fears",
@@ -47,55 +194,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.1
-  }
- },
- {
-  "game_id": "401910234",
-  "game": "NY @ PHX",
-  "player": "Khaman Maluach",
-  "player_id": "5203685",
-  "team": "PHX",
-  "opp": "NY",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 14.5,
-  "line_source": "DraftKings",
-  "price": -115,
-  "projection": 11.4,
-  "prob": 0.645,
-  "edge": 0.11,
-  "score": 10.19,
-  "grade": "B",
-  "hit_l5": "4/5",
-  "hit_l10": "6/10",
-  "hit_season": "19/33",
-  "vs_opp": "0/0",
-  "minutes": 18.4,
-  "status": "ACTIVE",
-  "season_avg": 12.0,
-  "l10_avg": 13.9,
-  "reasons": [
-   "NY limits points to Cs (-5% vs expected)",
-   "Implied team total 106.5 (low vs slate avg 111.0)",
-   "Back-to-back",
-   "Under hit 6/10 of last 10 at 14.5",
-   "Last game: 10 (under the line)"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 10.0,
-  "open_line": 14.5,
-  "open_price": -119,
-  "books": {
-   "DraftKings": [
-    14.5,
-    -115
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 4.853
-  }
+  "locked": true
  },
  {
   "game_id": "401910232",
@@ -145,7 +245,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.995
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910233",
@@ -191,55 +292,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.216
-  }
- },
- {
-  "game_id": "401910234",
-  "game": "NY @ PHX",
-  "player": "Ryan Dunn",
-  "player_id": "4888725",
-  "team": "PHX",
-  "opp": "NY",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 10.5,
-  "line_source": "DraftKings",
-  "price": -111,
-  "projection": 8.6,
-  "prob": 0.588,
-  "edge": 0.062,
-  "score": 5.91,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "6/10",
-  "hit_season": "22/33",
-  "vs_opp": "0/2",
-  "minutes": 18.7,
-  "status": "ACTIVE",
-  "season_avg": 8.7,
-  "l10_avg": 9.2,
-  "reasons": [
-   "Implied team total 106.5 (low vs slate avg 111.0)",
-   "Back-to-back",
-   "Under hit 6/10 of last 10 at 10.5",
-   "Last game: 8 (under the line)",
-   "Last 2 vs NY: 11, 12"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 8.0,
-  "open_line": 10.5,
-  "open_price": -109,
-  "books": {
-   "DraftKings": [
-    10.5,
-    -111
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 4.851
-  }
+  "locked": true
  },
  {
   "game_id": "401910232",
@@ -288,6 +342,7 @@
   "dist": {
    "k": "normal",
    "sd": 6.744
-  }
+  },
+  "locked": true
  }
 ]

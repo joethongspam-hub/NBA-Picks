@@ -35,44 +35,7 @@
   "ev": 0.285,
   "type": "double",
   "label": "Double up",
-  "made": "2026-12-31T17:16:26.802736-05:00"
- },
- {
-  "legs": [
-   {
-    "game_id": "401910234",
-    "game": "NY @ PHX",
-    "player": "Khaman Maluach",
-    "player_id": "5203685",
-    "team": "PHX",
-    "opp": "NY",
-    "stat": "PR",
-    "side": "UNDER",
-    "line": 14.5,
-    "price": -115,
-    "prob": 0.645,
-    "edge": 0.11,
-    "grade": "B",
-    "line_source": "DraftKings",
-    "books": {
-     "DraftKings": [
-      14.5,
-      -115
-     ]
-    },
-    "projection": 11.4,
-    "dist": {
-     "k": "normal",
-     "sd": 4.853
-    }
-   }
-  ],
-  "hit": 0.645,
-  "payout": 1.87,
-  "odds": -115,
-  "ev": 0.206,
-  "type": "double2",
-  "label": "Double up #2",
-  "made": "2026-12-31T17:16:26.802736-05:00"
+  "made": "2026-12-31T17:16:26.802736-05:00",
+  "locked": true
  }
 ]
