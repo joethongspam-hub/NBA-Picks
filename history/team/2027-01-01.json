@@ -22,7 +22,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "DET injuries (Collins): -1.8 pts"
    ],
-   "score": 1.77
+   "score": 1.77,
+   "locked": true
   },
   {
    "game_id": "401910237",
@@ -45,7 +46,8 @@
     "Projection = sum of each team's player projections (roster/injury aware, no Vegas input)",
     "LAC injuries (Garland, Miller): -3.0 pts"
    ],
-   "score": 1.86
+   "score": 1.86,
+   "locked": true
   }
  ]
 }

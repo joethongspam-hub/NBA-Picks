@@ -1,5 +1,147 @@
 [
  {
+  "game_id": "401910240",
+  "game": "BOS @ UTAH",
+  "player": "Sam Hauser",
+  "player_id": "4065804",
+  "team": "BOS",
+  "opp": "UTAH",
+  "stat": "PR",
+  "side": "UNDER",
+  "line": 13.5,
+  "line_source": "DraftKings",
+  "price": -117,
+  "projection": 9.2,
+  "prob": 0.694,
+  "edge": 0.155,
+  "score": 12.08,
+  "grade": "A",
+  "hit_l5": "5/5",
+  "hit_l10": "6/10",
+  "hit_season": "24/34",
+  "vs_opp": "2/3",
+  "minutes": 22.3,
+  "status": "ACTIVE",
+  "season_avg": 11.0,
+  "l10_avg": 9.9,
+  "reasons": [
+   "Implied team total 116.0 (high vs slate avg 110.2)",
+   "Under hit 6/10 of last 10 at 13.5",
+   "Last game: 9 (under the line)",
+   "Last 3 vs UTAH: 17, 10, 6"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 9.0,
+  "open_line": 12.5,
+  "open_price": -110,
+  "books": {
+   "DraftKings": [
+    13.5,
+    -117
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 4.652
+  }
+ },
+ {
+  "game_id": "401910240",
+  "game": "BOS @ UTAH",
+  "player": "Neemias Queta",
+  "player_id": "4397424",
+  "team": "BOS",
+  "opp": "UTAH",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 24.5,
+  "line_source": "DraftKings",
+  "price": -113,
+  "projection": 19.8,
+  "prob": 0.645,
+  "edge": 0.115,
+  "score": 10.42,
+  "grade": "B",
+  "hit_l5": "3/5",
+  "hit_l10": "6/10",
+  "hit_season": "22/31",
+  "vs_opp": "3/3",
+  "minutes": 27.6,
+  "status": "ACTIVE",
+  "season_avg": 20.6,
+  "l10_avg": 22.5,
+  "reasons": [
+   "Implied team total 116.0 (high vs slate avg 110.2)",
+   "Under hit 6/10 of last 10 at 24.5",
+   "Last game: 16 (under the line)",
+   "Last 3 vs UTAH: 10, 15, 18"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 16.0,
+  "open_line": 22.5,
+  "open_price": -117,
+  "books": {
+   "DraftKings": [
+    24.5,
+    -113
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 7.111
+  }
+ },
+ {
+  "game_id": "401910240",
+  "game": "BOS @ UTAH",
+  "player": "Baylor Scheierman",
+  "player_id": "4593841",
+  "team": "BOS",
+  "opp": "UTAH",
+  "stat": "PRA",
+  "side": "UNDER",
+  "line": 17.5,
+  "line_source": "DraftKings",
+  "price": -111,
+  "projection": 14.4,
+  "prob": 0.577,
+  "edge": 0.051,
+  "score": 4.51,
+  "grade": "B",
+  "hit_l5": "4/5",
+  "hit_l10": "5/10",
+  "hit_season": "23/33",
+  "vs_opp": "2/2",
+  "minutes": 24.4,
+  "status": "ACTIVE",
+  "season_avg": 12.7,
+  "l10_avg": 18.8,
+  "reasons": [
+   "UTAH allows points to Gs (+6% vs expected)",
+   "Implied team total 116.0 (high vs slate avg 110.2)",
+   "Under hit 5/10 of last 10 at 17.5",
+   "Last game: 13 (under the line)",
+   "Last 2 vs UTAH: 1, 1"
+  ],
+  "actual": null,
+  "result": null,
+  "last_game": 13.0,
+  "open_line": 17.5,
+  "open_price": -113,
+  "books": {
+   "DraftKings": [
+    17.5,
+    -111
+   ]
+  },
+  "dist": {
+   "k": "normal",
+   "sd": 9.177
+  }
+ },
+ {
   "game_id": "401910239",
   "game": "DAL @ HOU",
   "player": "Naji Marshall",
@@ -45,7 +187,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.067
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910237",
@@ -93,7 +236,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.298
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910239",
@@ -141,7 +285,8 @@
   "dist": {
    "k": "normal",
    "sd": 4.806
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910237",
@@ -189,54 +334,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.282
-  }
- },
- {
-  "game_id": "401910240",
-  "game": "BOS @ UTAH",
-  "player": "Sam Hauser",
-  "player_id": "4065804",
-  "team": "BOS",
-  "opp": "UTAH",
-  "stat": "PR",
-  "side": "UNDER",
-  "line": 13.5,
-  "line_source": "DraftKings",
-  "price": -125,
-  "projection": 9.3,
-  "prob": 0.699,
-  "edge": 0.144,
-  "score": 11.21,
-  "grade": "A",
-  "hit_l5": "5/5",
-  "hit_l10": "6/10",
-  "hit_season": "24/34",
-  "vs_opp": "2/3",
-  "minutes": 22.3,
-  "status": "ACTIVE",
-  "season_avg": 11.0,
-  "l10_avg": 9.9,
-  "reasons": [
-   "Implied team total 116.5 (high vs slate avg 110.1)",
-   "Under hit 6/10 of last 10 at 13.5",
-   "Last game: 9 (under the line)",
-   "Last 3 vs UTAH: 17, 10, 6"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 9.0,
-  "open_line": 12.5,
-  "open_price": -110,
-  "books": {
-   "DraftKings": [
-    13.5,
-    -125
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 4.656
-  }
+  "locked": true
  },
  {
   "game_id": "401910237",
@@ -283,54 +382,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.649
-  }
- },
- {
-  "game_id": "401910240",
-  "game": "BOS @ UTAH",
-  "player": "Neemias Queta",
-  "player_id": "4397424",
-  "team": "BOS",
-  "opp": "UTAH",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 24.5,
-  "line_source": "DraftKings",
-  "price": -123,
-  "projection": 19.9,
-  "prob": 0.652,
-  "edge": 0.101,
-  "score": 9.15,
-  "grade": "A",
-  "hit_l5": "3/5",
-  "hit_l10": "6/10",
-  "hit_season": "22/31",
-  "vs_opp": "3/3",
-  "minutes": 27.6,
-  "status": "ACTIVE",
-  "season_avg": 20.6,
-  "l10_avg": 22.5,
-  "reasons": [
-   "Implied team total 116.5 (high vs slate avg 110.1)",
-   "Under hit 6/10 of last 10 at 24.5",
-   "Last game: 16 (under the line)",
-   "Last 3 vs UTAH: 10, 15, 18"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 16.0,
-  "open_line": 22.5,
-  "open_price": -117,
-  "books": {
-   "DraftKings": [
-    24.5,
-    -123
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 7.117
-  }
+  "locked": true
  },
  {
   "game_id": "401910239",
@@ -378,7 +431,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.3
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910238",
@@ -425,7 +479,8 @@
   "dist": {
    "k": "normal",
    "sd": 7.906
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910238",
@@ -474,56 +529,8 @@
   "dist": {
    "k": "normal",
    "sd": 5.614
-  }
- },
- {
-  "game_id": "401910240",
-  "game": "BOS @ UTAH",
-  "player": "Derrick White",
-  "player_id": "3078576",
-  "team": "BOS",
-  "opp": "UTAH",
-  "stat": "PRA",
-  "side": "UNDER",
-  "line": 26.5,
-  "line_source": "DraftKings",
-  "price": -104,
-  "projection": 23.5,
-  "prob": 0.594,
-  "edge": 0.084,
-  "score": 6.59,
-  "grade": "B",
-  "hit_l5": "2/5",
-  "hit_l10": "6/10",
-  "hit_season": "24/32",
-  "vs_opp": "2/3",
-  "minutes": 38.0,
-  "status": "ACTIVE",
-  "season_avg": 23.0,
-  "l10_avg": 25.0,
-  "reasons": [
-   "Projected 35+ minutes: grade lowered one level (12-20 on real lines)",
-   "UTAH allows points to Gs (+6% vs expected)",
-   "Implied team total 116.5 (high vs slate avg 110.1)",
-   "Under hit 6/10 of last 10 at 26.5",
-   "Last game: 11 (under the line)",
-   "Last 3 vs UTAH: 22, 40, 21"
-  ],
-  "actual": null,
-  "result": null,
-  "last_game": 11.0,
-  "open_line": 27.5,
-  "open_price": -114,
-  "books": {
-   "DraftKings": [
-    26.5,
-    -104
-   ]
   },
-  "dist": {
-   "k": "normal",
-   "sd": 6.626
-  }
+  "locked": true
  },
  {
   "game_id": "401910239",
@@ -570,7 +577,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.831
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910237",
@@ -618,7 +626,8 @@
   "dist": {
    "k": "normal",
    "sd": 8.552
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910236",
@@ -664,7 +673,8 @@
   "dist": {
    "k": "normal",
    "sd": 3.166
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910237",
@@ -712,7 +722,8 @@
   "dist": {
    "k": "normal",
    "sd": 6.772
-  }
+  },
+  "locked": true
  },
  {
   "game_id": "401910239",
@@ -760,6 +771,7 @@
   "dist": {
    "k": "normal",
    "sd": 4.683
-  }
+  },
+  "locked": true
  }
 ]
